@@ -18,9 +18,9 @@ export const TheSongeryOriginalMusicBday = (props: TheSongeryOriginalMusicBdayPr
     const [activated, setActivated] = useState(false);
 
     const songListContext = useContext(SongListStateContext);
-    const currentListSongRef = useRef(songListContext.state.songQueue?.list[0]?.song);
+    const currentListSongRef = useRef(songListContext.state.songQueue?.nowPlaying?.song);
 
-    const currentListSong = songListContext.state.songQueue?.list[0]?.song;
+    const currentListSong = songListContext.state.songQueue?.nowPlaying?.song;
 
     useEffect(() => {
         currentListSongRef.current = currentListSong;

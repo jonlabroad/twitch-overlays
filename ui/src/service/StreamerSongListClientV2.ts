@@ -104,14 +104,14 @@ export default class StreamerSongListClientV2 {
             },
         });
 
-        // V1 consumers expect the currently-playing song at list[0]; V2 returns it separately as `playing`.
-        const list: SongListSong[] = [
-            ...(response.data.playing ? [toSongListSong(response.data.playing, 0)] : []),
-            ...(response.data.items ?? []).map((item) => toSongListSong(item, item.position)),
-        ];
+        const list: SongListSong[] = (response.data.items ?? []).map((item) => toSongListSong(item, item.position));
+
+        // The API tracks now-playing separately from the queue; don't conflate it with list[0].
+        const nowPlaying = response.data.playing ? toSongListSong(response.data.playing, 0) : null;
 
         return {
             list,
+            nowPlaying,
             status: {} as GetQueueResponse["status"],
         };
     }

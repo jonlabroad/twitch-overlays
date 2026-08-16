@@ -40,10 +40,10 @@ export const TheSongeryOriginalMusicRaven = (props: IProps) => {
 
   const songListContext = useContext(SongListStateContext);
   const currentListSongRef = useRef(
-    songListContext.state.songQueue?.list[0]?.song,
+    songListContext.state.songQueue?.nowPlaying?.song,
   );
 
-  const currentListSong = songListContext.state.songQueue?.list[0]?.song;
+  const currentListSong = songListContext.state.songQueue?.nowPlaying?.song;
 
   // Initialize PixiJS Animation
   useEffect(() => {

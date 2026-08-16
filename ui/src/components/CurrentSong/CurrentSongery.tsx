@@ -14,7 +14,7 @@ export const CurrentSongery = (props: CurrentSongeryProps) => {
     const [animationObject, getAnimationObject] = useState<GetAnimationObjectParameter | null>(null);
 
     const songListContext = useContext(SongListStateContext);
-    const currentListSong = songListContext.state.songQueue?.list[0].song;
+    const currentListSong = songListContext.state.songQueue?.nowPlaying?.song;
 
     useSonglistControl(animationObject, currentListSong, delay);
 
