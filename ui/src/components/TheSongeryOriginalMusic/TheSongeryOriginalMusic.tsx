@@ -1,6 +1,6 @@
 import React, { useContext, useEffect, useRef, useState } from "react"
 import { AnimateCC, GetAnimationObjectParameter } from "react-adobe-animate"
-import { SongListStateContext } from "../StreamerSongListContainer";
+import { SongListStateContext } from "../../state/SongListStateContext";
 
 const delay = 1.5;
 

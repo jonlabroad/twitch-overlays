@@ -1,5 +1,5 @@
 import React, { useContext, useEffect, useRef, useState } from "react";
-import { SongListStateContext } from "../StreamerSongListContainer";
+import { SongListStateContext } from "../../state/SongListStateContext";
 import { 
   PixiSpritesheetAnimation, 
   PixiAnimationController 

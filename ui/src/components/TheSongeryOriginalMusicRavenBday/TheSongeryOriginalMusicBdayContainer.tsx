@@ -1,5 +1,5 @@
 import React from "react"
-import { StreamerSongListContainer } from "../StreamerSongListContainer"
+import { StreamerSongListContainerV2 } from "../StreamerSongListContainerV2"
 import { TheSongeryOriginalMusicBday } from "./TheSongeryOriginalMusicBday"
 
 export interface TheSongeryOriginalMusicBdayContainerProps {
@@ -7,7 +7,7 @@ export interface TheSongeryOriginalMusicBdayContainerProps {
 }
 
 export const TheSongeryOriginalMusicBdayContainer = (props: TheSongeryOriginalMusicBdayContainerProps) => {
-    return <StreamerSongListContainer>
+    return <StreamerSongListContainerV2>
         <TheSongeryOriginalMusicBday />
-    </StreamerSongListContainer>
+    </StreamerSongListContainerV2>
 }

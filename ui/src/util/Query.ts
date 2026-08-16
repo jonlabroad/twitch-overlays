@@ -6,6 +6,12 @@ export function useStreamer() {
     return streamer;    
 }
 
+export function useAccessToken() {
+    const query = useQuery();
+    const token = query.get("token");
+    return token;
+}
+
 export function useQuery() {
     return new URLSearchParams(useLocation().search);
 }

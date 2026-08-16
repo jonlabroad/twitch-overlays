@@ -1,13 +1,9 @@
-import React, { createContext, useReducer } from "react"
+import React, { useReducer } from "react"
 import { useStreamerSongListEvents } from "../hooks/streamersonglistHooks";
 import { songListStateReducer } from "../state/SongListReducer";
-import { defaultSongListState, SongListState, SongListStateContextType } from "../state/SongListState";
+import { defaultSongListState, SongListState } from "../state/SongListState";
+import { SongListStateContext } from "../state/SongListStateContext";
 import { useStreamer } from "../util/Query";
-
-export const SongListStateContext = createContext<SongListStateContextType>({
-    dispatch: undefined,
-    state: defaultSongListState,
-});
 
 export interface StreamerSongListContainerProps {
     children: JSX.Element | JSX.Element[]
@@ -15,7 +11,7 @@ export interface StreamerSongListContainerProps {
 
 export const StreamerSongListContainer = (props: StreamerSongListContainerProps) => {
     const { children } = props;
-    console.log("HERE");
+
     const [songListState, songListStateDispatch] = useReducer(songListStateReducer, {
         ...defaultSongListState,
     } as SongListState);

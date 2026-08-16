@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react"
-import { StreamerSongListContainer } from "../StreamerSongListContainer"
+import { StreamerSongListContainerV2 } from "../StreamerSongListContainerV2"
 import { TheSongeryOriginalMusicBday } from "../TheSongeryOriginalMusicRavenBday/TheSongeryOriginalMusicBday";
 import { TheSongeryOriginalMusicRavenLegacy } from "./TheSongeryOriginalMusicRavenLegacy"
 import { TheSongeryOriginalMusicHalloweenContainer } from "../TheSongeryOriginalMusicRavenHalloween/TheSongeryOriginalMusicHalloweenContainer";
@@ -57,11 +57,11 @@ export const TheSongeryOriginalMusicRavenLegacyContainer = (props: IProps) => {
         }, 10000)
     }, [])
 
-    return <StreamerSongListContainer>
+    return <StreamerSongListContainerV2>
         {isBday ? <TheSongeryOriginalMusicBday /> :
         (
             isHalloween ? <TheSongeryOriginalMusicHalloweenContainer /> : <TheSongeryOriginalMusicRavenLegacy />
         )
         }
-    </StreamerSongListContainer>
+    </StreamerSongListContainerV2>
 }

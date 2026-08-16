@@ -44,3 +44,20 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+## StreamerSongList V2 overlay setup (for streamers)
+
+Overlays that use the new StreamerSongList integration (`StreamerSongListContainerV2`) need a per-streamer access token appended to their overlay URL. Pointed at the production API (`https://api.streamersonglist.com`).
+
+1. Log in at [streamersonglist.com](https://streamersonglist.com/) and go to **Settings > Access**.
+2. Create a new **Streamer Access Token** (give it a name, e.g. your channel name) and set its expiration far in the future (e.g. the year 2050) so the overlay doesn't stop working unexpectedly. Copy the token.
+3. Take the overlay URL you were given and append your Twitch username and token as query parameters:
+
+   ```
+   https://<overlay-url>?streamer=<your_twitch_username>&token=<your_streamer_access_token>
+   ```
+
+4. Paste that full URL into OBS as a Browser Source.
+
+Keep this URL private — anyone with it has read access to your StreamerSongList queue/song data. If it ever leaks, revoke the token from Settings > Access and generate a new one.
+

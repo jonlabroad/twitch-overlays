@@ -3,7 +3,7 @@ import { AnimateCC, GetAnimationObjectParameter } from "react-adobe-animate"
 import { useSonglistControl } from "../../hooks/songlistControlHooks";
 import { useStreamElements } from "../../hooks/streamElementsHooks";
 import { SongInfo } from "../../service/StreamerSongListClient";
-import { SongListStateContext } from "../StreamerSongListContainer";
+import { SongListStateContext } from "../../state/SongListStateContext";
 
 const delay = 1.5;
 
