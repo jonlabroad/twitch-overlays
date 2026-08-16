@@ -26,19 +26,28 @@ export const TheSongeryOriginalMusic = (props: TheSongeryOriginalMusicProps) => 
     }, [currentListSong])
 
     useEffect(() => {
-        setTimeout(() => {
-            if (!activated && isOriginal(currentListSongRef)) {
+        // Queue refetches produce a new `currentListSong` object on every event, re-running this
+        // effect while the same song is still playing. Without clearing the previous timer, stale
+        // scheduled callbacks fire later with an outdated `activated` closure and restart the intro.
+        let timer: ReturnType<typeof setTimeout> | undefined;
+
+        if (!activated && isOriginal(currentListSongRef)) {
+            timer = setTimeout(() => {
                 if (animationObject?.initialized) {
                     animationObject.start();
                     setActivated(true);
                 }
-            }
-        }, 1000);
-
-        if (activated && !isOriginal(currentListSongRef)) {
+            }, 1000);
+        } else if (activated && !isOriginal(currentListSongRef)) {
             animationObject.reverse();
             setActivated(false);
         }
+
+        return () => {
+            if (timer) {
+                clearTimeout(timer);
+            }
+        };
     }, [currentListSong, animationObject]);
 
     return <React.Fragment>
