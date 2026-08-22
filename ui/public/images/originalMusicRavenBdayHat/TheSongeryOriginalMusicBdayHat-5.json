@@ -1,0 +1,1407 @@
+{
+  "frames": {
+    "TheSongeryOriginalMusicBday0328.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 841,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 172,
+        "y": 0,
+        "w": 841,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0329.png": {
+      "frame": {
+        "x": 841,
+        "y": 0,
+        "w": 841,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 172,
+        "y": 0,
+        "w": 841,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0330.png": {
+      "frame": {
+        "x": 1682,
+        "y": 0,
+        "w": 841,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 171,
+        "y": 0,
+        "w": 841,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0331.png": {
+      "frame": {
+        "x": 2523,
+        "y": 0,
+        "w": 841,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 171,
+        "y": 0,
+        "w": 841,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0105.png": {
+      "frame": {
+        "x": 3364,
+        "y": 0,
+        "w": 731,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 107,
+        "w": 731,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0104.png": {
+      "frame": {
+        "x": 3364,
+        "y": 248,
+        "w": 731,
+        "h": 247
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 107,
+        "w": 731,
+        "h": 247
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0332.png": {
+      "frame": {
+        "x": 0,
+        "y": 385,
+        "w": 841,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 171,
+        "y": 0,
+        "w": 841,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0318.png": {
+      "frame": {
+        "x": 841,
+        "y": 385,
+        "w": 840,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 172,
+        "y": 0,
+        "w": 840,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0319.png": {
+      "frame": {
+        "x": 1681,
+        "y": 385,
+        "w": 840,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 172,
+        "y": 0,
+        "w": 840,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0323.png": {
+      "frame": {
+        "x": 2521,
+        "y": 385,
+        "w": 839,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 174,
+        "y": 0,
+        "w": 839,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0107.png": {
+      "frame": {
+        "x": 3360,
+        "y": 495,
+        "w": 727,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 106,
+        "w": 727,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0106.png": {
+      "frame": {
+        "x": 3360,
+        "y": 752,
+        "w": 727,
+        "h": 255
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 106,
+        "w": 727,
+        "h": 255
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0326.png": {
+      "frame": {
+        "x": 0,
+        "y": 1007,
+        "w": 839,
+        "h": 385
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 174,
+        "y": 0,
+        "w": 839,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0327.png": {
+      "frame": {
+        "x": 0,
+        "y": 1846,
+        "w": 839,
+        "h": 385
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 174,
+        "y": 0,
+        "w": 839,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0126.png": {
+      "frame": {
+        "x": 0,
+        "y": 2685,
+        "w": 835,
+        "h": 385
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 140,
+        "y": 0,
+        "w": 835,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0252.png": {
+      "frame": {
+        "x": 0,
+        "y": 3520,
+        "w": 831,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 165,
+        "y": 0,
+        "w": 831,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0320.png": {
+      "frame": {
+        "x": 831,
+        "y": 3520,
+        "w": 828,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 172,
+        "y": 0,
+        "w": 828,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0072.png": {
+      "frame": {
+        "x": 1659,
+        "y": 770,
+        "w": 831,
+        "h": 271
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 9,
+        "w": 831,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0077.png": {
+      "frame": {
+        "x": 2490,
+        "y": 770,
+        "w": 829,
+        "h": 271
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 9,
+        "w": 829,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0151.png": {
+      "frame": {
+        "x": 3319,
+        "y": 1007,
+        "w": 776,
+        "h": 383
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 159,
+        "y": 0,
+        "w": 776,
+        "h": 383
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0127.png": {
+      "frame": {
+        "x": 385,
+        "y": 770,
+        "w": 827,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 143,
+        "y": 0,
+        "w": 827,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0212.png": {
+      "frame": {
+        "x": 1212,
+        "y": 770,
+        "w": 827,
+        "h": 385
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 168,
+        "y": 0,
+        "w": 827,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0213.png": {
+      "frame": {
+        "x": 385,
+        "y": 1155,
+        "w": 827,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 168,
+        "y": 0,
+        "w": 827,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0214.png": {
+      "frame": {
+        "x": 385,
+        "y": 1540,
+        "w": 827,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 168,
+        "y": 0,
+        "w": 827,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0215.png": {
+      "frame": {
+        "x": 385,
+        "y": 1925,
+        "w": 827,
+        "h": 385
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 168,
+        "y": 0,
+        "w": 827,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0356.png": {
+      "frame": {
+        "x": 385,
+        "y": 2752,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0357.png": {
+      "frame": {
+        "x": 656,
+        "y": 2752,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0260.png": {
+      "frame": {
+        "x": 770,
+        "y": 1925,
+        "w": 827,
+        "h": 385
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 165,
+        "y": 0,
+        "w": 827,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0359.png": {
+      "frame": {
+        "x": 927,
+        "y": 2752,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0216.png": {
+      "frame": {
+        "x": 1155,
+        "y": 1925,
+        "w": 826,
+        "h": 385
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 169,
+        "y": 0,
+        "w": 826,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0369.png": {
+      "frame": {
+        "x": 1198,
+        "y": 2751,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0370.png": {
+      "frame": {
+        "x": 1469,
+        "y": 2751,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0371.png": {
+      "frame": {
+        "x": 1740,
+        "y": 2751,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0372.png": {
+      "frame": {
+        "x": 1212,
+        "y": 1597,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0217.png": {
+      "frame": {
+        "x": 1540,
+        "y": 1868,
+        "w": 826,
+        "h": 385
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 169,
+        "y": 0,
+        "w": 826,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0261.png": {
+      "frame": {
+        "x": 1925,
+        "y": 1868,
+        "w": 826,
+        "h": 385
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 166,
+        "y": 0,
+        "w": 826,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0321.png": {
+      "frame": {
+        "x": 1935,
+        "y": 1041,
+        "w": 826,
+        "h": 385
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 174,
+        "y": 0,
+        "w": 826,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0322.png": {
+      "frame": {
+        "x": 2320,
+        "y": 1041,
+        "w": 825,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 0,
+        "w": 825,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0130.png": {
+      "frame": {
+        "x": 3145,
+        "y": 1390,
+        "w": 818,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 148,
+        "y": 0,
+        "w": 818,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0262.png": {
+      "frame": {
+        "x": 2320,
+        "y": 1426,
+        "w": 817,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 0,
+        "w": 817,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0078.png": {
+      "frame": {
+        "x": 3137,
+        "y": 1775,
+        "w": 815,
+        "h": 253
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 27,
+        "w": 815,
+        "h": 253
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0131.png": {
+      "frame": {
+        "x": 2320,
+        "y": 1811,
+        "w": 814,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 149,
+        "y": 0,
+        "w": 814,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0132.png": {
+      "frame": {
+        "x": 3134,
+        "y": 2028,
+        "w": 810,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 151,
+        "y": 0,
+        "w": 810,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0168.png": {
+      "frame": {
+        "x": 2310,
+        "y": 2196,
+        "w": 809,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 165,
+        "y": 0,
+        "w": 809,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0167.png": {
+      "frame": {
+        "x": 2310,
+        "y": 2581,
+        "w": 808,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 165,
+        "y": 0,
+        "w": 808,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0166.png": {
+      "frame": {
+        "x": 2310,
+        "y": 2966,
+        "w": 807,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 165,
+        "y": 0,
+        "w": 807,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0374.png": {
+      "frame": {
+        "x": 2011,
+        "y": 3351,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0375.png": {
+      "frame": {
+        "x": 2282,
+        "y": 3351,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0376.png": {
+      "frame": {
+        "x": 2553,
+        "y": 3351,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0377.png": {
+      "frame": {
+        "x": 2824,
+        "y": 3351,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0379.png": {
+      "frame": {
+        "x": 3095,
+        "y": 3351,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0169.png": {
+      "frame": {
+        "x": 3117,
+        "y": 2966,
+        "w": 806,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 169,
+        "y": 0,
+        "w": 806,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0173.png": {
+      "frame": {
+        "x": 3118,
+        "y": 2581,
+        "w": 806,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 0,
+        "w": 806,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0380.png": {
+      "frame": {
+        "x": 3366,
+        "y": 3351,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0381.png": {
+      "frame": {
+        "x": 3366,
+        "y": 3622,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0358.png": {
+      "frame": {
+        "x": 656,
+        "y": 2752,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0373.png": {
+      "frame": {
+        "x": 1212,
+        "y": 1597,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "TheSongeryOriginalMusicBday0378.png": {
+      "frame": {
+        "x": 2824,
+        "y": 3351,
+        "w": 723,
+        "h": 271
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 175,
+        "y": 58,
+        "w": 723,
+        "h": 271
+      },
+      "sourceSize": {
+        "w": 1080,
+        "h": 385
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "TheSongeryOriginalMusicBdayHat-5.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 4095,
+      "h": 4074
+    },
+    "scale": 1
+  }
+}

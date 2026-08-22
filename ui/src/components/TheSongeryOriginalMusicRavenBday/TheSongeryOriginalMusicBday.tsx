@@ -13,21 +13,21 @@ function isOriginal(currentListSongRef: any) {
   );
 }
 
-const spritesheetPattern = "TheSongeryOriginalMusicBday-{n}.json";
-const spritesheetCount = 3;
+const spritesheetPattern = "TheSongeryOriginalMusicBdayHat-{n}.json";
+const spritesheetCount = 7;
 const spritesheetFiles = Array.from({ length: spritesheetCount }, (_, i) =>
   spritesheetPattern.replace("{n}", String(i))
 );
 
 // Bday atlas has 475 frames total (vs. Raven's 1000); hold/outro frames scaled proportionally from Raven's 726/727.
 const totalFrames = 475;
-const holdFrame = 365;
-const outroStartFrame = 366;
+const holdFrame = 360;
+const outroStartFrame = 361;
 const startFrame = 0;
 
 // Animation configuration
 const animationConfig = {
-  path: "images/originalMusicRavenBday",
+  path: "images/originalMusicRavenBdayHat",
   spritesheetFiles,
   totalFrames,
   fps: 30,
