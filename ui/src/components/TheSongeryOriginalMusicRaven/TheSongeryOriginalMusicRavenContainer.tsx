@@ -11,9 +11,10 @@ export interface IProps {
 
 const isExtendedBday = () => {
     const now = new Date();
-    if (now.getMonth() === 7 && now.getDate() >= 20 && now.getDate() <= 24) {
+    if (now.getMonth() === 7 && now.getDate() >= 20 && now.getDate() <= 31) {
         return true;
     }
+    return false;
 }
 
 const isTodayBday = () => {
@@ -26,11 +27,10 @@ const isTodayBday = () => {
 
 const isHalloweenPeriod = () => {
     const now = new Date();
-    // September 26 (8, 26) to November 1 (10, 1) inclusive
     const month = now.getMonth();
     const day = now.getDate();
     if (
-        (month === 8 && day >= 26) || // Sept 26-30
+        (month === 8 && day >= 11) || // Sept 11-30
         (month === 9) ||              // All of October
         (month === 10 && day === 1)   // Nov 1
     ) {
