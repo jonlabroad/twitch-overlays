@@ -8,6 +8,7 @@
   ./render.ps1 -Start 700 -End 760      # a range (pre-rolls from 0, so frames match a full render)
   ./render.ps1 -Layers Back,Front,Debug -NoMovie
   ./render.ps1 -Build                   # (re)run project setup + scene builder first
+  ./render.ps1 -Build -ResetExample     # ...and recreate the example snow
 #>
 param(
     [int]$Start = -1,
@@ -16,6 +17,7 @@ param(
     [switch]$NoMovie,
     [switch]$NoComposite,
     [switch]$Build,
+    [switch]$ResetExample,
     [string]$Scene = "Assets/Xmas/Scenes/Xmas.unity",
     [string]$Unity = ""
 )
@@ -46,7 +48,9 @@ function Invoke-Unity([string[]]$UnityArgs, [string]$LogName) {
 }
 
 if ($Build) {
-    Invoke-Unity @("-executeMethod", "TheSongery.Xmas.Editor.XmasSceneBuilder.BuildCli") "build.log"
+    $buildArgs = @("-executeMethod", "TheSongery.Xmas.Editor.XmasSceneBuilder.BuildCli")
+    if ($ResetExample) { $buildArgs += "-resetExample" }
+    Invoke-Unity $buildArgs "build.log"
 }
 
 $renderArgs = @("-executeMethod", "TheSongery.OverlayKit.Editor.OverlayCli.RenderAll", "-overlayScene", $Scene)

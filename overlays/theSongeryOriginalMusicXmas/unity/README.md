@@ -61,7 +61,11 @@ shaders render onto a transparent target with wrong alpha (dark fringes). Tick *
 **Animation:**
 - **Keyframes:** put Animation tracks on the Timeline.
 - **Code:** implement `IOverlayFrameDriven.ApplyFrame(ctx)`. It's called with the exact frame during scrubbing, playback and rendering. It must be deterministic and idempotent (the same frame twice is a no-op).
-- **Particles:** add `DeterministicParticles` next to a ParticleSystem. It sets a fixed seed and steps once per frame, and can stop emitting in time to be clear before a marker (`hold` by default).
+- **Particles:** add `DeterministicParticles` next to a ParticleSystem. It sets a fixed seed and steps once per frame over a window:
+  - **Start:** a frame or a marker such as `outroStart`.
+  - **Prewarm:** simulates ahead so the canvas is already covered when the effect appears.
+  - **Fade in.**
+  - **End:** a frame or a marker such as `hold`. Either fade out (opacity reaches 0 at the end frame) or let the particles clear on their own.
 
 **Timing:** everything is optional and lives in `XmasProfile → Timing`.
 - **Markers:** `nameWriteEnd`, `crowLand`, `hold` (726), `outroStart` (727), `crowTakeoff`, `nameUnwriteStart`, plus your own. Each has an optional pixel position.

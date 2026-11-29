@@ -34,10 +34,11 @@ namespace TheSongery.Xmas.Editor
         [MenuItem("Tools/Overlay/Xmas/Rebuild Example Snow", priority = 101)]
         public static void RebuildExampleMenu() => Build(true);
 
+        /// <summary>Pass -resetExample to recreate the example snow.</summary>
         public static void BuildCli() => OverlayCli.Run(() =>
         {
             OverlayProjectSetup.Run();
-            Build(false);
+            Build(OverlayCli.Flag("-resetExample"));
         });
 
         public static void Build(bool resetExample)
@@ -80,28 +81,37 @@ namespace TheSongery.Xmas.Editor
         // ------------------------------------------------------------------ example effect
 
         /// <summary>
-        /// Deliberately trivial: far flakes behind the logo, a few big soft flakes in front. Emission is tied to
-        /// the "hold" marker, so the canvas is clear of flakes by the hold frame.
+        /// Deliberately trivial: far flakes behind the logo, a few big soft flakes in front, in two windows:
+        ///  - intro: frame 0 until the "hold" marker (gone by the frozen frame);
+        ///  - outro: "outroStart" until the last frame (React leaves the last frame up).
+        /// Each is prewarmed (canvas already covered) and fades in/out, so snow comes and goes quickly.
+        /// The hold frame itself has no snow.
+        /// Existing systems are left alone; missing ones are created (use "Rebuild Example Snow" to reset all).
         /// </summary>
         static void BuildExampleSnow(OverlayProfile profile, bool reset)
         {
             var effects = OverlaySceneBuilder.GetOrCreateChild(null, "Effects");
             var example = effects.transform.Find("ExampleSnow");
-            if (example && reset) { Object.DestroyImmediate(example.gameObject); example = null; }
-            if (example) return;
+            if (example && reset) Object.DestroyImmediate(example.gameObject);
 
-            var root = OverlaySceneBuilder.GetOrCreateChild(effects.transform, "ExampleSnow");
+            var root = OverlaySceneBuilder.GetOrCreateChild(effects.transform, "ExampleSnow").transform;
             var mat = OverlaySceneBuilder.EnsureMaterial(ExampleFolder + "/SnowFlake.mat", OverlaySceneBuilder.SoftDot);
 
-            MakeSnow(root.transform, "BackFlakes", "FX_Back", profile, mat, seed: 11,
-                rate: 45f, sizePx: new Vector2(7, 12), speed: new Vector2(0.9f, 1.3f), drift: 0.12f,
-                lifetime: 6f, alpha: 0.65f, noise: 0.12f);
-            MakeSnow(root.transform, "FrontFlakes", "FX_Front", profile, mat, seed: 23,
-                rate: 3f, sizePx: new Vector2(40, 70), speed: new Vector2(1.6f, 2.2f), drift: 0.25f,
-                lifetime: 3.5f, alpha: 0.55f, noise: 0.3f);
+            foreach (var outro in new[] { false, true })
+            {
+                string prefix = outro ? "Outro" : "";
+                if (!root.Find(prefix + "BackFlakes"))
+                    MakeSnow(root, prefix + "BackFlakes", "FX_Back", profile, mat, seed: outro ? 31u : 11u, outro,
+                        rate: 45f, sizePx: new Vector2(7, 12), speed: new Vector2(0.9f, 1.3f), drift: 0.12f,
+                        lifetime: 6f, alpha: 0.65f, noise: 0.12f);
+                if (!root.Find(prefix + "FrontFlakes"))
+                    MakeSnow(root, prefix + "FrontFlakes", "FX_Front", profile, mat, seed: outro ? 43u : 23u, outro,
+                        rate: 3f, sizePx: new Vector2(40, 70), speed: new Vector2(1.6f, 2.2f), drift: 0.25f,
+                        lifetime: 3.5f, alpha: 0.55f, noise: 0.3f);
+            }
         }
 
-        static void MakeSnow(Transform parent, string name, string layer, OverlayProfile profile, Material mat, uint seed,
+        static void MakeSnow(Transform parent, string name, string layer, OverlayProfile profile, Material mat, uint seed, bool outro,
             float rate, Vector2 sizePx, Vector2 speed, float drift, float lifetime, float alpha, float noise)
         {
             var px = profile.Pixels;
@@ -162,9 +172,23 @@ namespace TheSongery.Xmas.Editor
 
             var det = go.GetOrAdd<DeterministicParticles>();
             det.seed = seed;
-            det.startFrame = 0;
-            det.finishBeforeMarker = OverlayTiming.Hold;
-            det.clearBeforeMarker = true;
+            // Prewarm a full lifetime so the canvas is already covered, then fade in/out quickly.
+            det.prewarmFrames = Mathf.CeilToInt(lifetime * profile.fps);
+            det.fadeInFrames = 30;
+            det.endMode = DeterministicParticles.EndMode.FadeOut;
+            det.fadeOutFrames = 45;
+            if (outro)
+            {
+                det.startMarker = OverlayTiming.OutroStart; // 727: fresh after the frozen frame
+                det.endMarker = "";
+                det.endFrame = -1;                         // gone by the last frame (React leaves it up)
+            }
+            else
+            {
+                det.startMarker = "";
+                det.startFrame = 0;
+                det.endMarker = OverlayTiming.Hold;        // gone by the frozen frame (726)
+            }
             det.Invalidate();
 
             OverlaySceneBuilder.SetLayerRecursive(go, layer);

@@ -204,3 +204,10 @@ Not verified here (needs the GUI):
 - Importing the layers into Resolve.
 
 **Update:** the GitHub LFS budget was exhausted, so Git LFS is **not used for now**. All binaries are plain git blobs. Re-enable by adding `filter=lfs` rules to `overlays/.gitattributes` once the budget is raised.
+
+**Update: snow in two windows.** The example snow runs in the intro (frame 0 until hold, gone by 726) and in the outro (727 until 948, gone by the last frame). The frozen frame 726 and the last frame 948 are fully transparent.
+- **Instant coverage:** each window is prewarmed by one particle lifetime, so the canvas is already covered when the snow appears.
+- **Fades:** 30 frames in, 45 frames out.
+- **Why fade instead of letting flakes fall off:** the outro is shorter than a flake's fall time, and React leaves the last frame on screen.
+- **Component changes:** `DeterministicParticles` gained a start marker, prewarm, fade in, and an end marker with an `EndMode` of FadeOut or LetClear.
+- **Rebuild:** `render.ps1 -Build -ResetExample` recreates the example.
