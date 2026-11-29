@@ -232,6 +232,39 @@ Menu stubs are installed (`davinci/install.ps1`, entries `1 Probe`, `2 Probe Ren
 4. **Save Comp** (Fusion page): saves the GUI edits back to git.
 5. **Hat Check** (Fusion page): renders the hat check frames.
 
+## 7b. Status: steps 3–6 written (2026-11-29), awaiting the first run in Resolve
+- **Comp:** `fusion/Xmas.comp` has 23 nodes, in clipboard format with `XmasRoot:`/`RavenBase:` tokens.
+  - The hat-track nodes are copied verbatim from St Paddy's `fusion.txt` and renamed to `Hat_*`.
+  - Checked with fuscript's `bmd.readstring`: every connection points at a node that exists, every node is the expected type, and the tokens expand and convert back exactly.
+- **Hat assets:**
+  - `assets/hat-template.png` (970×801): anchor at (480, 620), which gives `Hat_Fit` a pivot of (0.4954, 0.2253). The brim is 882 px wide.
+  - `assets/hat-stpaddys.png` and `assets/hat.png`, both currently the St Paddy's hat.
+  - The generator is `tools/make_hat_template.py`.
+  - **No `.xcf`:** to use the template, open the PNG in GIMP and draw on a new layer.
+- **Scripts:** `build_project.lua`, `load_comp.lua`, `render.lua` and `xmas_config.lua`. The menu now has 1 Build, 2 Load Comp and 3 Render; the probe entries were removed.
+- **Verifier:** `verify.py` and `verify.ps1`, with a git-ignored `davinci/.venv` (numpy + pillow). I self-tested it on synthetic outputs.
+- **Found by the verifier:** the Unity layers are **not empty at frame 947** (Back alpha 6/255, Front 3/255). The step 001 fade ends at 948, but React holds 947 on screen. The fix is upstream in the Unity profile: make the outro end marker 947.
+
+## 7c. First Resolve run (2026-11-29)
+- **Pipeline works:** Build, Load Comp (the scripted Paste worked from the Fusion page) and Render all ran. The render produced 948 + 948 frames in 180 s.
+- **Verified:**
+  - Without the hat, the output is identical to Back + logo + Front.
+  - The export is a clean downscale of the native output.
+- **Hat bug:** a Fusion Transform keeps its input size, so `Hat_Track` outputs a 970×801 frame, not 1410×502. St Paddy's merged that frame centred, at pixel size, onto a 1410×502 canvas. My `Hat_Resize` stretched it instead.
+  - **Fix:** `Hat_Canvas` (1410×502) and `Hat_Place` (Merge) go before `Hat_Resize`.
+  - **Model check:** a model of that merge predicts the St Paddy's hat position within about 1 px at 5 frames.
+  - **New check:** `verify.py` now compares the hat's position and size with St Paddy's `export/`, within 2 px.
+- **Frame 947 snow fix (Unity):**
+  - New built-in timing marker `lastShown` = 947, React's last frame, which stays on screen.
+  - The outro snow now ends at that marker instead of at the profile's last frame (948).
+  - Needs `unity/render.ps1 -Build -ResetExample` with the Unity editor closed.
+- **Second Resolve run:** everything passes. The hat is within 1 px of St Paddy's, and there's no snow at 726 or 947.
+  - Unity was re-rendered with the marker. Only the end markers and the outro length (−1 frame) changed in the scene.
+- **Early-hat fix:**
+  - The St Paddy's `Size` spline holds 0.02 before its first key (170), so a tiny hat showed on frames 0–169. The St Paddy's export has no hat before 170.
+  - Fix: `Hat_TrackSize` [169] = 0.
+  - New check: `verify.py` now also checks the hat is visible on exactly the St Paddy's frames (170–852).
+
 ## 8. Risks
 - **Path maps, `comp:Render()`, clip offset:** resolved by the probe (§7a).
 - **Paste on the active comp:** still to confirm. If `comp:Paste()` also fails from the Fusion page, **2 Load Comp** rebuilds the tools from the parsed table with `AddTool` and sets their inputs. That needs extra code for splines and the hat's PolyPath.

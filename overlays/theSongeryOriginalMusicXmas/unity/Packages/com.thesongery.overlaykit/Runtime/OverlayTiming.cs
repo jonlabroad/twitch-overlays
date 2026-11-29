@@ -86,9 +86,13 @@ namespace TheSongery.OverlayKit
         public const string OutroStart = "outroStart";
         public const string CrowTakeoff = "crowTakeoff";
         public const string NameUnwriteStart = "nameUnwriteStart";
+        /// <summary>The last frame the player shows; it stays on screen after the outro, so effects
+        /// must be fully gone by it. Not necessarily the last rendered frame (the base folder can be
+        /// one frame longer than what the player plays).</summary>
+        public const string LastShown = "lastShown";
 
         public static readonly string[] BuiltInMarkers =
-            { NameWriteEnd, CrowLand, Hold, OutroStart, CrowTakeoff, NameUnwriteStart };
+            { NameWriteEnd, CrowLand, Hold, OutroStart, CrowTakeoff, NameUnwriteStart, LastShown };
 
         public List<FrameMarker> markers = new List<FrameMarker>();
         public List<LetterTiming> letters = new List<LetterTiming>();

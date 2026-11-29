@@ -45,6 +45,35 @@ function U.write(p, text)
   f:close()
 end
 
+function U.read(p)
+  local f = io.open(p, "rb")
+  if not f then return nil end
+  local s = f:read("*a")
+  f:close()
+  return s
+end
+
+-- Plain (non-pattern) global replace.
+function U.replace(s, find, repl)
+  local out, i = {}, 1
+  while true do
+    local a, b = s:find(find, i, true)
+    if not a then break end
+    out[#out + 1] = s:sub(i, a - 1)
+    out[#out + 1] = repl
+    i = b + 1
+  end
+  out[#out + 1] = s:sub(i)
+  return table.concat(out)
+end
+
+-- Run another repo script in the caller's environment (so it sees XMAS_ROOT, resolve, bmd, comp).
+function U.load(p)
+  local f = assert(loadfile(p))
+  setfenv(f, getfenv(2))
+  return f()
+end
+
 -- Escape a Windows path for use inside a Fusion .comp string literal.
 function U.compstr(p) return (p:gsub("\\", "\\\\")) end
 

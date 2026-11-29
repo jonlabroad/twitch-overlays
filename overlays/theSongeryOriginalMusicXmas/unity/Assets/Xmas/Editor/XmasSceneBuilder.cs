@@ -67,15 +67,31 @@ namespace TheSongery.Xmas.Editor
         static OverlayProfile EnsureProfile()
         {
             var profile = AssetDatabase.LoadAssetAtPath<OverlayProfile>(ProfilePath);
-            if (profile) return profile;
+            if (profile)
+            {
+                if (EnsureLastShown(profile)) { EditorUtility.SetDirty(profile); AssetDatabase.SaveAssets(); }
+                return profile;
+            }
 
             profile = ScriptableObject.CreateInstance<OverlayProfile>();
             profile.outputPrefix = "Xmas";
             profile.timing = OverlayTiming.CreateDefault();
             profile.timing.SetFrame(OverlayTiming.Hold, 726).note = "React: playToFrame(726), pauses here for the song.";
             profile.timing.SetFrame(OverlayTiming.OutroStart, 727).note = "React: setFrame(727) + play() when the song ends.";
+            EnsureLastShown(profile);
             AssetDatabase.CreateAsset(profile, ProfilePath);
             return profile;
+        }
+
+        /// <summary>React plays frames 0..947 (948 frames, like the St Paddy's export) and leaves 947 up;
+        /// the base folder has 949. Sets the marker if it isn't set yet. Returns true if it changed.</summary>
+        static bool EnsureLastShown(OverlayProfile profile)
+        {
+            profile.timing.EnsureBuiltInMarkers();
+            if (profile.timing.TryGetMarker(OverlayTiming.LastShown, out _)) return false;
+            profile.timing.SetFrame(OverlayTiming.LastShown, 947).note =
+                "React: last frame played (948 frames, 0..947); stays on screen after the outro.";
+            return true;
         }
 
         // ------------------------------------------------------------------ example effect
@@ -83,7 +99,7 @@ namespace TheSongery.Xmas.Editor
         /// <summary>
         /// Deliberately trivial: far flakes behind the logo, a few big soft flakes in front, in two windows:
         ///  - intro: frame 0 until the "hold" marker (gone by the frozen frame);
-        ///  - outro: "outroStart" until the last frame (React leaves the last frame up).
+        ///  - outro: "outroStart" until the "lastShown" marker (947, the frame React leaves up).
         /// Each is prewarmed (canvas already covered) and fades in/out, so snow comes and goes quickly.
         /// The hold frame itself has no snow.
         /// Existing systems are left alone; missing ones are created (use "Rebuild Example Snow" to reset all).
@@ -180,8 +196,8 @@ namespace TheSongery.Xmas.Editor
             if (outro)
             {
                 det.startMarker = OverlayTiming.OutroStart; // 727: fresh after the frozen frame
-                det.endMarker = "";
-                det.endFrame = -1;                         // gone by the last frame (React leaves it up)
+                det.endMarker = OverlayTiming.LastShown;    // gone by 947, the frame React leaves up
+                det.endFrame = -1;                         // (fallback if the marker is unset: last frame)
             }
             else
             {

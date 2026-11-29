@@ -62,4 +62,11 @@ MonoBehaviour:
       hasPosition: 0
       pixel: {x: 0, y: 0}
       note: 
+    - name: lastShown
+      set: 1
+      frame: 947
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: 'React: last frame played (948 frames, 0..947); stays on screen after
+        the outro.'
     letters: []
