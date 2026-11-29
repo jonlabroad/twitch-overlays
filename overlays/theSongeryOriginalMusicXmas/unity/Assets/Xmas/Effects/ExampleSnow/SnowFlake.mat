@@ -30,7 +30,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _Additive: 0
-    - _Opacity: 1
+    - _Opacity: 0.05
     - _SourcePremultiplied: 0
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
