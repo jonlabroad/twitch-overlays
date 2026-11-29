@@ -1,0 +1,3 @@
+# Already committed as plain git blobs before LFS was set up; keep them out of LFS
+# (re-adding them as LFS would duplicate ~100 MB without removing it from history).
+*.png -filter binary

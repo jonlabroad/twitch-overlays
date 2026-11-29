@@ -1,0 +1,196 @@
+using TheSongery.OverlayKit;
+using TheSongery.OverlayKit.Editor;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+
+namespace TheSongery.Xmas.Editor
+{
+    /// <summary>
+    /// Builds the Christmas overlay scene: Tools > Overlay > Xmas > Build Scene.
+    /// Safe to re-run: repairs the rig/cameras/timeline, creates missing effects, leaves existing effects alone
+    /// (use "Rebuild Example Snow" to reset the example).
+    /// CLI: -executeMethod TheSongery.Xmas.Editor.XmasSceneBuilder.BuildCli
+    /// </summary>
+    public static class XmasSceneBuilder
+    {
+        const string Root = "Assets/Xmas";
+        const string ProfilePath = Root + "/XmasProfile.asset";
+        const string ScenePath = Root + "/Scenes/Xmas.unity";
+        const string TimelinePath = Root + "/Timeline/Xmas.playable";
+        const string ExampleFolder = Root + "/Effects/ExampleSnow";
+        const string DebugFolder = Root + "/Effects/Debug";
+
+        static OverlayLayer[] DefaultLayers => new[]
+        {
+            new OverlayLayer("Back", "FX_Back", LayerPlacement.BehindBase),
+            new OverlayLayer("Front", "FX_Front", LayerPlacement.InFrontOfBase),
+            new OverlayLayer("Debug", "FX_Debug", LayerPlacement.InFrontOfBase, render: false, showInPreview: false),
+        };
+
+        [MenuItem("Tools/Overlay/Xmas/Build Scene", priority = 100)]
+        public static void BuildMenu() => Build(false);
+
+        [MenuItem("Tools/Overlay/Xmas/Rebuild Example Snow", priority = 101)]
+        public static void RebuildExampleMenu() => Build(true);
+
+        public static void BuildCli() => OverlayCli.Run(() =>
+        {
+            OverlayProjectSetup.Run();
+            Build(false);
+        });
+
+        public static void Build(bool resetExample)
+        {
+            if (!Application.isBatchMode && !EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
+
+            OverlaySceneBuilder.EnsureFolder(Root + "/Scenes");
+            var profile = EnsureProfile();
+
+            var scene = AssetDatabase.LoadAssetAtPath<SceneAsset>(ScenePath)
+                ? EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single)
+                : EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+
+            var rig = OverlaySceneBuilder.BuildOrRepairRig(profile, DefaultLayers, TimelinePath);
+            BuildExampleSnow(profile, resetExample);
+            BuildDebugPattern(profile);
+
+            rig.Rebuild();
+            OverlaySceneBuilder.SyncMarkers(rig);
+            EditorSceneManager.SaveScene(scene, ScenePath);
+            OverlaySceneBuilder.AddSceneToBuildSettings(ScenePath);
+            AssetDatabase.SaveAssets();
+            Debug.Log($"[Xmas] Scene built: {ScenePath}");
+        }
+
+        static OverlayProfile EnsureProfile()
+        {
+            var profile = AssetDatabase.LoadAssetAtPath<OverlayProfile>(ProfilePath);
+            if (profile) return profile;
+
+            profile = ScriptableObject.CreateInstance<OverlayProfile>();
+            profile.outputPrefix = "Xmas";
+            profile.timing = OverlayTiming.CreateDefault();
+            profile.timing.SetFrame(OverlayTiming.Hold, 726).note = "React: playToFrame(726), pauses here for the song.";
+            profile.timing.SetFrame(OverlayTiming.OutroStart, 727).note = "React: setFrame(727) + play() when the song ends.";
+            AssetDatabase.CreateAsset(profile, ProfilePath);
+            return profile;
+        }
+
+        // ------------------------------------------------------------------ example effect
+
+        /// <summary>
+        /// Deliberately trivial: far flakes behind the logo, a few big soft flakes in front. Emission is tied to
+        /// the "hold" marker, so the canvas is clear of flakes by the hold frame.
+        /// </summary>
+        static void BuildExampleSnow(OverlayProfile profile, bool reset)
+        {
+            var effects = OverlaySceneBuilder.GetOrCreateChild(null, "Effects");
+            var example = effects.transform.Find("ExampleSnow");
+            if (example && reset) { Object.DestroyImmediate(example.gameObject); example = null; }
+            if (example) return;
+
+            var root = OverlaySceneBuilder.GetOrCreateChild(effects.transform, "ExampleSnow");
+            var mat = OverlaySceneBuilder.EnsureMaterial(ExampleFolder + "/SnowFlake.mat", OverlaySceneBuilder.SoftDot);
+
+            MakeSnow(root.transform, "BackFlakes", "FX_Back", profile, mat, seed: 11,
+                rate: 45f, sizePx: new Vector2(7, 12), speed: new Vector2(0.9f, 1.3f), drift: 0.12f,
+                lifetime: 6f, alpha: 0.65f, noise: 0.12f);
+            MakeSnow(root.transform, "FrontFlakes", "FX_Front", profile, mat, seed: 23,
+                rate: 3f, sizePx: new Vector2(40, 70), speed: new Vector2(1.6f, 2.2f), drift: 0.25f,
+                lifetime: 3.5f, alpha: 0.55f, noise: 0.3f);
+        }
+
+        static void MakeSnow(Transform parent, string name, string layer, OverlayProfile profile, Material mat, uint seed,
+            float rate, Vector2 sizePx, Vector2 speed, float drift, float lifetime, float alpha, float noise)
+        {
+            var px = profile.Pixels;
+            var go = OverlaySceneBuilder.GetOrCreateChild(parent, name);
+            go.transform.position = px.ToWorld(profile.width * 0.5f, -30f);
+            var ps = go.GetOrAdd<ParticleSystem>();
+            ps.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+
+            var main = ps.main;
+            main.playOnAwake = false;
+            main.loop = false;
+            main.startLifetime = lifetime;
+            main.startSpeed = 0f;
+            main.startSize = new ParticleSystem.MinMaxCurve(px.ToUnits(sizePx.x), px.ToUnits(sizePx.y));
+            main.startColor = new Color(0.93f, 0.96f, 1f, alpha);
+            main.gravityModifier = 0f;
+            main.simulationSpace = ParticleSystemSimulationSpace.World;
+            main.scalingMode = ParticleSystemScalingMode.Hierarchy;
+            main.maxParticles = 4000;
+
+            var emission = ps.emission;
+            emission.enabled = true;
+            emission.rateOverTime = rate;
+
+            var shape = ps.shape;
+            shape.enabled = true;
+            shape.shapeType = ParticleSystemShapeType.Box;
+            shape.scale = new Vector3(px.WorldSize.x + 1f, 0.05f, 0.05f);
+
+            var vel = ps.velocityOverLifetime;
+            vel.enabled = true;
+            vel.space = ParticleSystemSimulationSpace.World;
+            vel.x = new ParticleSystem.MinMaxCurve(-drift, drift);
+            vel.y = new ParticleSystem.MinMaxCurve(-speed.y, -speed.x);
+            vel.z = new ParticleSystem.MinMaxCurve(0f, 0f);
+
+            var nz = ps.noise;
+            nz.enabled = true;
+            nz.strength = noise;
+            nz.frequency = 0.6f;
+            nz.scrollSpeed = 0.25f;
+            nz.damping = true;
+
+            var col = ps.colorOverLifetime;
+            col.enabled = true;
+            var g = new Gradient();
+            g.SetKeys(new[] { new GradientColorKey(Color.white, 0f), new GradientColorKey(Color.white, 1f) },
+                new[] { new GradientAlphaKey(0f, 0f), new GradientAlphaKey(1f, 0.04f), new GradientAlphaKey(1f, 0.9f), new GradientAlphaKey(0f, 1f) });
+            col.color = g;
+
+            var r = go.GetComponent<ParticleSystemRenderer>();
+            r.sharedMaterial = mat;
+            r.renderMode = ParticleSystemRenderMode.Billboard;
+            r.alignment = ParticleSystemRenderSpace.View;
+            r.maxParticleSize = 1f;
+            r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+            r.receiveShadows = false;
+
+            var det = go.GetOrAdd<DeterministicParticles>();
+            det.seed = seed;
+            det.startFrame = 0;
+            det.finishBeforeMarker = OverlayTiming.Hold;
+            det.clearBeforeMarker = true;
+            det.Invalidate();
+
+            OverlaySceneBuilder.SetLayerRecursive(go, layer);
+        }
+
+        // ------------------------------------------------------------------ debug
+
+        static void BuildDebugPattern(OverlayProfile profile)
+        {
+            var effects = OverlaySceneBuilder.GetOrCreateChild(null, "Effects");
+            var dbg = OverlaySceneBuilder.GetOrCreateChild(effects.transform, "Debug");
+            if (dbg.transform.Find("Registration")) return;
+
+            var go = OverlaySceneBuilder.GetOrCreateChild(dbg.transform, "Registration");
+            go.GetOrAdd<MeshFilter>();
+            var mr = go.GetOrAdd<MeshRenderer>();
+            mr.sharedMaterials = new[]
+            {
+                OverlaySceneBuilder.EnsureMaterial(DebugFolder + "/DebugSolid.mat", null),
+                OverlaySceneBuilder.EnsureMaterial(DebugFolder + "/DebugAdditive.mat", null, additive: true),
+            };
+            mr.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+            var pattern = go.GetOrAdd<RegistrationPattern>();
+            pattern.profile = profile;
+            pattern.Rebuild();
+            OverlaySceneBuilder.SetLayerRecursive(go, "FX_Debug");
+        }
+    }
+}

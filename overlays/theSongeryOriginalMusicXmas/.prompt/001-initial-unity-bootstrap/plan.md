@@ -180,3 +180,25 @@ Unity.exe -batchmode -projectPath unity -executeMethod TheSongery.OverlayKit.Ove
 - **LFS migration:** `overlays/` is untracked today, so LFS applies cleanly from the first commit. No history rewrite is needed. The first push uploads about 100 MB of LFS data.
 - **Commit order:** commit the base frames and the empty project skeleton before any agent-driven scene changes, so there's a clean rollback point.
 - **URP alpha:** if URP alpha output turns out unreliable in step 4, switch to Built-in RP. It's deprecated-ish in Unity 6 but known to work (St Paddy's used it).
+
+## 9. As built (2026-11-29)
+Implemented on branch `xmas-unity-bootstrap`. Usage is documented in `unity/README.md`.
+
+Changes from the plan:
+- **Color space: Gamma**, not Linear. St Paddy's also used Gamma. Resolve's default timeline and the browser composite in gamma, so the Unity preview is identical to the final composite, and additive glows export exactly.
+- **Base frames are not in LFS.** They were already pushed to `origin/main` (315a13a) as plain blobs. Converting them would need a history rewrite or would store them twice. `overlays/baseRavenAnimation/.gitattributes` opts them out. Every other binary under `overlays/` goes to LFS.
+- **Partial renders don't wipe the folder.** Old PNGs are only deleted on full-range renders.
+- **Particles:** `DeterministicParticles` always steps one frame at a time from a fixed seed (no Control Track). Scrubbing, playback and rendering all take the same simulation path.
+
+Verified headless (batchmode):
+- **Debug layer pixel values are exact:** border at the edge pixels; `ff000080` for 50% red; alpha ramp 1→254; `ffffff80` for additive grey; correct orientation.
+- **Determinism:** a full render twice gives byte-identical PNGs (1,898 files). A partial render (600–601) matches the full render.
+- **Hold is clear:** both layers are fully transparent from frame 725, so the hold at 726 has no frozen flakes.
+- **ProRes:** 4444 with alpha, 949 frames. The preview mp4 has 949 frames.
+- **Timeline path:** `director.Evaluate()` drives the rig and particles to the exact frame. All 949 base frames are found.
+- **Speed:** a full render of 2 layers takes about 25 s.
+
+Not verified here (needs the GUI):
+- Game view preview composite and the Timeline window.
+- The HUD and the Scene view handles.
+- Importing the layers into Resolve.

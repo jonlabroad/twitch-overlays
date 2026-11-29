@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df8b90ca3e1814849ac1b8c26f32693d, type: 3}
+  m_Name: XmasProfile
+  m_EditorClassIdentifier: TheSongery.OverlayKit::TheSongery.OverlayKit.OverlayProfile
+  width: 1280
+  height: 456
+  pixelsPerUnit: 100
+  fps: 60
+  frameCountOverride: 0
+  fallbackFrameCount: 949
+  baseFramesFolder: ../../baseRavenAnimation/images
+  outputFolder: ../renders
+  outputPrefix: Xmas
+  ffmpegPath: 
+  previewBackground: {r: 0.12, g: 0.12, b: 0.14, a: 1}
+  sceneGuideOpacity: 0.6
+  timing:
+    markers:
+    - name: nameWriteEnd
+      set: 0
+      frame: 0
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: 
+    - name: crowLand
+      set: 0
+      frame: 0
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: 
+    - name: hold
+      set: 1
+      frame: 726
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: 'React: playToFrame(726), pauses here for the song.'
+    - name: outroStart
+      set: 1
+      frame: 727
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: 'React: setFrame(727) + play() when the song ends.'
+    - name: crowTakeoff
+      set: 0
+      frame: 0
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: 
+    - name: nameUnwriteStart
+      set: 0
+      frame: 0
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: 
+    letters: []

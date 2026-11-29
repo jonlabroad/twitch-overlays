@@ -1,0 +1,58 @@
+<#
+.SYNOPSIS
+  Headless render of the overlay layers (PNG sequences + ProRes 4444 + preview mp4).
+  Close the Unity editor on this project first (Unity can't open a project twice).
+
+.EXAMPLE
+  ./render.ps1                          # all frames, layers with render=true, movies + preview
+  ./render.ps1 -Start 700 -End 760      # a range (pre-rolls from 0, so frames match a full render)
+  ./render.ps1 -Layers Back,Front,Debug -NoMovie
+  ./render.ps1 -Build                   # (re)run project setup + scene builder first
+#>
+param(
+    [int]$Start = -1,
+    [int]$End = -1,
+    [string[]]$Layers = @(),
+    [switch]$NoMovie,
+    [switch]$NoComposite,
+    [switch]$Build,
+    [string]$Scene = "Assets/Xmas/Scenes/Xmas.unity",
+    [string]$Unity = ""
+)
+$ErrorActionPreference = "Stop"
+$project = $PSScriptRoot
+
+if (-not $Unity) {
+    $version = (Select-String -Path "$project/ProjectSettings/ProjectVersion.txt" -Pattern 'm_EditorVersion: (.+)').Matches[0].Groups[1].Value.Trim()
+    $Unity = "C:\Program Files\Unity\Hub\Editor\$version\Editor\Unity.exe"
+}
+if (-not (Test-Path $Unity)) { throw "Unity not found at $Unity (pass -Unity <path>)" }
+New-Item -ItemType Directory -Force "$project/Logs" | Out-Null
+
+function Invoke-Unity([string[]]$UnityArgs, [string]$LogName) {
+    $log = "$project/Logs/$LogName"
+    $all = @("-batchmode", "-projectPath", "`"$project`"", "-logFile", "`"$log`"") + $UnityArgs
+    Write-Host "Unity $($UnityArgs -join ' ')"
+    $p = Start-Process -FilePath $Unity -ArgumentList $all -Wait -PassThru -NoNewWindow
+    # Print our summary blocks ([OverlayKit]/[Xmas] line + its indented lines) and any errors.
+    $inBlock = $false
+    foreach ($line in Get-Content $log) {
+        if ($line -match '^\[(OverlayKit|Xmas)\]') { $inBlock = $true; $line; continue }
+        if ($inBlock -and $line -match '^  \S') { $line; continue }
+        $inBlock = $false
+        if ($line -match 'error CS|Exception:') { $line }
+    }
+    if ($p.ExitCode -ne 0) { throw "Unity exited with $($p.ExitCode). Full log: $log" }
+}
+
+if ($Build) {
+    Invoke-Unity @("-executeMethod", "TheSongery.Xmas.Editor.XmasSceneBuilder.BuildCli") "build.log"
+}
+
+$renderArgs = @("-executeMethod", "TheSongery.OverlayKit.Editor.OverlayCli.RenderAll", "-overlayScene", $Scene)
+if ($Start -ge 0) { $renderArgs += @("-overlayStart", $Start) }
+if ($End -ge 0) { $renderArgs += @("-overlayEnd", $End) }
+if ($Layers.Count -gt 0) { $renderArgs += @("-overlayLayers", ($Layers -join ",")) }
+if ($NoMovie) { $renderArgs += "-overlayNoMovie" }
+if ($NoComposite) { $renderArgs += "-overlayNoComposite" }
+Invoke-Unity $renderArgs "render.log"
