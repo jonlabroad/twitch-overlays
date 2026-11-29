@@ -265,6 +265,21 @@ Menu stubs are installed (`davinci/install.ps1`, entries `1 Probe`, `2 Probe Ren
   - Fix: `Hat_TrackSize` [169] = 0.
   - New check: `verify.py` now also checks the hat is visible on exactly the St Paddy's frames (170–852).
 
+## 7d. Remaining steps done (2026-11-29)
+- **Hat Check** (menu entry 4, `render_hat_check.lua`):
+  - Renders only the 12 check frames into `renders/hat-check/`. While it runs, SaveDelivery is switched off and SaveNative is pointed at the check folder; both are restored afterwards, and the restore is checked.
+  - `hat-check.ps1` and `tools/hat_check.py` build a side-by-side sheet against St Paddy's.
+  - The sheet was tested with stand-in frames from the real render: they match St Paddy's.
+- **Save Comp** (menu entry 5, `save_comp.lua` + `comp_io.lua`):
+  - `comp:Save()` to a temp file, `bmd.readfile`, then drop MediaIn/MediaOut/AudioDisplay, then a **deterministic writer** (sorted keys), then tokenize.
+  - Why a custom writer: `bmd.writestring` emits hash order, so every save would have reshuffled the whole file.
+  - Tested offline: semantically equal to the original, and idempotent (save → save gives the same text).
+  - `Xmas.comp` was rewritten once in this canonical form, about 940 lines. The content is identical, which was checked by parsing.
+  - The real run in Resolve is still to do.
+- **OBS preview:** `obs-preview.ps1` builds VP9-alpha WebMs: snow-only, and the full overlay with `-Full`. The user confirmed the WebM is transparent in OBS.
+- **Docs:** `davinci/README.md`, plus notes in the Unity README on `lastShown` and when snow edits are safe from a reset.
+- **No `.drp` snapshot in the repo:** Build backs up a `.drp` to `renders/_backups/` before replacing the project, and the project is reproducible from the scripts anyway.
+
 ## 8. Risks
 - **Path maps, `comp:Render()`, clip offset:** resolved by the probe (§7a).
 - **Paste on the active comp:** still to confirm. If `comp:Paste()` also fails from the Fusion page, **2 Load Comp** rebuilds the tools from the parsed table with `AddTool` and sets their inputs. That needs extra code for splines and the hat's PolyPath.

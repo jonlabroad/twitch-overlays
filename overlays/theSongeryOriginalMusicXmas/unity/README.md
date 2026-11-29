@@ -68,7 +68,8 @@ shaders render onto a transparent target with wrong alpha (dark fringes). Tick *
   - **End:** a frame or a marker such as `hold`. Either fade out (opacity reaches 0 at the end frame) or let the particles clear on their own.
 
 **Timing:** everything is optional and lives in `XmasProfile → Timing`.
-- **Markers:** `nameWriteEnd`, `crowLand`, `hold` (726), `outroStart` (727), `crowTakeoff`, `nameUnwriteStart`, plus your own. Each has an optional pixel position.
+- **Markers:** `nameWriteEnd`, `crowLand`, `hold` (726), `outroStart` (727), `crowTakeoff`, `nameUnwriteStart`, `lastShown` (947), plus your own. Each has an optional pixel position.
+  - **`lastShown`:** the last frame React plays. It stays on screen after the outro, so anything in the outro must be gone by it. Use it, not the end of the sequence: the base folder has 949 frames, but React plays 948 (0–947).
 - **Letters:** label, write/unwrite frame ranges, pixel bounds.
 - **From code:** `ctx.Timing.TryGetFrame("crowLand", out var f)`, `letter.WriteProgress(frame)`, `Timing.LetterAt(pixel)`.
 - **On the Timeline:** **Tools → Overlay → Sync Markers to Timeline** shows them while scrubbing. The profile stays the source of truth.
@@ -89,6 +90,10 @@ shaders render onto a transparent target with wrong alpha (dark fringes). Tick *
 ## Notes
 
 - `render.ps1` and the CLI need the editor to be **closed** on this project.
+- **Tuning the example snow:** edit the particle systems under `Effects/ExampleSnow` in the editor and save the scene. The intro and outro have separate systems (`BackFlakes` and `OutroBackFlakes` etc.).
+  - **Safe:** rendering, `render.ps1 -Build` and *Build Scene* keep your edits; they only create missing objects.
+  - **Wipes your edits:** `render.ps1 -ResetExample` and **Tools → Overlay → Xmas → Rebuild Example Snow** recreate the snow from the values in `XmasSceneBuilder.MakeSnow`. Copy settings you want to keep there.
+- **Next step:** the layers are composited in Resolve. See `../davinci/README.md`.
 - Particle systems you have *selected* in the editor may auto-simulate in the Scene view (Unity's particle preview). Deselect them to see the driven state.
 - The logo frames are read from disk on demand (never imported). After re-exporting them from Resolve, click **Rebuild preview** on the OverlayRig to drop cached frames.
 - ffmpeg is found on PATH; otherwise set `ffmpegPath` in the profile.

@@ -25,6 +25,8 @@ $entries = [ordered]@{
     '1 Build'     = 'build_project.lua'
     '2 Load Comp' = 'load_comp.lua'
     '3 Render'    = 'render.lua'
+    '4 Hat Check' = 'render_hat_check.lua'
+    '5 Save Comp' = 'save_comp.lua'
 }
 # The probe scripts (probe.lua etc., plan §7a) stay in the repo but are no longer in the menu.
 

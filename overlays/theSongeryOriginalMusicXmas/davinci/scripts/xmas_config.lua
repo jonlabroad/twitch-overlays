@@ -62,6 +62,11 @@ return function(U)
       MediaOut1 = "MediaOut",
     },
 
+    -- Hat Check: frames where a badly fitted hat shows (the hat is visible 170..852):
+    -- first frames, steep tilts, the flip-flop (503..596), max tilt 617, hold, takeoff.
+    hatCheckFrames = { 175, 250, 321, 450, 530, 591, 596, 617, 726, 800, 836, 846 },
+    hatCheckDir = U.join(ROOT, "renders", "hat-check"),
+
     logs = U.join(ROOT, "renders", "_logs"),
   }
 
