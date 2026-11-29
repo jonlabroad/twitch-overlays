@@ -1,0 +1,20 @@
+{
+    "name": "TheSongery.Xmas.Editor",
+    "rootNamespace": "TheSongery.Xmas.Editor",
+    "references": [
+        "TheSongery.OverlayKit",
+        "TheSongery.OverlayKit.Editor",
+        "Unity.Timeline"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
