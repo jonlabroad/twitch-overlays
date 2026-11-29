@@ -202,3 +202,5 @@ Not verified here (needs the GUI):
 - Game view preview composite and the Timeline window.
 - The HUD and the Scene view handles.
 - Importing the layers into Resolve.
+
+**Update:** the GitHub LFS budget was exhausted, so Git LFS is **not used for now**. All binaries are plain git blobs. Re-enable by adding `filter=lfs` rules to `overlays/.gitattributes` once the budget is raised.
