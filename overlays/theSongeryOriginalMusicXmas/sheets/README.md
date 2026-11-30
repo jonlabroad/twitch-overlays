@@ -1,7 +1,7 @@
 # Xmas overlay: spritesheets
 
-This folder packs the Resolve render (`../renders/export`, 948 frames of 1080×385) into the spritesheets the React overlay loads:
-`ui/public/images/originalMusicRavenXmas/TheSongeryOriginalMusicXmas-{0..6}.json` plus `.webp`, 73 MB in all.
+This folder packs the Resolve render (`../renders/export`, 948 frames of 1080×385, downscaled to 720×257) into the spritesheets the React overlay loads:
+`ui/public/images/originalMusicRavenXmas/TheSongeryOriginalMusicXmas-{0..2}.json` plus `.webp`, 37 MB in all.
 
 ## Flow
 

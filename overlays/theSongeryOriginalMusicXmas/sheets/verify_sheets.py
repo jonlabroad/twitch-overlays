@@ -1,7 +1,7 @@
 """Verify the shipped spritesheets against renders/export. Run via verify-sheets.ps1.
 
 Checks ui/public/images/originalMusicRavenXmas (what pack.ps1 writes):
-  1. layout   every frame 0..947 appears exactly once across the sheets, sourceSize 1080x385,
+  1. layout   every frame 0..947 appears exactly once across the sheets, sourceSize 720x257,
               not rotated, inside the sheet, no two frames overlapping, sheet size == meta.size
   2. pixels   each frame is cut back out of its sheet and compared with renders/export, in
               premultiplied RGBA (colour under fully transparent pixels doesn't matter). The
@@ -31,12 +31,15 @@ PREFIX = "TheSongeryOriginalMusicXmas"
 TEXTURE = "TheSongeryOriginalMusicXmas"
 FOLDER = "export"
 FIRST, LAST = 0, 947
-W, H = 1080, 385
+W, H = 1080, 385          # the render
+OUT_W = 720                # must match outWidth in pack.mjs
+OUT_H = round(H * OUT_W / W)
+MAX_MEAN = 3.5  # downscaled sheets: mean error vs the PIL-resized render (measured 2.4)
 MAX_ERROR = 8  # near-lossless WebP measured max 6/255
 
-# compare.png: frames x crop (x, y, w, h) in the 1080x385 frame, enlarged by ZOOM
+# compare.png: frames x crop (x, y, w, h) in the downscaled frame, enlarged by ZOOM
 COMPARE_FRAMES = (60, 400, 726, 800)
-COMPARE_CROP = (600, 40, 220, 150)  # crow + hat, "Songery" lettering, snow
+COMPARE_CROP = (400, 27, 147, 100)  # crow + hat, "Songery" lettering, snow
 ZOOM = 3
 BG = (24, 24, 27)
 
@@ -59,7 +62,11 @@ def premul(rgba):
 
 
 def load_source(n):
-    return np.asarray(Image.open(EXPORT / f"{PREFIX}{n:04d}.png").convert("RGBA"))
+    """The render, downscaled like pack.mjs does (Lanczos, premultiplied alpha)."""
+    im = Image.open(EXPORT / f"{PREFIX}{n:04d}.png").convert("RGBA")
+    if (OUT_W, OUT_H) != (W, H):
+        im = im.convert("RGBa").resize((OUT_W, OUT_H), Image.Resampling.LANCZOS).convert("RGBA")
+    return np.asarray(im)
 
 
 def sheets_of(directory):
@@ -89,11 +96,11 @@ def check_layout(name, sheets):
             if n in where:
                 problems.append(f"frame {n} appears twice")
             where[n] = (si, fr)
-            if (src["w"], src["h"]) != (W, H):
+            if (src["w"], src["h"]) != (OUT_W, OUT_H):
                 problems.append(f"{k}: sourceSize {src}")
             if fr["rotated"]:
                 problems.append(f"{k}: rotated")
-            if (sss["w"], sss["h"]) != (f["w"], f["h"]) or sss["x"] + sss["w"] > W or sss["y"] + sss["h"] > H:
+            if (sss["w"], sss["h"]) != (f["w"], f["h"]) or sss["x"] + sss["w"] > OUT_W or sss["y"] + sss["h"] > OUT_H:
                 problems.append(f"{k}: spriteSourceSize {sss} vs frame {f}")
             if f["x"] < 0 or f["y"] < 0 or f["x"] + f["w"] > size["w"] or f["y"] + f["h"] > size["h"]:
                 problems.append(f"{k}: frame {f} outside sheet {size}")
@@ -119,7 +126,7 @@ def check_layout(name, sheets):
 
 def cut(sheet_img, fr):
     f, sss = fr["frame"], fr["spriteSourceSize"]
-    out = np.zeros((H, W, 4), np.uint8)
+    out = np.zeros((OUT_H, OUT_W, 4), np.uint8)
     out[sss["y"]:sss["y"] + f["h"], sss["x"]:sss["x"] + f["w"]] = sheet_img[f["y"]:f["y"] + f["h"], f["x"]:f["x"] + f["w"]]
     return out
 
@@ -159,8 +166,13 @@ def check_pixels(name, sheets, where, keep):
     stats = dict(max=max_err, worst_frame=worst[1], mean_rgb=mean_rgb, mean_a=mean_a,
                  p999_rgb=percentile(hist_rgb, 0.999), p999_a=percentile(hist_a, 0.999),
                  p9999_rgb=percentile(hist_rgb, 0.9999))
-    ok = max_err <= MAX_ERROR
-    say(f"{'PASS' if ok else 'FAIL'}  {name}: pixels max error {max_err} (frame {worst[1]}, limit {MAX_ERROR}), "
+    if (OUT_W, OUT_H) == (W, H):
+        ok = max_err <= MAX_ERROR
+    else:
+        # The reference is resized by PIL, the sheets by sharp: the two resamplers place Lanczos
+        # ringing differently, so a per-pixel max is meaningless. Gate on the mean instead.
+        ok = mean_rgb <= MAX_MEAN and mean_a <= MAX_MEAN
+    say(f"{'PASS' if ok else 'FAIL'}  {name}: pixels max error {max_err} (frame {worst[1]}), "
         f"mean rgb {mean_rgb:.3f} a {mean_a:.3f}, 99.9% rgb {stats['p999_rgb']} a {stats['p999_a']}")
     return ok, stats, kept
 

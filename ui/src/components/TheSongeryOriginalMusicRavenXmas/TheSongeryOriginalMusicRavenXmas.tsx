@@ -14,7 +14,7 @@ function isOriginal(currentListSongRef: any) {
 }
 
 const spritesheetPattern = "TheSongeryOriginalMusicXmas-{n}.json";
-const spritesheetCount = 7; // sheets in public/images/originalMusicRavenXmas (pack.mjs --ship checks this)
+const spritesheetCount = 3; // sheets in public/images/originalMusicRavenXmas (pack.mjs --ship checks this)
 const spritesheetFiles = Array.from({ length: spritesheetCount }, (_, i) =>
   spritesheetPattern.replace("{n}", String(i))
 );

@@ -1,3527 +1,8183 @@
 {
   "frames": {
-    "export/TheSongeryOriginalMusicXmas0148.png": {
+    "export/TheSongeryOriginalMusicXmas0342.png": {
       "frame": {
         "x": 2,
         "y": 2,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0149.png": {
+    "export/TheSongeryOriginalMusicXmas0343.png": {
       "frame": {
-        "x": 1086,
+        "x": 726,
         "y": 2,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0150.png": {
+    "export/TheSongeryOriginalMusicXmas0344.png": {
       "frame": {
-        "x": 2170,
+        "x": 1450,
         "y": 2,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0151.png": {
+    "export/TheSongeryOriginalMusicXmas0345.png": {
       "frame": {
-        "x": 3254,
+        "x": 2174,
         "y": 2,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0152.png": {
+    "export/TheSongeryOriginalMusicXmas0346.png": {
       "frame": {
-        "x": 4338,
+        "x": 2898,
         "y": 2,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0153.png": {
+    "export/TheSongeryOriginalMusicXmas0347.png": {
       "frame": {
-        "x": 5422,
+        "x": 3622,
         "y": 2,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0154.png": {
+    "export/TheSongeryOriginalMusicXmas0348.png": {
       "frame": {
-        "x": 6506,
+        "x": 4346,
         "y": 2,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0155.png": {
+    "export/TheSongeryOriginalMusicXmas0349.png": {
+      "frame": {
+        "x": 5070,
+        "y": 2,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0350.png": {
+      "frame": {
+        "x": 5794,
+        "y": 2,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0351.png": {
+      "frame": {
+        "x": 6518,
+        "y": 2,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0352.png": {
+      "frame": {
+        "x": 7242,
+        "y": 2,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0353.png": {
       "frame": {
         "x": 2,
-        "y": 391,
-        "w": 1080,
-        "h": 385
+        "y": 263,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0156.png": {
+    "export/TheSongeryOriginalMusicXmas0354.png": {
       "frame": {
-        "x": 1086,
-        "y": 391,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 263,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0157.png": {
+    "export/TheSongeryOriginalMusicXmas0355.png": {
       "frame": {
-        "x": 2170,
-        "y": 391,
-        "w": 1080,
-        "h": 385
+        "x": 1450,
+        "y": 263,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0158.png": {
+    "export/TheSongeryOriginalMusicXmas0356.png": {
       "frame": {
-        "x": 3254,
-        "y": 391,
-        "w": 1080,
-        "h": 385
+        "x": 2174,
+        "y": 263,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0159.png": {
+    "export/TheSongeryOriginalMusicXmas0396.png": {
       "frame": {
-        "x": 4338,
-        "y": 391,
-        "w": 1080,
-        "h": 385
+        "x": 2898,
+        "y": 263,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0160.png": {
+    "export/TheSongeryOriginalMusicXmas0397.png": {
       "frame": {
-        "x": 5422,
-        "y": 391,
-        "w": 1080,
-        "h": 385
+        "x": 3622,
+        "y": 263,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0161.png": {
+    "export/TheSongeryOriginalMusicXmas0398.png": {
       "frame": {
-        "x": 6506,
-        "y": 391,
-        "w": 1080,
-        "h": 385
+        "x": 4346,
+        "y": 263,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0162.png": {
+    "export/TheSongeryOriginalMusicXmas0399.png": {
       "frame": {
-        "x": 2,
-        "y": 780,
-        "w": 1080,
-        "h": 385
+        "x": 5070,
+        "y": 263,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0163.png": {
+    "export/TheSongeryOriginalMusicXmas0400.png": {
       "frame": {
-        "x": 1086,
-        "y": 780,
-        "w": 1080,
-        "h": 385
+        "x": 5794,
+        "y": 263,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0164.png": {
+    "export/TheSongeryOriginalMusicXmas0401.png": {
       "frame": {
-        "x": 2170,
-        "y": 780,
-        "w": 1080,
-        "h": 385
+        "x": 6518,
+        "y": 263,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0165.png": {
+    "export/TheSongeryOriginalMusicXmas0402.png": {
       "frame": {
-        "x": 3254,
-        "y": 780,
-        "w": 1080,
-        "h": 385
+        "x": 7242,
+        "y": 263,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0166.png": {
-      "frame": {
-        "x": 4338,
-        "y": 780,
-        "w": 1080,
-        "h": 385
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 1080,
-        "h": 385
-      },
-      "sourceSize": {
-        "w": 1080,
-        "h": 385
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "export/TheSongeryOriginalMusicXmas0167.png": {
-      "frame": {
-        "x": 5422,
-        "y": 780,
-        "w": 1080,
-        "h": 385
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 1080,
-        "h": 385
-      },
-      "sourceSize": {
-        "w": 1080,
-        "h": 385
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "export/TheSongeryOriginalMusicXmas0168.png": {
-      "frame": {
-        "x": 6506,
-        "y": 780,
-        "w": 1080,
-        "h": 385
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 1080,
-        "h": 385
-      },
-      "sourceSize": {
-        "w": 1080,
-        "h": 385
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "export/TheSongeryOriginalMusicXmas0169.png": {
+    "export/TheSongeryOriginalMusicXmas0403.png": {
       "frame": {
         "x": 2,
-        "y": 1169,
-        "w": 1080,
-        "h": 385
+        "y": 524,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0170.png": {
+    "export/TheSongeryOriginalMusicXmas0404.png": {
       "frame": {
-        "x": 1086,
-        "y": 1169,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 524,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0171.png": {
+    "export/TheSongeryOriginalMusicXmas0405.png": {
       "frame": {
-        "x": 2170,
-        "y": 1169,
-        "w": 1080,
-        "h": 385
+        "x": 1450,
+        "y": 524,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0172.png": {
+    "export/TheSongeryOriginalMusicXmas0406.png": {
       "frame": {
-        "x": 3254,
-        "y": 1169,
-        "w": 1080,
-        "h": 385
+        "x": 2174,
+        "y": 524,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0173.png": {
+    "export/TheSongeryOriginalMusicXmas0407.png": {
       "frame": {
-        "x": 4338,
-        "y": 1169,
-        "w": 1080,
-        "h": 385
+        "x": 2898,
+        "y": 524,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0174.png": {
+    "export/TheSongeryOriginalMusicXmas0408.png": {
       "frame": {
-        "x": 5422,
-        "y": 1169,
-        "w": 1080,
-        "h": 385
+        "x": 3622,
+        "y": 524,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0175.png": {
+    "export/TheSongeryOriginalMusicXmas0409.png": {
       "frame": {
-        "x": 6506,
-        "y": 1169,
-        "w": 1080,
-        "h": 385
+        "x": 4346,
+        "y": 524,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0176.png": {
+    "export/TheSongeryOriginalMusicXmas0410.png": {
       "frame": {
-        "x": 2,
-        "y": 1558,
-        "w": 1080,
-        "h": 385
+        "x": 5070,
+        "y": 524,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0177.png": {
+    "export/TheSongeryOriginalMusicXmas0411.png": {
       "frame": {
-        "x": 2,
-        "y": 1947,
-        "w": 1080,
-        "h": 385
+        "x": 5794,
+        "y": 524,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0178.png": {
+    "export/TheSongeryOriginalMusicXmas0412.png": {
       "frame": {
-        "x": 2,
-        "y": 2336,
-        "w": 1080,
-        "h": 385
+        "x": 6518,
+        "y": 524,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0179.png": {
+    "export/TheSongeryOriginalMusicXmas0413.png": {
       "frame": {
-        "x": 2,
-        "y": 2725,
-        "w": 1080,
-        "h": 385
+        "x": 7242,
+        "y": 524,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0180.png": {
-      "frame": {
-        "x": 2,
-        "y": 3114,
-        "w": 1080,
-        "h": 385
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 1080,
-        "h": 385
-      },
-      "sourceSize": {
-        "w": 1080,
-        "h": 385
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
-    "export/TheSongeryOriginalMusicXmas0181.png": {
+    "export/TheSongeryOriginalMusicXmas0414.png": {
       "frame": {
         "x": 2,
-        "y": 3503,
-        "w": 1080,
-        "h": 385
+        "y": 785,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0182.png": {
+    "export/TheSongeryOriginalMusicXmas0415.png": {
+      "frame": {
+        "x": 726,
+        "y": 785,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0416.png": {
+      "frame": {
+        "x": 1450,
+        "y": 785,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0417.png": {
+      "frame": {
+        "x": 2174,
+        "y": 785,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0418.png": {
+      "frame": {
+        "x": 2898,
+        "y": 785,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0419.png": {
+      "frame": {
+        "x": 3622,
+        "y": 785,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0420.png": {
+      "frame": {
+        "x": 4346,
+        "y": 785,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0421.png": {
+      "frame": {
+        "x": 5070,
+        "y": 785,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0422.png": {
+      "frame": {
+        "x": 5794,
+        "y": 785,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0423.png": {
+      "frame": {
+        "x": 6518,
+        "y": 785,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0424.png": {
+      "frame": {
+        "x": 7242,
+        "y": 785,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0425.png": {
       "frame": {
         "x": 2,
-        "y": 3892,
-        "w": 1080,
-        "h": 385
+        "y": 1046,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0183.png": {
+    "export/TheSongeryOriginalMusicXmas0426.png": {
       "frame": {
         "x": 2,
-        "y": 4281,
-        "w": 1080,
-        "h": 385
+        "y": 1307,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0184.png": {
+    "export/TheSongeryOriginalMusicXmas0427.png": {
       "frame": {
         "x": 2,
-        "y": 4670,
-        "w": 1080,
-        "h": 385
+        "y": 1568,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0185.png": {
+    "export/TheSongeryOriginalMusicXmas0428.png": {
       "frame": {
         "x": 2,
-        "y": 5059,
-        "w": 1080,
-        "h": 385
+        "y": 1829,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0186.png": {
+    "export/TheSongeryOriginalMusicXmas0429.png": {
       "frame": {
         "x": 2,
-        "y": 5448,
-        "w": 1080,
-        "h": 385
+        "y": 2090,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0187.png": {
+    "export/TheSongeryOriginalMusicXmas0430.png": {
       "frame": {
         "x": 2,
-        "y": 5837,
-        "w": 1080,
-        "h": 385
+        "y": 2351,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0188.png": {
+    "export/TheSongeryOriginalMusicXmas0431.png": {
       "frame": {
         "x": 2,
-        "y": 6226,
-        "w": 1080,
-        "h": 385
+        "y": 2612,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0189.png": {
+    "export/TheSongeryOriginalMusicXmas0432.png": {
       "frame": {
         "x": 2,
-        "y": 6615,
-        "w": 1080,
-        "h": 385
+        "y": 2873,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0190.png": {
+    "export/TheSongeryOriginalMusicXmas0433.png": {
       "frame": {
         "x": 2,
-        "y": 7004,
-        "w": 1080,
-        "h": 385
+        "y": 3134,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0191.png": {
+    "export/TheSongeryOriginalMusicXmas0434.png": {
       "frame": {
         "x": 2,
-        "y": 7393,
-        "w": 1080,
-        "h": 385
+        "y": 3395,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0192.png": {
+    "export/TheSongeryOriginalMusicXmas0435.png": {
       "frame": {
         "x": 2,
-        "y": 7782,
-        "w": 1080,
-        "h": 385
+        "y": 3656,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0193.png": {
+    "export/TheSongeryOriginalMusicXmas0436.png": {
       "frame": {
-        "x": 1086,
-        "y": 1558,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 3917,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0194.png": {
+    "export/TheSongeryOriginalMusicXmas0437.png": {
       "frame": {
-        "x": 2170,
-        "y": 1558,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 4178,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0195.png": {
+    "export/TheSongeryOriginalMusicXmas0438.png": {
       "frame": {
-        "x": 3254,
-        "y": 1558,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 4439,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0196.png": {
+    "export/TheSongeryOriginalMusicXmas0439.png": {
       "frame": {
-        "x": 4338,
-        "y": 1558,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 4700,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0197.png": {
+    "export/TheSongeryOriginalMusicXmas0440.png": {
       "frame": {
-        "x": 5422,
-        "y": 1558,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 4961,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0198.png": {
+    "export/TheSongeryOriginalMusicXmas0441.png": {
       "frame": {
-        "x": 6506,
-        "y": 1558,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 5222,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0199.png": {
+    "export/TheSongeryOriginalMusicXmas0442.png": {
       "frame": {
-        "x": 1086,
-        "y": 1947,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 5483,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0200.png": {
+    "export/TheSongeryOriginalMusicXmas0443.png": {
       "frame": {
-        "x": 2170,
-        "y": 1947,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 5744,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0201.png": {
+    "export/TheSongeryOriginalMusicXmas0444.png": {
       "frame": {
-        "x": 3254,
-        "y": 1947,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 6005,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0202.png": {
+    "export/TheSongeryOriginalMusicXmas0514.png": {
       "frame": {
-        "x": 4338,
-        "y": 1947,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 6266,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0203.png": {
+    "export/TheSongeryOriginalMusicXmas0515.png": {
       "frame": {
-        "x": 5422,
-        "y": 1947,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 6527,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0204.png": {
+    "export/TheSongeryOriginalMusicXmas0516.png": {
       "frame": {
-        "x": 6506,
-        "y": 1947,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 6788,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0205.png": {
+    "export/TheSongeryOriginalMusicXmas0517.png": {
       "frame": {
-        "x": 1086,
-        "y": 2336,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 7049,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0206.png": {
+    "export/TheSongeryOriginalMusicXmas0518.png": {
       "frame": {
-        "x": 2170,
-        "y": 2336,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 7310,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0207.png": {
+    "export/TheSongeryOriginalMusicXmas0519.png": {
       "frame": {
-        "x": 3254,
-        "y": 2336,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 7571,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0208.png": {
+    "export/TheSongeryOriginalMusicXmas0520.png": {
       "frame": {
-        "x": 4338,
-        "y": 2336,
-        "w": 1080,
-        "h": 385
+        "x": 2,
+        "y": 7832,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0209.png": {
+    "export/TheSongeryOriginalMusicXmas0521.png": {
       "frame": {
-        "x": 5422,
-        "y": 2336,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 1046,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0210.png": {
+    "export/TheSongeryOriginalMusicXmas0522.png": {
       "frame": {
-        "x": 6506,
-        "y": 2336,
-        "w": 1080,
-        "h": 385
+        "x": 1450,
+        "y": 1046,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0211.png": {
+    "export/TheSongeryOriginalMusicXmas0523.png": {
       "frame": {
-        "x": 1086,
-        "y": 2725,
-        "w": 1080,
-        "h": 385
+        "x": 2174,
+        "y": 1046,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0212.png": {
+    "export/TheSongeryOriginalMusicXmas0524.png": {
       "frame": {
-        "x": 1086,
-        "y": 3114,
-        "w": 1080,
-        "h": 385
+        "x": 2898,
+        "y": 1046,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0213.png": {
+    "export/TheSongeryOriginalMusicXmas0525.png": {
       "frame": {
-        "x": 1086,
-        "y": 3503,
-        "w": 1080,
-        "h": 385
+        "x": 3622,
+        "y": 1046,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0214.png": {
+    "export/TheSongeryOriginalMusicXmas0526.png": {
       "frame": {
-        "x": 1086,
-        "y": 3892,
-        "w": 1080,
-        "h": 385
+        "x": 4346,
+        "y": 1046,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0215.png": {
+    "export/TheSongeryOriginalMusicXmas0527.png": {
       "frame": {
-        "x": 1086,
-        "y": 4281,
-        "w": 1080,
-        "h": 385
+        "x": 5070,
+        "y": 1046,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0216.png": {
+    "export/TheSongeryOriginalMusicXmas0528.png": {
       "frame": {
-        "x": 1086,
-        "y": 4670,
-        "w": 1080,
-        "h": 385
+        "x": 5794,
+        "y": 1046,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0217.png": {
+    "export/TheSongeryOriginalMusicXmas0529.png": {
       "frame": {
-        "x": 1086,
-        "y": 5059,
-        "w": 1080,
-        "h": 385
+        "x": 6518,
+        "y": 1046,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0218.png": {
+    "export/TheSongeryOriginalMusicXmas0530.png": {
       "frame": {
-        "x": 1086,
-        "y": 5448,
-        "w": 1080,
-        "h": 385
+        "x": 7242,
+        "y": 1046,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0219.png": {
+    "export/TheSongeryOriginalMusicXmas0531.png": {
       "frame": {
-        "x": 1086,
-        "y": 5837,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 1307,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0220.png": {
+    "export/TheSongeryOriginalMusicXmas0532.png": {
       "frame": {
-        "x": 1086,
-        "y": 6226,
-        "w": 1080,
-        "h": 385
+        "x": 1450,
+        "y": 1307,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0221.png": {
+    "export/TheSongeryOriginalMusicXmas0533.png": {
       "frame": {
-        "x": 1086,
-        "y": 6615,
-        "w": 1080,
-        "h": 385
+        "x": 2174,
+        "y": 1307,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0222.png": {
+    "export/TheSongeryOriginalMusicXmas0534.png": {
       "frame": {
-        "x": 1086,
-        "y": 7004,
-        "w": 1080,
-        "h": 385
+        "x": 2898,
+        "y": 1307,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0223.png": {
+    "export/TheSongeryOriginalMusicXmas0535.png": {
       "frame": {
-        "x": 1086,
-        "y": 7393,
-        "w": 1080,
-        "h": 385
+        "x": 3622,
+        "y": 1307,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0224.png": {
+    "export/TheSongeryOriginalMusicXmas0536.png": {
       "frame": {
-        "x": 1086,
-        "y": 7782,
-        "w": 1080,
-        "h": 385
+        "x": 4346,
+        "y": 1307,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0225.png": {
+    "export/TheSongeryOriginalMusicXmas0537.png": {
       "frame": {
-        "x": 2170,
-        "y": 2725,
-        "w": 1080,
-        "h": 385
+        "x": 5070,
+        "y": 1307,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0226.png": {
+    "export/TheSongeryOriginalMusicXmas0538.png": {
       "frame": {
-        "x": 3254,
-        "y": 2725,
-        "w": 1080,
-        "h": 385
+        "x": 5794,
+        "y": 1307,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0227.png": {
+    "export/TheSongeryOriginalMusicXmas0539.png": {
       "frame": {
-        "x": 4338,
-        "y": 2725,
-        "w": 1080,
-        "h": 385
+        "x": 6518,
+        "y": 1307,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0228.png": {
+    "export/TheSongeryOriginalMusicXmas0540.png": {
       "frame": {
-        "x": 5422,
-        "y": 2725,
-        "w": 1080,
-        "h": 385
+        "x": 7242,
+        "y": 1307,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0229.png": {
+    "export/TheSongeryOriginalMusicXmas0541.png": {
       "frame": {
-        "x": 6506,
-        "y": 2725,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 1568,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0230.png": {
+    "export/TheSongeryOriginalMusicXmas0542.png": {
       "frame": {
-        "x": 2170,
-        "y": 3114,
-        "w": 1080,
-        "h": 385
+        "x": 1450,
+        "y": 1568,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0231.png": {
+    "export/TheSongeryOriginalMusicXmas0543.png": {
       "frame": {
-        "x": 3254,
-        "y": 3114,
-        "w": 1080,
-        "h": 385
+        "x": 2174,
+        "y": 1568,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0232.png": {
+    "export/TheSongeryOriginalMusicXmas0544.png": {
       "frame": {
-        "x": 4338,
-        "y": 3114,
-        "w": 1080,
-        "h": 385
+        "x": 2898,
+        "y": 1568,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0233.png": {
+    "export/TheSongeryOriginalMusicXmas0545.png": {
       "frame": {
-        "x": 5422,
-        "y": 3114,
-        "w": 1080,
-        "h": 385
+        "x": 3622,
+        "y": 1568,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0234.png": {
+    "export/TheSongeryOriginalMusicXmas0546.png": {
       "frame": {
-        "x": 6506,
-        "y": 3114,
-        "w": 1080,
-        "h": 385
+        "x": 4346,
+        "y": 1568,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0235.png": {
+    "export/TheSongeryOriginalMusicXmas0547.png": {
       "frame": {
-        "x": 2170,
-        "y": 3503,
-        "w": 1080,
-        "h": 385
+        "x": 5070,
+        "y": 1568,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0236.png": {
+    "export/TheSongeryOriginalMusicXmas0548.png": {
       "frame": {
-        "x": 3254,
-        "y": 3503,
-        "w": 1080,
-        "h": 385
+        "x": 5794,
+        "y": 1568,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0237.png": {
+    "export/TheSongeryOriginalMusicXmas0549.png": {
       "frame": {
-        "x": 4338,
-        "y": 3503,
-        "w": 1080,
-        "h": 385
+        "x": 6518,
+        "y": 1568,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0238.png": {
+    "export/TheSongeryOriginalMusicXmas0550.png": {
       "frame": {
-        "x": 5422,
-        "y": 3503,
-        "w": 1080,
-        "h": 385
+        "x": 7242,
+        "y": 1568,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0239.png": {
+    "export/TheSongeryOriginalMusicXmas0551.png": {
       "frame": {
-        "x": 6506,
-        "y": 3503,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 1829,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0240.png": {
+    "export/TheSongeryOriginalMusicXmas0552.png": {
       "frame": {
-        "x": 2170,
-        "y": 3892,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 2090,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0241.png": {
+    "export/TheSongeryOriginalMusicXmas0553.png": {
       "frame": {
-        "x": 2170,
-        "y": 4281,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 2351,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0242.png": {
+    "export/TheSongeryOriginalMusicXmas0554.png": {
       "frame": {
-        "x": 2170,
-        "y": 4670,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 2612,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0243.png": {
+    "export/TheSongeryOriginalMusicXmas0555.png": {
       "frame": {
-        "x": 2170,
-        "y": 5059,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 2873,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0244.png": {
+    "export/TheSongeryOriginalMusicXmas0556.png": {
       "frame": {
-        "x": 2170,
-        "y": 5448,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 3134,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0245.png": {
+    "export/TheSongeryOriginalMusicXmas0557.png": {
       "frame": {
-        "x": 2170,
-        "y": 5837,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 3395,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0246.png": {
+    "export/TheSongeryOriginalMusicXmas0558.png": {
       "frame": {
-        "x": 2170,
-        "y": 6226,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 3656,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0247.png": {
+    "export/TheSongeryOriginalMusicXmas0559.png": {
       "frame": {
-        "x": 2170,
-        "y": 6615,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 3917,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0248.png": {
+    "export/TheSongeryOriginalMusicXmas0560.png": {
       "frame": {
-        "x": 2170,
-        "y": 7004,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 4178,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0249.png": {
+    "export/TheSongeryOriginalMusicXmas0561.png": {
       "frame": {
-        "x": 2170,
-        "y": 7393,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 4439,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0250.png": {
+    "export/TheSongeryOriginalMusicXmas0562.png": {
       "frame": {
-        "x": 2170,
-        "y": 7782,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 4700,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0251.png": {
+    "export/TheSongeryOriginalMusicXmas0563.png": {
       "frame": {
-        "x": 3254,
-        "y": 3892,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 4961,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0252.png": {
+    "export/TheSongeryOriginalMusicXmas0564.png": {
       "frame": {
-        "x": 4338,
-        "y": 3892,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 5222,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0253.png": {
+    "export/TheSongeryOriginalMusicXmas0565.png": {
       "frame": {
-        "x": 5422,
-        "y": 3892,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 5483,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0254.png": {
+    "export/TheSongeryOriginalMusicXmas0566.png": {
       "frame": {
-        "x": 6506,
-        "y": 3892,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 5744,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0255.png": {
+    "export/TheSongeryOriginalMusicXmas0567.png": {
       "frame": {
-        "x": 3254,
-        "y": 4281,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 6005,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0256.png": {
+    "export/TheSongeryOriginalMusicXmas0568.png": {
       "frame": {
-        "x": 4338,
-        "y": 4281,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 6266,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0257.png": {
+    "export/TheSongeryOriginalMusicXmas0569.png": {
       "frame": {
-        "x": 5422,
-        "y": 4281,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 6527,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0258.png": {
+    "export/TheSongeryOriginalMusicXmas0570.png": {
       "frame": {
-        "x": 6506,
-        "y": 4281,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 6788,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0259.png": {
+    "export/TheSongeryOriginalMusicXmas0571.png": {
       "frame": {
-        "x": 3254,
-        "y": 4670,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 7049,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0260.png": {
+    "export/TheSongeryOriginalMusicXmas0572.png": {
       "frame": {
-        "x": 3254,
-        "y": 5059,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 7310,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0261.png": {
+    "export/TheSongeryOriginalMusicXmas0573.png": {
       "frame": {
-        "x": 3254,
-        "y": 5448,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 7571,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0262.png": {
+    "export/TheSongeryOriginalMusicXmas0574.png": {
       "frame": {
-        "x": 3254,
-        "y": 5837,
-        "w": 1080,
-        "h": 385
+        "x": 726,
+        "y": 7832,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0263.png": {
+    "export/TheSongeryOriginalMusicXmas0575.png": {
       "frame": {
-        "x": 3254,
-        "y": 6226,
-        "w": 1080,
-        "h": 385
+        "x": 1450,
+        "y": 1829,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0264.png": {
+    "export/TheSongeryOriginalMusicXmas0576.png": {
       "frame": {
-        "x": 3254,
-        "y": 6615,
-        "w": 1080,
-        "h": 385
+        "x": 2174,
+        "y": 1829,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0265.png": {
+    "export/TheSongeryOriginalMusicXmas0577.png": {
       "frame": {
-        "x": 3254,
-        "y": 7004,
-        "w": 1080,
-        "h": 385
+        "x": 2898,
+        "y": 1829,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0266.png": {
+    "export/TheSongeryOriginalMusicXmas0578.png": {
       "frame": {
-        "x": 3254,
-        "y": 7393,
-        "w": 1080,
-        "h": 385
+        "x": 3622,
+        "y": 1829,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0267.png": {
+    "export/TheSongeryOriginalMusicXmas0579.png": {
       "frame": {
-        "x": 3254,
-        "y": 7782,
-        "w": 1080,
-        "h": 385
+        "x": 4346,
+        "y": 1829,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0268.png": {
+    "export/TheSongeryOriginalMusicXmas0580.png": {
       "frame": {
-        "x": 4338,
-        "y": 4670,
-        "w": 1080,
-        "h": 385
+        "x": 5070,
+        "y": 1829,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0269.png": {
+    "export/TheSongeryOriginalMusicXmas0581.png": {
       "frame": {
-        "x": 5422,
-        "y": 4670,
-        "w": 1080,
-        "h": 385
+        "x": 5794,
+        "y": 1829,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0270.png": {
+    "export/TheSongeryOriginalMusicXmas0582.png": {
       "frame": {
-        "x": 6506,
-        "y": 4670,
-        "w": 1080,
-        "h": 385
+        "x": 6518,
+        "y": 1829,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0271.png": {
+    "export/TheSongeryOriginalMusicXmas0583.png": {
       "frame": {
-        "x": 4338,
-        "y": 5059,
-        "w": 1080,
-        "h": 385
+        "x": 7242,
+        "y": 1829,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0272.png": {
+    "export/TheSongeryOriginalMusicXmas0584.png": {
       "frame": {
-        "x": 5422,
-        "y": 5059,
-        "w": 1080,
-        "h": 385
+        "x": 1450,
+        "y": 2090,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0273.png": {
+    "export/TheSongeryOriginalMusicXmas0585.png": {
       "frame": {
-        "x": 6506,
-        "y": 5059,
-        "w": 1080,
-        "h": 385
+        "x": 2174,
+        "y": 2090,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0274.png": {
+    "export/TheSongeryOriginalMusicXmas0593.png": {
       "frame": {
-        "x": 4338,
-        "y": 5448,
-        "w": 1080,
-        "h": 385
+        "x": 2898,
+        "y": 2090,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0275.png": {
+    "export/TheSongeryOriginalMusicXmas0594.png": {
       "frame": {
-        "x": 5422,
-        "y": 5448,
-        "w": 1080,
-        "h": 385
+        "x": 3622,
+        "y": 2090,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0276.png": {
+    "export/TheSongeryOriginalMusicXmas0595.png": {
       "frame": {
-        "x": 6506,
-        "y": 5448,
-        "w": 1080,
-        "h": 385
+        "x": 4346,
+        "y": 2090,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0277.png": {
+    "export/TheSongeryOriginalMusicXmas0596.png": {
       "frame": {
-        "x": 4338,
-        "y": 5837,
-        "w": 1080,
-        "h": 385
+        "x": 5070,
+        "y": 2090,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0278.png": {
+    "export/TheSongeryOriginalMusicXmas0597.png": {
       "frame": {
-        "x": 4338,
-        "y": 6226,
-        "w": 1080,
-        "h": 385
+        "x": 5794,
+        "y": 2090,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0279.png": {
+    "export/TheSongeryOriginalMusicXmas0598.png": {
       "frame": {
-        "x": 4338,
-        "y": 6615,
-        "w": 1080,
-        "h": 385
+        "x": 6518,
+        "y": 2090,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0280.png": {
+    "export/TheSongeryOriginalMusicXmas0599.png": {
       "frame": {
-        "x": 4338,
-        "y": 7004,
-        "w": 1080,
-        "h": 385
+        "x": 7242,
+        "y": 2090,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0281.png": {
+    "export/TheSongeryOriginalMusicXmas0600.png": {
       "frame": {
-        "x": 4338,
-        "y": 7393,
-        "w": 1080,
-        "h": 385
+        "x": 1450,
+        "y": 2351,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0282.png": {
+    "export/TheSongeryOriginalMusicXmas0601.png": {
       "frame": {
-        "x": 4338,
-        "y": 7782,
-        "w": 1080,
-        "h": 385
+        "x": 2174,
+        "y": 2351,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0283.png": {
+    "export/TheSongeryOriginalMusicXmas0602.png": {
       "frame": {
-        "x": 5422,
-        "y": 5837,
-        "w": 1080,
-        "h": 385
+        "x": 2898,
+        "y": 2351,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0284.png": {
+    "export/TheSongeryOriginalMusicXmas0603.png": {
       "frame": {
-        "x": 6506,
-        "y": 5837,
-        "w": 1080,
-        "h": 385
+        "x": 3622,
+        "y": 2351,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0285.png": {
+    "export/TheSongeryOriginalMusicXmas0604.png": {
       "frame": {
-        "x": 5422,
-        "y": 6226,
-        "w": 1080,
-        "h": 385
+        "x": 4346,
+        "y": 2351,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0286.png": {
+    "export/TheSongeryOriginalMusicXmas0605.png": {
       "frame": {
-        "x": 6506,
-        "y": 6226,
-        "w": 1080,
-        "h": 385
+        "x": 5070,
+        "y": 2351,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0287.png": {
+    "export/TheSongeryOriginalMusicXmas0606.png": {
       "frame": {
-        "x": 5422,
-        "y": 6615,
-        "w": 1080,
-        "h": 385
+        "x": 5794,
+        "y": 2351,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0288.png": {
+    "export/TheSongeryOriginalMusicXmas0607.png": {
       "frame": {
-        "x": 6506,
-        "y": 6615,
-        "w": 1080,
-        "h": 385
+        "x": 6518,
+        "y": 2351,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0289.png": {
+    "export/TheSongeryOriginalMusicXmas0608.png": {
       "frame": {
-        "x": 5422,
-        "y": 7004,
-        "w": 1080,
-        "h": 385
+        "x": 7242,
+        "y": 2351,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0290.png": {
+    "export/TheSongeryOriginalMusicXmas0609.png": {
       "frame": {
-        "x": 5422,
-        "y": 7393,
-        "w": 1080,
-        "h": 385
+        "x": 1450,
+        "y": 2612,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0291.png": {
+    "export/TheSongeryOriginalMusicXmas0610.png": {
       "frame": {
-        "x": 5422,
-        "y": 7782,
-        "w": 1080,
-        "h": 385
+        "x": 1450,
+        "y": 2873,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0292.png": {
+    "export/TheSongeryOriginalMusicXmas0611.png": {
       "frame": {
-        "x": 6506,
-        "y": 7004,
-        "w": 1080,
-        "h": 385
+        "x": 1450,
+        "y": 3134,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0293.png": {
+    "export/TheSongeryOriginalMusicXmas0612.png": {
       "frame": {
-        "x": 6506,
-        "y": 7393,
-        "w": 1080,
-        "h": 385
+        "x": 1450,
+        "y": 3395,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
         "y": 0.5
       }
     },
-    "export/TheSongeryOriginalMusicXmas0294.png": {
+    "export/TheSongeryOriginalMusicXmas0613.png": {
       "frame": {
-        "x": 6506,
-        "y": 7782,
-        "w": 1080,
-        "h": 385
+        "x": 1450,
+        "y": 3656,
+        "w": 720,
+        "h": 257
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
       },
       "sourceSize": {
-        "w": 1080,
-        "h": 385
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0614.png": {
+      "frame": {
+        "x": 1450,
+        "y": 3917,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0615.png": {
+      "frame": {
+        "x": 1450,
+        "y": 4178,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0616.png": {
+      "frame": {
+        "x": 1450,
+        "y": 4439,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0617.png": {
+      "frame": {
+        "x": 1450,
+        "y": 4700,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0618.png": {
+      "frame": {
+        "x": 1450,
+        "y": 4961,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0619.png": {
+      "frame": {
+        "x": 1450,
+        "y": 5222,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0620.png": {
+      "frame": {
+        "x": 1450,
+        "y": 5483,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0621.png": {
+      "frame": {
+        "x": 1450,
+        "y": 5744,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0622.png": {
+      "frame": {
+        "x": 1450,
+        "y": 6005,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0623.png": {
+      "frame": {
+        "x": 1450,
+        "y": 6266,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0624.png": {
+      "frame": {
+        "x": 1450,
+        "y": 6527,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0625.png": {
+      "frame": {
+        "x": 1450,
+        "y": 6788,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0626.png": {
+      "frame": {
+        "x": 1450,
+        "y": 7049,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0627.png": {
+      "frame": {
+        "x": 1450,
+        "y": 7310,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0628.png": {
+      "frame": {
+        "x": 1450,
+        "y": 7571,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0629.png": {
+      "frame": {
+        "x": 1450,
+        "y": 7832,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0630.png": {
+      "frame": {
+        "x": 2174,
+        "y": 2612,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0631.png": {
+      "frame": {
+        "x": 2898,
+        "y": 2612,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0632.png": {
+      "frame": {
+        "x": 3622,
+        "y": 2612,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0633.png": {
+      "frame": {
+        "x": 4346,
+        "y": 2612,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0634.png": {
+      "frame": {
+        "x": 5070,
+        "y": 2612,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0635.png": {
+      "frame": {
+        "x": 5794,
+        "y": 2612,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0636.png": {
+      "frame": {
+        "x": 6518,
+        "y": 2612,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0637.png": {
+      "frame": {
+        "x": 7242,
+        "y": 2612,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0638.png": {
+      "frame": {
+        "x": 2174,
+        "y": 2873,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0639.png": {
+      "frame": {
+        "x": 2898,
+        "y": 2873,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0640.png": {
+      "frame": {
+        "x": 3622,
+        "y": 2873,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0641.png": {
+      "frame": {
+        "x": 4346,
+        "y": 2873,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0642.png": {
+      "frame": {
+        "x": 5070,
+        "y": 2873,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0643.png": {
+      "frame": {
+        "x": 5794,
+        "y": 2873,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0644.png": {
+      "frame": {
+        "x": 6518,
+        "y": 2873,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0645.png": {
+      "frame": {
+        "x": 7242,
+        "y": 2873,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0646.png": {
+      "frame": {
+        "x": 2174,
+        "y": 3134,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0647.png": {
+      "frame": {
+        "x": 2174,
+        "y": 3395,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0648.png": {
+      "frame": {
+        "x": 2174,
+        "y": 3656,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0649.png": {
+      "frame": {
+        "x": 2174,
+        "y": 3917,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0650.png": {
+      "frame": {
+        "x": 2174,
+        "y": 4178,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0651.png": {
+      "frame": {
+        "x": 2174,
+        "y": 4439,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0652.png": {
+      "frame": {
+        "x": 2174,
+        "y": 4700,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0653.png": {
+      "frame": {
+        "x": 2174,
+        "y": 4961,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0654.png": {
+      "frame": {
+        "x": 2174,
+        "y": 5222,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0655.png": {
+      "frame": {
+        "x": 2174,
+        "y": 5483,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0656.png": {
+      "frame": {
+        "x": 2174,
+        "y": 5744,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0657.png": {
+      "frame": {
+        "x": 2174,
+        "y": 6005,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0658.png": {
+      "frame": {
+        "x": 2174,
+        "y": 6266,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0659.png": {
+      "frame": {
+        "x": 2174,
+        "y": 6527,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0660.png": {
+      "frame": {
+        "x": 2174,
+        "y": 6788,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0661.png": {
+      "frame": {
+        "x": 2174,
+        "y": 7049,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0662.png": {
+      "frame": {
+        "x": 2174,
+        "y": 7310,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0663.png": {
+      "frame": {
+        "x": 2174,
+        "y": 7571,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0664.png": {
+      "frame": {
+        "x": 2174,
+        "y": 7832,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0665.png": {
+      "frame": {
+        "x": 2898,
+        "y": 3134,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0666.png": {
+      "frame": {
+        "x": 3622,
+        "y": 3134,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0667.png": {
+      "frame": {
+        "x": 4346,
+        "y": 3134,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0668.png": {
+      "frame": {
+        "x": 5070,
+        "y": 3134,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0669.png": {
+      "frame": {
+        "x": 5794,
+        "y": 3134,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0670.png": {
+      "frame": {
+        "x": 6518,
+        "y": 3134,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0671.png": {
+      "frame": {
+        "x": 7242,
+        "y": 3134,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0672.png": {
+      "frame": {
+        "x": 2898,
+        "y": 3395,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0673.png": {
+      "frame": {
+        "x": 3622,
+        "y": 3395,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0674.png": {
+      "frame": {
+        "x": 4346,
+        "y": 3395,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0675.png": {
+      "frame": {
+        "x": 5070,
+        "y": 3395,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0676.png": {
+      "frame": {
+        "x": 5794,
+        "y": 3395,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0677.png": {
+      "frame": {
+        "x": 6518,
+        "y": 3395,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0678.png": {
+      "frame": {
+        "x": 7242,
+        "y": 3395,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0679.png": {
+      "frame": {
+        "x": 2898,
+        "y": 3656,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0680.png": {
+      "frame": {
+        "x": 3622,
+        "y": 3656,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0681.png": {
+      "frame": {
+        "x": 4346,
+        "y": 3656,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0682.png": {
+      "frame": {
+        "x": 5070,
+        "y": 3656,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0683.png": {
+      "frame": {
+        "x": 5794,
+        "y": 3656,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0684.png": {
+      "frame": {
+        "x": 6518,
+        "y": 3656,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0685.png": {
+      "frame": {
+        "x": 7242,
+        "y": 3656,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0686.png": {
+      "frame": {
+        "x": 2898,
+        "y": 3917,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0687.png": {
+      "frame": {
+        "x": 2898,
+        "y": 4178,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0688.png": {
+      "frame": {
+        "x": 2898,
+        "y": 4439,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0689.png": {
+      "frame": {
+        "x": 2898,
+        "y": 4700,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0690.png": {
+      "frame": {
+        "x": 2898,
+        "y": 4961,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0691.png": {
+      "frame": {
+        "x": 2898,
+        "y": 5222,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0692.png": {
+      "frame": {
+        "x": 2898,
+        "y": 5483,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0693.png": {
+      "frame": {
+        "x": 2898,
+        "y": 5744,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0694.png": {
+      "frame": {
+        "x": 2898,
+        "y": 6005,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0695.png": {
+      "frame": {
+        "x": 2898,
+        "y": 6266,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0696.png": {
+      "frame": {
+        "x": 2898,
+        "y": 6527,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0697.png": {
+      "frame": {
+        "x": 2898,
+        "y": 6788,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0698.png": {
+      "frame": {
+        "x": 2898,
+        "y": 7049,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0699.png": {
+      "frame": {
+        "x": 2898,
+        "y": 7310,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0700.png": {
+      "frame": {
+        "x": 2898,
+        "y": 7571,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0701.png": {
+      "frame": {
+        "x": 2898,
+        "y": 7832,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0702.png": {
+      "frame": {
+        "x": 3622,
+        "y": 3917,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0703.png": {
+      "frame": {
+        "x": 4346,
+        "y": 3917,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0704.png": {
+      "frame": {
+        "x": 5070,
+        "y": 3917,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0705.png": {
+      "frame": {
+        "x": 5794,
+        "y": 3917,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0706.png": {
+      "frame": {
+        "x": 6518,
+        "y": 3917,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0707.png": {
+      "frame": {
+        "x": 7242,
+        "y": 3917,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0708.png": {
+      "frame": {
+        "x": 3622,
+        "y": 4178,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0709.png": {
+      "frame": {
+        "x": 4346,
+        "y": 4178,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0710.png": {
+      "frame": {
+        "x": 5070,
+        "y": 4178,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0711.png": {
+      "frame": {
+        "x": 5794,
+        "y": 4178,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0712.png": {
+      "frame": {
+        "x": 6518,
+        "y": 4178,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0713.png": {
+      "frame": {
+        "x": 7242,
+        "y": 4178,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0714.png": {
+      "frame": {
+        "x": 3622,
+        "y": 4439,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0715.png": {
+      "frame": {
+        "x": 4346,
+        "y": 4439,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0716.png": {
+      "frame": {
+        "x": 5070,
+        "y": 4439,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0717.png": {
+      "frame": {
+        "x": 5794,
+        "y": 4439,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0718.png": {
+      "frame": {
+        "x": 6518,
+        "y": 4439,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0719.png": {
+      "frame": {
+        "x": 7242,
+        "y": 4439,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0720.png": {
+      "frame": {
+        "x": 3622,
+        "y": 4700,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0721.png": {
+      "frame": {
+        "x": 3622,
+        "y": 4961,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0722.png": {
+      "frame": {
+        "x": 3622,
+        "y": 5222,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0723.png": {
+      "frame": {
+        "x": 3622,
+        "y": 5483,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0724.png": {
+      "frame": {
+        "x": 3622,
+        "y": 5744,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0725.png": {
+      "frame": {
+        "x": 3622,
+        "y": 6005,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0728.png": {
+      "frame": {
+        "x": 3622,
+        "y": 6266,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0729.png": {
+      "frame": {
+        "x": 3622,
+        "y": 6527,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0730.png": {
+      "frame": {
+        "x": 3622,
+        "y": 6788,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0731.png": {
+      "frame": {
+        "x": 3622,
+        "y": 7049,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0732.png": {
+      "frame": {
+        "x": 3622,
+        "y": 7310,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0733.png": {
+      "frame": {
+        "x": 3622,
+        "y": 7571,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0734.png": {
+      "frame": {
+        "x": 3622,
+        "y": 7832,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0735.png": {
+      "frame": {
+        "x": 4346,
+        "y": 4700,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0736.png": {
+      "frame": {
+        "x": 5070,
+        "y": 4700,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0737.png": {
+      "frame": {
+        "x": 5794,
+        "y": 4700,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0738.png": {
+      "frame": {
+        "x": 6518,
+        "y": 4700,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0739.png": {
+      "frame": {
+        "x": 7242,
+        "y": 4700,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0740.png": {
+      "frame": {
+        "x": 4346,
+        "y": 4961,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0741.png": {
+      "frame": {
+        "x": 5070,
+        "y": 4961,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0742.png": {
+      "frame": {
+        "x": 5794,
+        "y": 4961,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0743.png": {
+      "frame": {
+        "x": 6518,
+        "y": 4961,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0744.png": {
+      "frame": {
+        "x": 7242,
+        "y": 4961,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0745.png": {
+      "frame": {
+        "x": 4346,
+        "y": 5222,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0746.png": {
+      "frame": {
+        "x": 5070,
+        "y": 5222,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0747.png": {
+      "frame": {
+        "x": 5794,
+        "y": 5222,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0748.png": {
+      "frame": {
+        "x": 6518,
+        "y": 5222,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0749.png": {
+      "frame": {
+        "x": 7242,
+        "y": 5222,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0750.png": {
+      "frame": {
+        "x": 4346,
+        "y": 5483,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0751.png": {
+      "frame": {
+        "x": 4346,
+        "y": 5744,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0752.png": {
+      "frame": {
+        "x": 4346,
+        "y": 6005,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0753.png": {
+      "frame": {
+        "x": 4346,
+        "y": 6266,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0754.png": {
+      "frame": {
+        "x": 4346,
+        "y": 6527,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0755.png": {
+      "frame": {
+        "x": 4346,
+        "y": 6788,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0756.png": {
+      "frame": {
+        "x": 4346,
+        "y": 7049,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0757.png": {
+      "frame": {
+        "x": 4346,
+        "y": 7310,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0758.png": {
+      "frame": {
+        "x": 4346,
+        "y": 7571,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0759.png": {
+      "frame": {
+        "x": 4346,
+        "y": 7832,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0760.png": {
+      "frame": {
+        "x": 5070,
+        "y": 5483,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0761.png": {
+      "frame": {
+        "x": 5794,
+        "y": 5483,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0762.png": {
+      "frame": {
+        "x": 6518,
+        "y": 5483,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0763.png": {
+      "frame": {
+        "x": 7242,
+        "y": 5483,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0764.png": {
+      "frame": {
+        "x": 5070,
+        "y": 5744,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0765.png": {
+      "frame": {
+        "x": 5794,
+        "y": 5744,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0766.png": {
+      "frame": {
+        "x": 6518,
+        "y": 5744,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0767.png": {
+      "frame": {
+        "x": 7242,
+        "y": 5744,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0768.png": {
+      "frame": {
+        "x": 5070,
+        "y": 6005,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0769.png": {
+      "frame": {
+        "x": 5070,
+        "y": 6266,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0770.png": {
+      "frame": {
+        "x": 5070,
+        "y": 6527,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0771.png": {
+      "frame": {
+        "x": 5070,
+        "y": 6788,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0772.png": {
+      "frame": {
+        "x": 5070,
+        "y": 7049,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0773.png": {
+      "frame": {
+        "x": 5070,
+        "y": 7310,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0774.png": {
+      "frame": {
+        "x": 5070,
+        "y": 7571,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0775.png": {
+      "frame": {
+        "x": 5070,
+        "y": 7832,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0776.png": {
+      "frame": {
+        "x": 5794,
+        "y": 6005,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0777.png": {
+      "frame": {
+        "x": 6518,
+        "y": 6005,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0778.png": {
+      "frame": {
+        "x": 7242,
+        "y": 6005,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0779.png": {
+      "frame": {
+        "x": 5794,
+        "y": 6266,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0780.png": {
+      "frame": {
+        "x": 6518,
+        "y": 6266,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0781.png": {
+      "frame": {
+        "x": 7242,
+        "y": 6266,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0782.png": {
+      "frame": {
+        "x": 5794,
+        "y": 6527,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0783.png": {
+      "frame": {
+        "x": 6518,
+        "y": 6527,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0784.png": {
+      "frame": {
+        "x": 7242,
+        "y": 6527,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0785.png": {
+      "frame": {
+        "x": 5794,
+        "y": 6788,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0786.png": {
+      "frame": {
+        "x": 5794,
+        "y": 7049,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0787.png": {
+      "frame": {
+        "x": 5794,
+        "y": 7310,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0788.png": {
+      "frame": {
+        "x": 5794,
+        "y": 7571,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0789.png": {
+      "frame": {
+        "x": 5794,
+        "y": 7832,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0790.png": {
+      "frame": {
+        "x": 6518,
+        "y": 6788,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0791.png": {
+      "frame": {
+        "x": 7242,
+        "y": 6788,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0792.png": {
+      "frame": {
+        "x": 6518,
+        "y": 7049,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0793.png": {
+      "frame": {
+        "x": 7242,
+        "y": 7049,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0794.png": {
+      "frame": {
+        "x": 6518,
+        "y": 7310,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0795.png": {
+      "frame": {
+        "x": 7242,
+        "y": 7310,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0796.png": {
+      "frame": {
+        "x": 6518,
+        "y": 7571,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0797.png": {
+      "frame": {
+        "x": 6518,
+        "y": 7832,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0798.png": {
+      "frame": {
+        "x": 7242,
+        "y": 7571,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "export/TheSongeryOriginalMusicXmas0799.png": {
+      "frame": {
+        "x": 7242,
+        "y": 7832,
+        "w": 720,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 257
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 257
       },
       "pivot": {
         "x": 0.5,
@@ -3535,8 +8191,8 @@
     "image": "TheSongeryOriginalMusicXmas-1.webp",
     "format": "RGBA8888",
     "size": {
-      "w": 7588,
-      "h": 8169
+      "w": 7964,
+      "h": 8091
     },
     "scale": 1
   }

@@ -28,7 +28,12 @@ const C = {
   last: 947,
   width: 1080,
   height: 385,
+  // The overlay shows at ~616 px wide on a 1080p stream, so the sheets don't need the 1080 px render.
+  // Frames are Lanczos-downscaled to this width just before packing (everything upstream stays 1080).
+  // Smaller = fewer sheets and less GPU memory. 1080 packs the frames as rendered.
+  outWidth: 720,
 };
+C.outHeight = Math.round((C.height * C.outWidth) / C.width); // 257
 
 // St Paddy's .ftpp packOptions, verbatim where they apply.
 const PACK_OPTIONS = {
@@ -82,15 +87,19 @@ async function readFrames() {
 
   const files = [];
   for (const name of expected) {
-    const contents = fs.readFileSync(path.join(C.exportDir, name));
+    let contents = fs.readFileSync(path.join(C.exportDir, name));
     const meta = await sharp(contents).metadata();
     if (meta.width !== C.width || meta.height !== C.height || meta.channels !== 4) {
       die(`${name} is ${meta.width}x${meta.height}x${meta.channels}, expected ${C.width}x${C.height} RGBA`);
     }
     // The path's folder becomes the frame key prefix (prependFolderName), as in St Paddy's.
+    if (C.outWidth !== C.width) {
+      // sharp premultiplies alpha when resizing, so soft snow edges get no dark fringes.
+      contents = await sharp(contents).resize(C.outWidth, C.outHeight, { kernel: "lanczos3" }).png().toBuffer();
+    }
     files.push({ path: `${C.folderName}/${name}`, contents });
   }
-  console.log(`read ${files.length} frames (${C.width}x${C.height}) from ${C.exportDir}`);
+  console.log(`read ${files.length} frames (${C.width}x${C.height}) from ${C.exportDir}, packing at ${C.outWidth}x${C.outHeight}`);
   return files;
 }
 
