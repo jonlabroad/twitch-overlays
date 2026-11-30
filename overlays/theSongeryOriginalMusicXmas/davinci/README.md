@@ -28,6 +28,7 @@ All compositing happens in **one Fusion comp**. Its source of truth is [`fusion/
 - **Only the Unity layers changed:** just run **3 Render**, then `verify.ps1`.
 - **`Xmas.comp` changed in git:** run **2 Load Comp** first.
 - **Reports:** every script reports PASS/FAIL to the Console (**Workspace → Console**) and to `renders/_logs/<step>-report.txt`.
+- **Next:** pack `renders/export` into the overlay's spritesheets with `../sheets/pack.ps1` (see [`../sheets/README.md`](../sheets/README.md)).
 
 ## Editing the comp in Resolve
 
@@ -94,7 +95,7 @@ Because Fusion's Transform keeps its *input's* size, the track only lands correc
 On first run it creates `davinci/.venv` (numpy + pillow; git-ignored). It checks:
 - both outputs have exactly 948 correctly named RGBA frames at the right size;
 - **stacking:** every frame equals Back + logo + Front computed independently in numpy, except for hat-sized regions;
-- **timing:** no snow at frame 726 (hold) or 947 (the last frame React shows; it stays on screen after the outro);
+- **timing:** no snow at frame 0 (shown while idle, before an intro), 726 (hold) or 947 (the last frame React shows; it stays on screen after the outro);
 - **delivery:** the 1080×385 export is a clean downscale of the 1280×456 master;
 - **hat:** placement against St Paddy's (see above).
 

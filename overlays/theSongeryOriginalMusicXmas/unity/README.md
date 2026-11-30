@@ -64,7 +64,7 @@ shaders render onto a transparent target with wrong alpha (dark fringes). Tick *
 - **Particles:** add `DeterministicParticles` next to a ParticleSystem. It sets a fixed seed and steps once per frame over a window:
   - **Start:** a frame or a marker such as `outroStart`.
   - **Prewarm:** simulates ahead so the canvas is already covered when the effect appears.
-  - **Fade in.**
+  - **Fade in:** opacity is exactly 0 on the start frame. This matters for frame 0, which React shows while idle.
   - **End:** a frame or a marker such as `hold`. Either fade out (opacity reaches 0 at the end frame) or let the particles clear on their own.
 
 **Timing:** everything is optional and lives in `XmasProfile → Timing`.

@@ -1,0 +1,13 @@
+{
+  "name": "xmas-sheets",
+  "private": true,
+  "description": "Packs renders/export into spritesheets for the React overlay (see README.md)",
+  "type": "module",
+  "scripts": {
+    "pack": "node pack.mjs"
+  },
+  "dependencies": {
+    "free-tex-packer-core": "^0.5.0",
+    "sharp": "^0.35.6"
+  }
+}

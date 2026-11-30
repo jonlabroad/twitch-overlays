@@ -61,3 +61,26 @@ Overlays that use the new StreamerSongList integration (`StreamerSongListContain
 
 Keep this URL private — anyone with it has read access to your StreamerSongList queue/song data. If it ever leaks, revoke the token from Settings > Access and generate a new one.
 
+
+## Seasonal themes (`theSongeryOriginalMusicRaven`)
+
+The Raven overlay picks its theme from the date (local time, inclusive):
+
+| Theme | `theme=` | Dates |
+|---|---|---|
+| Birthday | `bday` | Aug 20 – 31 |
+| Valentine's | `valentines` | Feb 12 – 19 |
+| Halloween | `halloween` | Sept 11 – Nov 1 |
+| St Paddy's | `stpaddys` | Mar 2 – 18 |
+| Xmas | `xmas` | Nov 28 – Jan 1 |
+| Normal | `normal` | any other day |
+
+The dates live in `src/components/TheSongeryOriginalMusicRaven/TheSongeryOriginalMusicRavenContainer.tsx`. If two ranges overlap, the theme listed first in the table wins.
+
+To test a theme outside its dates, add `theme=<name>` to the overlay URL, next to `streamer` and `token`:
+
+```
+https://<overlay-url>?streamer=<your_twitch_username>&token=<your_streamer_access_token>&theme=xmas
+```
+
+Remove the parameter for streaming, otherwise the theme stays forced all year. An unknown value logs a warning in the console and falls back to the date.

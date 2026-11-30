@@ -6,8 +6,8 @@ Checks
   3. stacking         export-native == Front over (Base over Back), computed here in numpy with
                       premultiplied alpha. The only allowed difference is the hat (added in
                       Resolve), so every frame's difference must be a small, compact region.
-  4. timing           Unity layers are empty at 726 (hold) and 947 (last shown frame), and the
-                      native output there is exactly the logo (+ hat)
+  4. timing           Unity layers are empty at 0 (idle frame before an intro), 726 (hold) and
+                      947 (last shown frame, idle after an outro)
   5. delivery         export == a plain downscale of export-native (same composite, just resized)
 
 Writes renders/_logs/verify-report.txt and renders/_logs/verify-diff.png (biggest differences).
@@ -119,7 +119,7 @@ def main() -> None:
           "; ".join(f"{f}:{b}" for f, b in big[:5]))
 
     # 4. timing
-    for f in (HOLD, LAST):
+    for f in (FIRST, HOLD, LAST):
         a_back = np.asarray(Image.open(src("Back", f)).convert("RGBA"))[..., 3].max()
         a_front = np.asarray(Image.open(src("Front", f)).convert("RGBA"))[..., 3].max()
         check(f"timing: no snow at frame {f}", a_back == 0 and a_front == 0,

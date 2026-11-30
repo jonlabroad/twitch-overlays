@@ -1,112 +1,83 @@
-import React, { useEffect, useRef, useState } from "react"
+import React, { useEffect, useState } from "react"
 import { TheSongeryOriginalMusicBday } from "../TheSongeryOriginalMusicRavenBday/TheSongeryOriginalMusicBday";
 import { TheSongeryOriginalMusicRaven } from "./TheSongeryOriginalMusicRaven"
 import { TheSongeryOriginalMusicHalloweenContainer } from "../TheSongeryOriginalMusicRavenHalloween/TheSongeryOriginalMusicHalloweenContainer";
 import { TheSongeryOriginalMusicRavenValentines } from "../TheSongeryOriginalMusicRavenValentines/TheSongeryOriginalMusicRavenValentines";
 import { TheSongeryOriginalMusicRavenStPaddys } from "../TheSongeryOriginalMusicRavenStPaddys/TheSongeryOriginalMusicStPaddys";
+import { TheSongeryOriginalMusicRavenXmas } from "../TheSongeryOriginalMusicRavenXmas/TheSongeryOriginalMusicRavenXmas";
 import { StreamerSongListContainerV2 } from "../StreamerSongListContainerV2";
+import { useThemeOverride } from "../../util/Query";
 
 export interface IProps {
 }
 
-const isExtendedBday = () => {
-    const now = new Date();
-    if (now.getMonth() === 7 && now.getDate() >= 20 && now.getDate() <= 31) {
-        return true;
-    }
-    return false;
-}
+const THEMES = ["normal", "bday", "valentines", "halloween", "stpaddys", "xmas"] as const;
+type Theme = typeof THEMES[number];
 
-const isTodayBday = () => {
-    const now = new Date();
-    if (now.getMonth() === 7 && now.getDate() === 20) {
-        return true;
-    }
-    return false;
-}
+const isTheme = (value: string): value is Theme => (THEMES as readonly string[]).includes(value);
 
-const isHalloweenPeriod = () => {
-    const now = new Date();
+// Months are 0-based (0 = January). All ranges are inclusive, in local time.
+const isBdayPeriod = (month: number, day: number) =>
+    month === 7 && day >= 20 && day <= 31;      // Aug 20-31
+
+const isValentinesPeriod = (month: number, day: number) =>
+    month === 1 && day >= 12 && day <= 19;      // Feb 12-19
+
+const isHalloweenPeriod = (month: number, day: number) =>
+    (month === 8 && day >= 11) ||               // Sept 11-30
+    month === 9 ||                              // All of October
+    (month === 10 && day === 1);                // Nov 1
+
+const isStPaddysPeriod = (month: number, day: number) =>
+    month === 2 && day >= 2 && day <= 18;       // Mar 2-18
+
+const isXmasPeriod = (month: number, day: number) =>
+    (month === 10 && day >= 28) ||              // Nov 28-30
+    month === 11 ||                             // All of December
+    (month === 0 && day === 1);                 // Jan 1
+
+/** The theme for a date. When periods overlap, the first match wins. */
+const themeForDate = (now: Date): Theme => {
     const month = now.getMonth();
     const day = now.getDate();
-    if (
-        (month === 8 && day >= 11) || // Sept 11-30
-        (month === 9) ||              // All of October
-        (month === 10 && day === 1)   // Nov 1
-    ) {
-        return true;
-    }
-    return false;
-}
-
-const isValentinesPeriod = () => {
-    const now = new Date();
-    const month = now.getMonth();
-    const day = now.getDate();
-    if (month === 1 && day >= 12 && day <= 19) {
-        return true;
-    }
-    return false;
-}
-
-const isStPaddysPeriod = () => {
-    const now = new Date();
-    const month = now.getMonth();
-    const day = now.getDate();
-    if (month === 2 && day >= 2 && day <= 18) {
-        return true;
-    }
-    return false;
+    if (isBdayPeriod(month, day)) return "bday";
+    if (isValentinesPeriod(month, day)) return "valentines";
+    if (isHalloweenPeriod(month, day)) return "halloween";
+    if (isStPaddysPeriod(month, day)) return "stpaddys";
+    if (isXmasPeriod(month, day)) return "xmas";
+    return "normal";
 }
 
 export const TheSongeryOriginalMusicRavenContainer = (props: IProps) => {
-    const [isBday, setIsBday] = useState(isTodayBday() || isExtendedBday());
-    const [isHalloween, setIsHalloween] = useState(isHalloweenPeriod());
-    const [isValentines, setIsValentines] = useState(isValentinesPeriod());
-    const [isStPaddys, setIsStPaddys] = useState(isStPaddysPeriod());
+    // `?theme=xmas` (or any of THEMES) forces a theme regardless of the date, for testing.
+    const override = useThemeOverride();
+    const forced = override && isTheme(override) ? override : null;
+    const [dateTheme, setDateTheme] = useState<Theme>(() => themeForDate(new Date()));
 
     useEffect(() => {
-        setInterval(() => {
-            if (!isHalloween && isHalloweenPeriod()) {
-                setIsHalloween(true);
-            } else if (isHalloween && !isHalloweenPeriod()) {
-                setIsHalloween(false);
-            }
+        if (override && !forced) {
+            console.warn(`Unknown theme "${override}"; using the date. Valid: ${THEMES.join(", ")}`);
+        }
+    }, [override, forced]);
 
-            if (!isValentines && isValentinesPeriod()) {
-                setIsValentines(true);
-            } else if (isValentines && !isValentinesPeriod()) {
-                setIsValentines(false);
-            }
-
-            if (!isStPaddys && isStPaddysPeriod()) {
-                setIsStPaddys(true);
-            } else if (isStPaddys && !isStPaddysPeriod()) {
-                setIsStPaddys(false);
-            }
-
-            if (!isBday && (isTodayBday() || isExtendedBday())) {
-                setIsBday(true);
-            } else if (isBday && !(isTodayBday() || isExtendedBday())) {
-                setIsBday(false);
-            }
-        }, 10000)
+    useEffect(() => {
+        // Re-check every 10 s so a long-running browser source switches over at midnight.
+        const interval = setInterval(() => setDateTheme(themeForDate(new Date())), 10000);
+        return () => clearInterval(interval);
     }, []);
 
-    console.log({ isBday, isHalloween, isValentines, isStPaddys })
+    const theme = forced ?? dateTheme;
+
+    useEffect(() => {
+        console.log({ theme, forced: !!forced });
+    }, [theme, forced]);
 
     return <StreamerSongListContainerV2>
-        {isBday ? <TheSongeryOriginalMusicBday /> :
-        (
-            isValentines ? <TheSongeryOriginalMusicRavenValentines /> :
-            (
-                isHalloween ? <TheSongeryOriginalMusicHalloweenContainer /> :
-                (
-                    isStPaddys ? <TheSongeryOriginalMusicRavenStPaddys /> :
-                    <TheSongeryOriginalMusicRaven />
-                )
-            )
-        )
-        }
+        {theme === "bday" ? <TheSongeryOriginalMusicBday /> :
+         theme === "valentines" ? <TheSongeryOriginalMusicRavenValentines /> :
+         theme === "halloween" ? <TheSongeryOriginalMusicHalloweenContainer /> :
+         theme === "stpaddys" ? <TheSongeryOriginalMusicRavenStPaddys /> :
+         theme === "xmas" ? <TheSongeryOriginalMusicRavenXmas /> :
+         <TheSongeryOriginalMusicRaven />}
     </StreamerSongListContainerV2>
 }

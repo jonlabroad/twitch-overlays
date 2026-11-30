@@ -33,7 +33,7 @@ namespace TheSongery.OverlayKit
         public int startOffsetFrames = 0;
         [Tooltip("Frames simulated before the start frame so the effect is already in full swing when it appears.")]
         public int prewarmFrames = 0;
-        [Tooltip("Fade in over this many frames from the start. 0 = pop in.")]
+        [Tooltip("Fade in over this many frames: opacity is 0 on the start frame and 1 this many frames later. 0 = pop in.")]
         public int fadeInFrames = 0;
 
         [Header("End")]
@@ -107,7 +107,8 @@ namespace TheSongery.OverlayKit
             int end = ComputeEndFrame(profile);
             if (frame < start || frame >= end) return 0f;
             float a = 1f;
-            if (fadeInFrames > 0) a *= Mathf.Clamp01((frame - start + 1) / (float)(fadeInFrames + 1));
+            // Fade in: exactly 0 on the start frame (so an idle frame 0 is blank), 1 after fadeInFrames.
+            if (fadeInFrames > 0) a *= Mathf.Clamp01((frame - start) / (float)fadeInFrames);
             if (endMode == EndMode.FadeOut && fadeOutFrames > 0) a *= Mathf.Clamp01((end - frame) / (float)(fadeOutFrames + 1));
             return a;
         }
