@@ -17,23 +17,23 @@
 		Canvas = Background {
 			Inputs = { Depth = Input { Value = 3 }, GlobalOut = Input { Value = 948 }, Height = Input { Value = 456 }, TopLeftAlpha = Input { Value = 0 }, Width = Input { Value = 1280 } },
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -482.299, 28.6572 } }
+			ViewInfo = OperatorInfo { Pos = { 605, 82.5 } }
 		},
-		Composite = PipeRouter { CtrlWZoom = false, Inputs = { Input = Input { Source = "Output", SourceOp = "Mg_Front" } }, NameSet = true, ViewInfo = OperatorInfo { Pos = { 67.7007, 28.6572 } } },
+		Composite = PipeRouter { CtrlWZoom = false, Inputs = { Input = Input { Source = "Output", SourceOp = "Mg_Front" } }, NameSet = true, ViewInfo = OperatorInfo { Pos = { 1155, 82.5 } } },
 		Hat_Canvas = Background {
 			Inputs = { Depth = Input { Value = 3 }, GlobalOut = Input { Value = 948 }, Height = Input { Value = 502 }, TopLeftAlpha = Input { Value = 0 }, Width = Input { Value = 1410 } },
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -152.299, 160.657 } }
+			ViewInfo = OperatorInfo { Pos = { 935, 214.5 } }
 		},
 		Hat_Fit = Transform {
 			Inputs = { Input = Input { Source = "Output", SourceOp = "Ld_Hat" }, Pivot = Input { Value = { 0.4954, 0.2253 } } },
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -372.299, 94.6572 } }
+			ViewInfo = OperatorInfo { Pos = { 715, 148.5 } }
 		},
 		Hat_Place = Merge {
 			Inputs = { Background = Input { Source = "Output", SourceOp = "Hat_Canvas" }, Foreground = Input { Source = "Output", SourceOp = "Hat_Track" }, PerformDepthMerge = Input { Value = 0 } },
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -152.299, 94.6572 } }
+			ViewInfo = OperatorInfo { Pos = { 935, 148.5 } }
 		},
 		Hat_Resize = BetterResize {
 			Inputs = {
@@ -44,7 +44,7 @@
 				Width = Input { Value = 1280 }
 			},
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -42.2993, 94.6572 } }
+			ViewInfo = OperatorInfo { Pos = { 1045, 148.5 } }
 		},
 		Hat_Track = Transform {
 			Inputs = {
@@ -60,7 +60,7 @@
 				Width = Input { Value = 1410 }
 			},
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -262.299, 94.6572 } }
+			ViewInfo = OperatorInfo { Pos = { 825, 148.5 } }
 		},
 		Hat_TrackAngle = BezierSpline {
 			CtrlWZoom = false,
@@ -758,7 +758,7 @@
 			},
 			Inputs = { ["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1 } },
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -372.299, -37.3428 } }
+			ViewInfo = OperatorInfo { Pos = { 715, 16.5 } }
 		},
 		Ld_Base = Loader {
 			Clips = {
@@ -782,7 +782,31 @@
 			},
 			Inputs = { ["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1 } },
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -262.299, -37.3428 } }
+			ViewInfo = OperatorInfo { Pos = { 825, 16.5 } }
+		},
+		Ld_Caps = Loader {
+			Clips = {
+				Clip {
+					AspectMode = 0,
+					Depth = 0,
+					ExtendFirst = 0,
+					ExtendLast = 0,
+					Filename = "XmasRoot:renders\\Caps\\Xmas_Caps_0000.png",
+					FormatID = "PNGFormat",
+					GlobalEnd = 948,
+					GlobalStart = 0,
+					ID = "Clip1",
+					Length = 949,
+					LengthSetManually = true,
+					Loop = 0,
+					TimeCode = 0,
+					TrimIn = 0,
+					TrimOut = 948
+				}
+			},
+			Inputs = { ["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1 } },
+			NameSet = true,
+			ViewInfo = OperatorInfo { Pos = { 788, -49.5 } }
 		},
 		Ld_Front = Loader {
 			Clips = {
@@ -806,7 +830,7 @@
 			},
 			Inputs = { ["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1 } },
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -42.2993, -37.3428 } }
+			ViewInfo = OperatorInfo { Pos = { 1045, 16.5 } }
 		},
 		Ld_Hat = Loader {
 			Clips = {
@@ -830,27 +854,61 @@
 			},
 			Inputs = { ["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1 } },
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -482.299, 94.6572 } }
+			ViewInfo = OperatorInfo { Pos = { 605, 148.5 } }
+		},
+		Ld_Pile = Loader {
+			Clips = {
+				Clip {
+					AspectMode = 0,
+					Depth = 0,
+					ExtendFirst = 0,
+					ExtendLast = 0,
+					Filename = "XmasRoot:renders\\Pile\\Xmas_Pile_0000.png",
+					FormatID = "PNGFormat",
+					GlobalEnd = 948,
+					GlobalStart = 0,
+					ID = "Clip1",
+					Length = 949,
+					LengthSetManually = true,
+					Loop = 0,
+					TimeCode = 0,
+					TrimIn = 0,
+					TrimOut = 948
+				}
+			},
+			Inputs = { ["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1 } },
+			NameSet = true,
+			ViewInfo = OperatorInfo { Pos = { 751.5, -49.5 } }
 		},
 		Mg_Back = Merge {
 			Inputs = { Background = Input { Source = "Output", SourceOp = "Canvas" }, Foreground = Input { Source = "Output", SourceOp = "Ld_Back" }, PerformDepthMerge = Input { Value = 0 } },
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -372.299, 28.6572 } }
+			ViewInfo = OperatorInfo { Pos = { 715, 82.5 } }
 		},
 		Mg_Base = Merge {
-			Inputs = { Background = Input { Source = "Output", SourceOp = "Mg_Back" }, Foreground = Input { Source = "Output", SourceOp = "Ld_Base" }, PerformDepthMerge = Input { Value = 0 } },
+			Inputs = { Background = Input { Source = "Output", SourceOp = "Mg_Caps" }, Foreground = Input { Source = "Output", SourceOp = "Ld_Base" }, PerformDepthMerge = Input { Value = 0 } },
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -262.299, 28.6572 } }
+			ViewInfo = OperatorInfo { Pos = { 825, 82.5 } }
+		},
+		Mg_Caps = Merge {
+			Inputs = { Background = Input { Source = "Output", SourceOp = "Mg_Pile" }, Foreground = Input { Source = "Output", SourceOp = "Ld_Caps" }, PerformDepthMerge = Input { Value = 0 } },
+			NameSet = true,
+			ViewInfo = OperatorInfo { Pos = { 788, 49.5 } }
 		},
 		Mg_Front = Merge {
 			Inputs = { Background = Input { Source = "Output", SourceOp = "Mg_Hat" }, Foreground = Input { Source = "Output", SourceOp = "Ld_Front" }, PerformDepthMerge = Input { Value = 0 } },
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -42.2993, 28.6572 } }
+			ViewInfo = OperatorInfo { Pos = { 1045, 82.5 } }
 		},
 		Mg_Hat = Merge {
 			Inputs = { Background = Input { Source = "Output", SourceOp = "Mg_Base" }, Foreground = Input { Source = "Output", SourceOp = "Hat_Resize" }, PerformDepthMerge = Input { Value = 0 } },
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { -152.299, 28.6572 } }
+			ViewInfo = OperatorInfo { Pos = { 935, 82.5 } }
+		},
+		Mg_Pile = Merge {
+			Inputs = { Background = Input { Source = "Output", SourceOp = "Mg_Back" }, Foreground = Input { Source = "Output", SourceOp = "Ld_Pile" }, PerformDepthMerge = Input { Value = 0 } },
+			NameSet = true,
+			ViewInfo = OperatorInfo { Pos = { 751.5, 49.5 } }
 		},
 		Rs_Delivery = BetterResize {
 			Inputs = {
@@ -861,7 +919,7 @@
 				Width = Input { Value = 1080 }
 			},
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { 177.701, 28.6572 } }
+			ViewInfo = OperatorInfo { Pos = { 1265, 82.5 } }
 		},
 		SaveDelivery = Saver {
 			CtrlWZoom = false,
@@ -889,7 +947,7 @@
 				ProcessWhenBlendIs00 = Input { Value = 0 }
 			},
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { 287.701, 28.6572 } }
+			ViewInfo = OperatorInfo { Pos = { 1375, 82.5 } }
 		},
 		SaveNative = Saver {
 			Inputs = {
@@ -904,7 +962,7 @@
 						Length = 0,
 						LengthSetManually = true,
 						Saving = true,
-						StartFrame = -1
+						TimeCode = 0
 					}
 				},
 				Input = Input { Source = "Output", SourceOp = "Composite" },
@@ -913,7 +971,7 @@
 				ProcessWhenBlendIs00 = Input { Value = 0 }
 			},
 			NameSet = true,
-			ViewInfo = OperatorInfo { Pos = { 177.701, 94.6572 } }
+			ViewInfo = OperatorInfo { Pos = { 1265, 148.5 } }
 		}
 	},
 }

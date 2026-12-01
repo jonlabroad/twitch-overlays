@@ -9,6 +9,9 @@
   ./render.ps1 -Layers Back,Front,Debug -NoMovie
   ./render.ps1 -Build                   # (re)run project setup + scene builder first
   ./render.ps1 -Build -ResetExample     # ...and recreate the example snow
+  ./render.ps1 -Bake -NoRender          # re-bake the snow letter maps from the base frames, nothing else
+  ./render.ps1 -Build -ResetSnow        # reset the snow caps + SnowLook tuning to the code defaults
+  ./render.ps1 -Build -ResetCanes       # reset the candy canes (layout, timing, look, puffs) to the code defaults
 #>
 param(
     [int]$Start = -1,
@@ -18,6 +21,10 @@ param(
     [switch]$NoComposite,
     [switch]$Build,
     [switch]$ResetExample,
+    [switch]$ResetSnow,
+    [switch]$ResetCanes,
+    [switch]$Bake,
+    [switch]$NoRender,
     [string]$Scene = "Assets/Xmas/Scenes/Xmas.unity",
     [string]$Unity = ""
 )
@@ -47,11 +54,19 @@ function Invoke-Unity([string[]]$UnityArgs, [string]$LogName) {
     if ($p.ExitCode -ne 0) { throw "Unity exited with $($p.ExitCode). Full log: $log" }
 }
 
+if ($Bake) {
+    Invoke-Unity @("-executeMethod", "TheSongery.Xmas.Editor.XmasSnowBake.BakeCli") "bake.log"
+}
+
 if ($Build) {
     $buildArgs = @("-executeMethod", "TheSongery.Xmas.Editor.XmasSceneBuilder.BuildCli")
     if ($ResetExample) { $buildArgs += "-resetExample" }
+    if ($ResetSnow) { $buildArgs += "-resetSnow" }
+    if ($ResetCanes) { $buildArgs += "-resetCanes" }
     Invoke-Unity $buildArgs "build.log"
 }
+
+if ($NoRender) { return }
 
 $renderArgs = @("-executeMethod", "TheSongery.OverlayKit.Editor.OverlayCli.RenderAll", "-overlayScene", $Scene)
 if ($Start -ge 0) { $renderArgs += @("-overlayStart", $Start) }

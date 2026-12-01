@@ -3,11 +3,11 @@
 Checks
   1. export/          948 PNGs TheSongeryOriginalMusicXmas0000..0947, 1080x385 RGBA
   2. export-native/   948 PNGs, 1280x456 RGBA
-  3. stacking         export-native == Front over (Base over Back), computed here in numpy with
+  3. stacking         export-native == Front over (Base over Caps over Pile over Back), in numpy with
                       premultiplied alpha. The only allowed difference is the hat (added in
                       Resolve), so every frame's difference must be a small, compact region.
-  4. timing           Unity layers are empty at 0 (idle frame before an intro), 726 (hold) and
-                      947 (last shown frame, idle after an outro)
+  4. timing           falling-snow layers are empty at 0 (idle frame before an intro), 726 (hold) and
+                      947 (last shown frame, idle after an outro); Pile and Caps are empty at 0 and 947
   5. delivery         export == a plain downscale of export-native (same composite, just resized)
 
 Writes renders/_logs/verify-report.txt and renders/_logs/verify-diff.png (biggest differences).
@@ -96,7 +96,10 @@ def main() -> None:
     union = None
     big = []
     for f in frames[:: args.every]:
-        ref = over(load(src("Front", f)), over(load(src("Base", f)), load(src("Back", f))))
+        under = load(src("Back", f))
+        for name in ("Pile", "Caps"):
+            under = over(load(src(name, f)), under)
+        ref = over(load(src("Front", f)), over(load(src("Base", f)), under))
         nat = load(out("export-native", f))
         d = np.abs(nat - ref).max(axis=2) * 255.0
         mask = d > DIFF_THRESHOLD
@@ -111,7 +114,7 @@ def main() -> None:
                 big.append((f, box))
             worst.append((float(d[mask].sum()), f, box))
     n = len(range(FIRST, LAST + 1)[:: args.every])
-    say(f"INFO  stacking: {n - len(diff_frames)}/{n} frames identical to Back+Base+Front "
+    say(f"INFO  stacking: {n - len(diff_frames)}/{n} frames identical to Back+Pile+Caps+Base+Front "
         f"(within {DIFF_THRESHOLD}/255); {len(diff_frames)} differ (expected: the hat)")
     if diff_frames:
         say(f"INFO  stacking: differing frames {diff_frames[0]}..{diff_frames[-1]}, union box {union}")
@@ -124,6 +127,11 @@ def main() -> None:
         a_front = np.asarray(Image.open(src("Front", f)).convert("RGBA"))[..., 3].max()
         check(f"timing: no snow at frame {f}", a_back == 0 and a_front == 0,
               f"Back max alpha {a_back}, Front max alpha {a_front}")
+    # Accumulated snow (pile, caps) is meant to be there at the hold, but not on the idle frames.
+    for f in (FIRST, LAST):
+        a = {n: np.asarray(Image.open(src(n, f)).convert("RGBA"))[..., 3].max() for n in ("Pile", "Caps")}
+        check(f"timing: no accumulated snow at frame {f}", max(a.values()) == 0,
+              ", ".join(f"{n} max alpha {v}" for n, v in a.items()))
 
     # 5. delivery is the native composite, downscaled
     psnrs = []

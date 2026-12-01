@@ -17,7 +17,7 @@ namespace TheSongery.OverlayKit.Editor
         public static readonly string[] Layers =
         {
             OverlayRig.BaseGuideLayer, OverlayRig.CompositeLayer,
-            "FX_Back", "FX_Front", "FX_Debug", "FX_Extra1", "FX_Extra2", "FX_Extra3",
+            "FX_Back", "FX_Front", "FX_Debug", "FX_Extra1", "FX_Extra2", "FX_Extra3", "FX_Caps", "FX_Pile",
         };
 
         public const string SettingsFolder = "Assets/Settings";

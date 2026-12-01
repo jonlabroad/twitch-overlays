@@ -116,15 +116,18 @@ namespace TheSongery.OverlayKit
         {
             foreach (var l in layers)
             {
-                if (!l.texture || l.texture.width != profile.width || l.texture.height != profile.height)
+                int ss = Mathf.Clamp(l.supersample, 1, 4);
+                int w = profile.width * ss, h = profile.height * ss;
+                if (!l.texture || l.texture.width != w || l.texture.height != h)
                 {
                     if (l.texture) { l.texture.Release(); DestroySafe(l.texture); }
                     // Half float keeps exact premultiplied values (and additive values > alpha) for export.
-                    l.texture = new RenderTexture(profile.width, profile.height, 24, RenderTextureFormat.ARGBHalf, RenderTextureReadWrite.Linear)
+                    // Supersampled layers are box-filtered down to the canvas size by the renderer.
+                    l.texture = new RenderTexture(w, h, 24, RenderTextureFormat.ARGBHalf, RenderTextureReadWrite.Linear)
                     {
                         name = $"Overlay_{l.name}",
                         hideFlags = HideFlags.HideAndDontSave,
-                        filterMode = FilterMode.Point,
+                        filterMode = ss > 1 ? FilterMode.Bilinear : FilterMode.Point,
                         antiAliasing = 1,
                         useMipMap = false,
                     };
@@ -136,7 +139,8 @@ namespace TheSongery.OverlayKit
 
         public RenderTexture GetTexture(OverlayLayer layer)
         {
-            if (!layer.texture) EnsureRenderTextures();
+            int ss = Mathf.Clamp(layer.supersample, 1, 4);
+            if (!layer.texture || layer.texture.width != profile.width * ss || layer.texture.height != profile.height * ss) EnsureRenderTextures();
             return layer.texture;
         }
 

@@ -1,0 +1,194 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f7e3533d36af1243aa58b6558e00217, type: 3}
+  m_Name: LetterMaps
+  m_EditorClassIdentifier: TheSongery.OverlayKit::TheSongery.OverlayKit.LetterMaps
+  width: 1280
+  height: 456
+  times: {fileID: 2800000, guid: 191d0b8f16c90d24a977da8bbc9047ae, type: 3}
+  letter: {fileID: 2800000, guid: 49ab5cd0e555dd94391d06d9be38caab, type: 3}
+  surface: {fileID: 2800000, guid: 2293c7207f28b3842a71ef80a57abee2, type: 3}
+  maxCapHeightPx: 32
+  maxSpaceAbovePx: 64
+  minUpwardness: 0.25
+  solidCoverage: 0.5
+  letters:
+  - label: T
+    write:
+      set: 1
+      start: 1
+      end: 24
+    unwrite:
+      set: 1
+      start: 817
+      end: 826
+    pixelBounds:
+      x: 210
+      y: 127
+      width: 256
+      height: 146
+    inkPixels: 8752
+    surfacePixels: 498
+  - label: h
+    write:
+      set: 1
+      start: 25
+      end: 36
+    unwrite:
+      set: 1
+      start: 823
+      end: 829
+    pixelBounds:
+      x: 333
+      y: 177
+      width: 88
+      height: 95
+    inkPixels: 2507
+    surfacePixels: 109
+  - label: e
+    write:
+      set: 1
+      start: 37
+      end: 48
+    unwrite:
+      set: 1
+      start: 829
+      end: 833
+    pixelBounds:
+      x: 385
+      y: 209
+      width: 111
+      height: 63
+    inkPixels: 2550
+    surfacePixels: 166
+  - label: S
+    write:
+      set: 1
+      start: 52
+      end: 84
+    unwrite:
+      set: 1
+      start: 834
+      end: 848
+    pixelBounds:
+      x: 537
+      y: 129
+      width: 161
+      height: 145
+    inkPixels: 5646
+    surfacePixels: 328
+  - label: o
+    write:
+      set: 1
+      start: 85
+      end: 92
+    unwrite:
+      set: 1
+      start: 835
+      end: 852
+    pixelBounds:
+      x: 597
+      y: 131
+      width: 134
+      height: 141
+    inkPixels: 2280
+    surfacePixels: 108
+  - label: n
+    write:
+      set: 1
+      start: 98
+      end: 110
+    unwrite:
+      set: 1
+      start: 847
+      end: 854
+    pixelBounds:
+      x: 718
+      y: 207
+      width: 77
+      height: 66
+    inkPixels: 2228
+    surfacePixels: 101
+  - label: g
+    write:
+      set: 1
+      start: 111
+      end: 137
+    unwrite:
+      set: 1
+      start: 854
+      end: 864
+    pixelBounds:
+      x: 755
+      y: 211
+      width: 126
+      height: 120
+    inkPixels: 4818
+    surfacePixels: 272
+  - label: e
+    write:
+      set: 1
+      start: 138
+      end: 147
+    unwrite:
+      set: 1
+      start: 858
+      end: 866
+    pixelBounds:
+      x: 793
+      y: 208
+      width: 149
+      height: 123
+    inkPixels: 2438
+    surfacePixels: 159
+  - label: r
+    write:
+      set: 1
+      start: 148
+      end: 155
+    unwrite:
+      set: 1
+      start: 866
+      end: 871
+    pixelBounds:
+      x: 936
+      y: 205
+      width: 59
+      height: 67
+    inkPixels: 1811
+    surfacePixels: 100
+  - label: y
+    write:
+      set: 1
+      start: 156
+      end: 181
+    unwrite:
+      set: 1
+      start: 817
+      end: 877
+    pixelBounds:
+      x: 838
+      y: 208
+      width: 226
+      height: 128
+    inkPixels: 5151
+    surfacePixels: 279
+  writeEnd: 181
+  unwriteStart: 817
+  unwriteEnd: 877
+  crowLand: 296
+  crowLeave: 854
+  crowFeetPixel: {x: 853.2182, y: 210.14546}
+  sourceFolder: E:\code\twitch-overlays\overlays\baseRavenAnimation\images
+  framesScanned: 948
+  referenceFrame: 181
+  bakedAtUtc: 2026-11-30 21:17:45Z

@@ -1,6 +1,6 @@
 # Xmas overlay: DaVinci Resolve / Fusion
 
-Composites the Unity effect layers (`../renders/Back`, `../renders/Front`), the animated logo (`overlays/baseRavenAnimation/images`) and the crow's hat into the final overlay. The output is a transparent PNG sequence:
+Composites the Unity effect layers (`../renders/Back`, `Pile`, `Caps`, `Front`), the animated logo (`overlays/baseRavenAnimation/images`) and the crow's hat into the final overlay. The output is a transparent PNG sequence:
 
 | Output | Size | Notes |
 |---|---|---|
@@ -47,10 +47,12 @@ Notes:
 
 ```
 Canvas 1280×456 (transparent)
- → Mg_Back  ← Ld_Back   renders/Back/Xmas_Back_####.png
+ → Mg_Back  ← Ld_Back   renders/Back/Xmas_Back_####.png   (far falling flakes)
+ → Mg_Pile  ← Ld_Pile   renders/Pile/Xmas_Pile_####.png   (snow pile; the subtitle draws over it)
+ → Mg_Caps  ← Ld_Caps   renders/Caps/Xmas_Caps_####.png   (snow caps on the letters + their outro fall)
  → Mg_Base  ← Ld_Base   baseRavenAnimation/images/TheSongeryOriginalMusic###.png
  → Mg_Hat   ← Ld_Hat (assets/hat.png) → Hat_Fit → Hat_Track → Hat_Place (onto Hat_Canvas 1410×502) → Hat_Resize 1280×456
- → Mg_Front ← Ld_Front  renders/Front/Xmas_Front_####.png
+ → Mg_Front ← Ld_Front  renders/Front/Xmas_Front_####.png  (near flakes, crow takeoff puff)
  → Composite → Rs_Delivery 1080×385 → SaveDelivery
              → SaveNative
              → MediaOut1 (timeline viewer)
@@ -58,7 +60,7 @@ Canvas 1280×456 (transparent)
 
 - **Unity layers** go in as rendered: same frame numbers, same pixels, no transform, crop or keying. Loaders post-multiply the straight alpha; Savers pre-divide, so the PNGs come out straight-alpha.
 - **Layer order** is the Merge chain: behind the logo, the logo, the hat, then in front of everything.
-- **Adding a Unity layer** (e.g. `Pile`):
+- **Adding a Unity layer** (e.g. `Pile`, which is how `Pile` and `Caps` were added):
   1. Add `Ld_Pile` (Loader on `XmasRoot:renders\Pile\Xmas_Pile_0000.png`, Post-Multiply on).
   2. Add `Mg_Pile` at its place in the chain.
   3. Run **5 Save Comp**.
@@ -94,8 +96,8 @@ Because Fusion's Transform keeps its *input's* size, the track only lands correc
 
 On first run it creates `davinci/.venv` (numpy + pillow; git-ignored). It checks:
 - both outputs have exactly 948 correctly named RGBA frames at the right size;
-- **stacking:** every frame equals Back + logo + Front computed independently in numpy, except for hat-sized regions;
-- **timing:** no snow at frame 0 (shown while idle, before an intro), 726 (hold) or 947 (the last frame React shows; it stays on screen after the outro);
+- **stacking:** every frame equals Back + Pile + Caps + logo + Front computed independently in numpy, except for hat-sized regions;
+- **timing:** no falling snow at frame 0 (shown while idle, before an intro), 726 (hold) or 947 (the last frame React shows; it stays on screen after the outro), and no pile or caps at 0 or 947 (they are meant to be there at the hold);
 - **delivery:** the 1080×385 export is a clean downscale of the 1280×456 master;
 - **hat:** placement against St Paddy's (see above).
 

@@ -37,6 +37,8 @@ return function(U)
     inputs = {
       { name = "Base",  pattern = U.join(RAVEN, "images", "TheSongeryOriginalMusic%03d.png") },
       { name = "Back",  pattern = U.join(ROOT, "renders", "Back", "Xmas_Back_%04d.png") },
+      { name = "Pile",  pattern = U.join(ROOT, "renders", "Pile", "Xmas_Pile_%04d.png") },
+      { name = "Caps",  pattern = U.join(ROOT, "renders", "Caps", "Xmas_Caps_%04d.png") },
       { name = "Front", pattern = U.join(ROOT, "renders", "Front", "Xmas_Front_%04d.png") },
       { name = "Hat",   file = U.join(ROOT, "davinci", "assets", "hat.png"), size = { 970, 801 } },
     },
@@ -52,8 +54,8 @@ return function(U)
     -- Tools the comp must contain after Load Comp, with their Fusion RegID.
     expectTools = {
       Canvas = "Background",
-      Ld_Back = "Loader", Ld_Base = "Loader", Ld_Hat = "Loader", Ld_Front = "Loader",
-      Mg_Back = "Merge", Mg_Base = "Merge", Mg_Hat = "Merge", Mg_Front = "Merge",
+      Ld_Back = "Loader", Ld_Pile = "Loader", Ld_Caps = "Loader", Ld_Base = "Loader", Ld_Hat = "Loader", Ld_Front = "Loader",
+      Mg_Back = "Merge", Mg_Pile = "Merge", Mg_Caps = "Merge", Mg_Base = "Merge", Mg_Hat = "Merge", Mg_Front = "Merge",
       Hat_Fit = "Transform", Hat_Track = "Transform", Hat_Canvas = "Background",
       Hat_Place = "Merge", Hat_Resize = "BetterResize",
       Composite = "PipeRouter",

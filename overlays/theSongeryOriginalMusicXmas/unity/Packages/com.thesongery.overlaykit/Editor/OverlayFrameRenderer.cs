@@ -103,10 +103,7 @@ namespace TheSongery.OverlayKit.Editor
                     {
                         var rt = rig.GetTexture(l);
                         RenderCamera(l.camera, rt);
-                        var req = AsyncGPUReadback.Request(rt, 0, TextureFormat.RGBAFloat);
-                        req.WaitForCompletion();
-                        if (req.hasError) throw new Exception($"GPU readback failed for layer '{l.name}' frame {f}.");
-                        var data = req.GetData<float>().ToArray();
+                        var data = Downsample(ReadBack(rt), w, h, l.supersample);
                         var path = Path.Combine(LayerFolder(p, l), FrameFileName(p, l, f));
                         var st = stats[l];
                         pending.Add(Task.Run(() => WritePng(data, w, h, path, st)));
@@ -166,6 +163,85 @@ namespace TheSongery.OverlayKit.Editor
             result.message = sb.ToString();
             Debug.Log(result.message);
             return result;
+        }
+
+        /// <summary>
+        /// Renders one layer at one frame and returns its premultiplied RGBA floats (bottom row first).
+        /// Only for effects that are a pure function of the frame (no pre-roll is done). Restores the frame after.
+        /// </summary>
+        public static float[] CaptureLayer(OverlayRig rig, string layerName, int frame)
+        {
+            var l = rig.layers.FirstOrDefault(x => x.name == layerName);
+            if (l == null || !l.camera) throw new Exception($"No layer '{layerName}' with a camera on the rig.");
+            int restore = Mathf.Max(0, rig.CurrentFrame);
+            rig.IsRendering = true;
+            try
+            {
+                rig.RefreshDrivers();
+                rig.SetFrame(frame);
+                var rt = rig.GetTexture(l);
+                RenderCamera(l.camera, rt);
+                return Downsample(ReadBack(rt), rig.profile.width, rig.profile.height, l.supersample);
+            }
+            finally
+            {
+                rig.IsRendering = false;
+                rig.SetFrame(restore);
+            }
+        }
+
+        static Texture2D s_ReadTex;
+
+        /// <summary>
+        /// Synchronous read of a render target as RGBA floats (bottom row first), through one reused texture.
+        /// Not AsyncGPUReadback: its native buffers are only released when the editor advances a frame, which never
+        /// happens inside a headless render, so a full render leaked one frame-sized buffer per layer per frame
+        /// (and ran out of memory once a layer was supersampled).
+        /// </summary>
+        static float[] ReadBack(RenderTexture rt)
+        {
+            if (!s_ReadTex || s_ReadTex.width != rt.width || s_ReadTex.height != rt.height)
+            {
+                if (s_ReadTex) UnityEngine.Object.DestroyImmediate(s_ReadTex);
+                s_ReadTex = new Texture2D(rt.width, rt.height, TextureFormat.RGBAFloat, false, true) { hideFlags = HideFlags.HideAndDontSave };
+            }
+            var prev = RenderTexture.active;
+            try
+            {
+                RenderTexture.active = rt;
+                s_ReadTex.ReadPixels(new Rect(0, 0, rt.width, rt.height), 0, 0, false);
+                return s_ReadTex.GetRawTextureData<float>().ToArray();
+            }
+            finally { RenderTexture.active = prev; }
+        }
+
+        /// <summary>Box-filters premultiplied RGBA floats rendered at ss x the canvas size down to w x h
+        /// (exact anti-aliasing for premultiplied colour). ss = 1 returns the input.</summary>
+        public static float[] Downsample(float[] src, int w, int h, int ss)
+        {
+            ss = Mathf.Clamp(ss, 1, 4);
+            if (ss == 1) return src;
+            int sw = w * ss;
+            if (src.Length != sw * h * ss * 4) throw new Exception($"Supersampled readback has {src.Length / 4} px, expected {sw * h * ss}.");
+            var dst = new float[w * h * 4];
+            float inv = 1f / (ss * ss);
+            for (int y = 0; y < h; y++)
+            for (int x = 0; x < w; x++)
+            {
+                float r = 0, g = 0, b = 0, a = 0;
+                for (int sy = 0; sy < ss; sy++)
+                {
+                    int row = (y * ss + sy) * sw;
+                    for (int sx = 0; sx < ss; sx++)
+                    {
+                        int i = (row + x * ss + sx) * 4;
+                        r += src[i]; g += src[i + 1]; b += src[i + 2]; a += src[i + 3];
+                    }
+                }
+                int o = (y * w + x) * 4;
+                dst[o] = r * inv; dst[o + 1] = g * inv; dst[o + 2] = b * inv; dst[o + 3] = a * inv;
+            }
+            return dst;
         }
 
         static void RenderCamera(Camera cam, RenderTexture rt)

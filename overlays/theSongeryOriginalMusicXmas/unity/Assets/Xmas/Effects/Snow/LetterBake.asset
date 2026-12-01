@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b22b0121cd23d054ca263b04c23b8918, type: 3}
+  m_Name: LetterBake
+  m_EditorClassIdentifier: TheSongery.OverlayKit.Editor::TheSongery.OverlayKit.Editor.LetterBakeSettings
+  inkColor:
+    serializedVersion: 2
+    rgba: 4290109924
+  colorTolerance: 40
+  onAlpha: 128
+  occluderAlpha: 32
+  occluderDilatePx: 2
+  excludeRects:
+  - x: 0
+    y: 340
+    width: 1280
+    height: 116
+  lastFrame: -1
+  letters:
+  - label: T
+    writeStartFrame: 0
+  - label: h
+    writeStartFrame: 25
+  - label: e
+    writeStartFrame: 37
+  - label: S
+    writeStartFrame: 50
+  - label: o
+    writeStartFrame: 85
+  - label: n
+    writeStartFrame: 98
+  - label: g
+    writeStartFrame: 111
+  - label: e
+    writeStartFrame: 138
+  - label: r
+    writeStartFrame: 148
+  - label: y
+    writeStartFrame: 156
+  maxCapHeightPx: 32
+  maxSpaceAbovePx: 64
+  minUpwardness: 0.25
+  solidCoverage: 0.5
+  contactRadiusPx: 3
+  contactMinPixels: 8
+  settleFrames: 20
+  settleRadiusPx: 15
+  leaveRadiusPx: 50
+  leaveFrames: 3
+  debugFolder: ../renders/_bake

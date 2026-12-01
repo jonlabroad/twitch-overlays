@@ -6172,16 +6172,16 @@
       "frame": {
         "x": 6486,
         "y": 2612,
-        "w": 486,
-        "h": 202
+        "w": 630,
+        "h": 237
       },
       "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 115,
+        "x": 71,
         "y": 20,
-        "w": 486,
-        "h": 202
+        "w": 630,
+        "h": 237
       },
       "sourceSize": {
         "w": 720,
@@ -6196,16 +6196,16 @@
       "frame": {
         "x": 5769,
         "y": 2612,
-        "w": 486,
-        "h": 202
+        "w": 630,
+        "h": 237
       },
       "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 115,
+        "x": 71,
         "y": 20,
-        "w": 486,
-        "h": 202
+        "w": 630,
+        "h": 237
       },
       "sourceSize": {
         "w": 720,

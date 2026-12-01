@@ -27,6 +27,9 @@ namespace TheSongery.OverlayKit
         public bool render = true;
         [Tooltip("Shown in the Game view composite preview.")]
         public bool showInPreview = true;
+        [Tooltip("Render at N x the canvas size and box-filter down on export: anti-aliases mesh silhouettes " +
+                 "(e.g. a 3D snow pile). 1 = off. Effects that anti-alias themselves don't need it.")]
+        [Range(1, 4)] public int supersample = 1;
         public Camera camera;
 
         [NonSerialized] public RenderTexture texture;

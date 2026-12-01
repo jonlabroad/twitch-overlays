@@ -30,9 +30,19 @@ namespace TheSongery.OverlayKit.Editor
 
             rig.layers ??= new List<OverlayLayer>();
             if (defaultLayers != null)
+            {
+                // Missing defaults go in right after the previous default that exists, so stack order follows the
+                // defaults (e.g. a new "Caps" lands between "Back" and the base, not at the end of its group).
+                int insertAt = 0;
                 foreach (var d in defaultLayers)
-                    if (rig.layers.All(l => l.name != d.name))
-                        rig.layers.Add(new OverlayLayer(d.name, d.unityLayer, d.placement, d.render, d.showInPreview));
+                {
+                    int existing = rig.layers.FindIndex(l => l.name == d.name);
+                    if (existing >= 0) { insertAt = existing + 1; continue; }
+                    rig.layers.Insert(Mathf.Min(insertAt, rig.layers.Count),
+                        new OverlayLayer(d.name, d.unityLayer, d.placement, d.render, d.showInPreview));
+                    insertAt++;
+                }
+            }
 
             // Clock
             var director = rig.GetComponent<PlayableDirector>();

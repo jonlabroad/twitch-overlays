@@ -27,17 +27,18 @@ MonoBehaviour:
   timing:
     markers:
     - name: nameWriteEnd
-      set: 0
-      frame: 0
+      set: 1
+      frame: 181
       hasPosition: 0
       pixel: {x: 0, y: 0}
-      note: 
+      note: Measured by Bake Letter Maps. Last letter pixel written.
     - name: crowLand
-      set: 0
-      frame: 0
-      hasPosition: 0
-      pixel: {x: 0, y: 0}
-      note: 
+      set: 1
+      frame: 296
+      hasPosition: 1
+      pixel: {x: 863.71606, y: 215.76955}
+      note: Measured by Bake Letter Maps. Feet settle on the letters (position =
+        feet on the hold frame).
     - name: hold
       set: 1
       frame: 726
@@ -51,17 +52,18 @@ MonoBehaviour:
       pixel: {x: 0, y: 0}
       note: 'React: setFrame(727) + play() when the song ends.'
     - name: crowTakeoff
-      set: 0
-      frame: 0
-      hasPosition: 0
-      pixel: {x: 0, y: 0}
-      note: 
+      set: 1
+      frame: 854
+      hasPosition: 1
+      pixel: {x: 853.2182, y: 210.14546}
+      note: Measured by Bake Letter Maps. First frame the feet are off the letters
+        (position = feet just before).
     - name: nameUnwriteStart
-      set: 0
-      frame: 0
+      set: 1
+      frame: 817
       hasPosition: 0
       pixel: {x: 0, y: 0}
-      note: 
+      note: Measured by Bake Letter Maps. First letter pixel gone.
     - name: lastShown
       set: 1
       frame: 947
@@ -69,4 +71,186 @@ MonoBehaviour:
       pixel: {x: 0, y: 0}
       note: 'React: last frame played (948 frames, 0..947); stays on screen after
         the outro.'
-    letters: []
+    - name: capsFull
+      set: 1
+      frame: 660
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: Every letter's snow cap is full by this frame (late letters grow faster
+        to catch up).
+    - name: pileFull
+      set: 1
+      frame: 690
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: The snow pile is fully grown by this frame.
+    - name: pileGone
+      set: 1
+      frame: 935
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: The snow pile has melted/faded away completely by this frame.
+    - name: canesPop
+      set: 1
+      frame: 560
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: The candy canes start popping up out of the snow (staggered after this).
+    - name: canesSink
+      set: 1
+      frame: 740
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: The candy canes start sinking back into the snow (staggered after this;
+        gone before the pile melts).
+    letters:
+    - label: T
+      write:
+        set: 1
+        start: 1
+        end: 24
+      unwrite:
+        set: 1
+        start: 817
+        end: 826
+      hasBounds: 1
+      pixelBounds:
+        x: 210
+        y: 127
+        width: 256
+        height: 146
+    - label: h
+      write:
+        set: 1
+        start: 25
+        end: 36
+      unwrite:
+        set: 1
+        start: 823
+        end: 829
+      hasBounds: 1
+      pixelBounds:
+        x: 333
+        y: 177
+        width: 88
+        height: 95
+    - label: e
+      write:
+        set: 1
+        start: 37
+        end: 48
+      unwrite:
+        set: 1
+        start: 829
+        end: 833
+      hasBounds: 1
+      pixelBounds:
+        x: 385
+        y: 209
+        width: 111
+        height: 63
+    - label: S
+      write:
+        set: 1
+        start: 52
+        end: 84
+      unwrite:
+        set: 1
+        start: 834
+        end: 848
+      hasBounds: 1
+      pixelBounds:
+        x: 537
+        y: 129
+        width: 161
+        height: 145
+    - label: o
+      write:
+        set: 1
+        start: 85
+        end: 92
+      unwrite:
+        set: 1
+        start: 835
+        end: 852
+      hasBounds: 1
+      pixelBounds:
+        x: 597
+        y: 131
+        width: 134
+        height: 141
+    - label: n
+      write:
+        set: 1
+        start: 98
+        end: 110
+      unwrite:
+        set: 1
+        start: 847
+        end: 854
+      hasBounds: 1
+      pixelBounds:
+        x: 718
+        y: 207
+        width: 77
+        height: 66
+    - label: g
+      write:
+        set: 1
+        start: 111
+        end: 137
+      unwrite:
+        set: 1
+        start: 854
+        end: 864
+      hasBounds: 1
+      pixelBounds:
+        x: 755
+        y: 211
+        width: 126
+        height: 120
+    - label: e
+      write:
+        set: 1
+        start: 138
+        end: 147
+      unwrite:
+        set: 1
+        start: 858
+        end: 866
+      hasBounds: 1
+      pixelBounds:
+        x: 793
+        y: 208
+        width: 149
+        height: 123
+    - label: r
+      write:
+        set: 1
+        start: 148
+        end: 155
+      unwrite:
+        set: 1
+        start: 866
+        end: 871
+      hasBounds: 1
+      pixelBounds:
+        x: 936
+        y: 205
+        width: 59
+        height: 67
+    - label: y
+      write:
+        set: 1
+        start: 156
+        end: 181
+      unwrite:
+        set: 1
+        start: 817
+        end: 877
+      hasBounds: 1
+      pixelBounds:
+        x: 838
+        y: 208
+        width: 226
+        height: 128

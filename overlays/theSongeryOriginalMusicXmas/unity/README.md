@@ -74,12 +74,118 @@ shaders render onto a transparent target with wrong alpha (dark fringes). Tick *
 - **From code:** `ctx.Timing.TryGetFrame("crowLand", out var f)`, `letter.WriteProgress(frame)`, `Timing.LetterAt(pixel)`.
 - **On the Timeline:** **Tools → Overlay → Sync Markers to Timeline** shows them while scrubbing. The profile stays the source of truth.
 
+## Snow letter maps
+
+The snow caps don't look at the base frames. They read **letter maps** baked from them once:
+**Tools → Overlay → Xmas → Bake Letter Maps**, or headless with `./render.ps1 -Bake -NoRender`. Re-bake whenever the base animation changes.
+
+- **Inputs:** `Assets/Xmas/Effects/Snow/LetterBake.asset`. This holds the ink colour, the subtitle exclusion rect, and the **letter cuts**.
+  - Letters are split by the frame the pen starts writing them, not by position: cursive joins letters, and the "y" tail sweeps back under "ger".
+  - To fix a letter boundary, change its `writeStartFrame`.
+- **Outputs:** `Assets/Xmas/Effects/Snow/Baked/LetterMaps.asset`, plus three byte-exact PNGs. The encoding is documented in `LetterMaps.cs`:
+  - write/unwrite frame per pixel;
+  - letter ID, ink coverage, and distance down to the stroke below;
+  - upward-facing surfaces, with slope, free space above, and run ends.
+- **Profile updates:** the bake also fills `XmasProfile → Timing → Letters` and sets the markers `nameWriteEnd`, `nameUnwriteStart`, `crowLand` and `crowTakeoff`, with the crow's feet positions.
+- **Debug images:** in `../renders/_bake/`:
+  - `letters.png`: letters in colour, surfaces in white, crow feet crosses.
+  - `writeTime.png` and `unwriteTime.png`.
+  - `filled.png`: red/blue = timing filled in from neighbours, where the crow hid the pixel.
+  - `capEnvelope.png`: where flat 14 px caps would sit.
+  - `crowContact.csv`.
+- **How it handles the crow:**
+  - The letter shape comes from one clean reference frame (auto: the full name before the crow touches it, frame 181). The crow's light matte fringe makes edge pixels look inked while it passes, so a max over all frames would be wrong.
+  - Pixels the crow hid when they were written or unwritten take their timing from the nearest trustworthy pixel along the stroke.
+
+### Snow caps
+`Effects/Snow/Caps` (component `SnowCaps`, shader `OverlayKit/SnowCaps`) draws the caps on the **Caps** layer, behind the base.
+It has no simulation: the caps are a function of the frame and the letter maps, so scrubbing is instant and every render matches.
+- **Shape (on the `SnowCaps` component, all live):**
+  - `thicknessPx`: overall amount.
+  - `widthRatio`: lump width and overhang.
+  - `minUpwardness` / `slopePower`: how steep a stroke can still hold snow.
+  - `spaceFill`: how much of the gap to the stroke above can fill.
+  - `endTaperPx`, `noiseAmount` / `noiseScalePx`, `letterVariance`, `seed`.
+  - `letterOverrides`: per-letter height scale and grow offset, by index in `LetterMaps.letters`.
+- **Timing:**
+  - Each stroke's cap starts `growDelayFrames` after the pen writes it.
+  - Every cap is full by the `capsFull` marker (660), so late letters catch up.
+  - In the outro, the cap is cut into `clumpCellPx` cells. Each cell stops drawing `releaseLeadFrames` before the stroke under it unwrites, and falls as a clump instead (see below).
+- **Balance:** letter shapes differ a lot (long flat tops versus slanted strokes), so some letters would end up with far less snow.
+  - **Tools → Overlay → Xmas → Balance Snow Caps** renders the caps at `capsFull`, measures each letter's average cap thickness, and stores per-letter `balanceFactors`. It runs automatically when the caps are created or reset.
+  - `balanceStrength` (0.8) decides how much of that is applied.
+  - Re-run it after big shape changes.
+- **Shared code:** the shape and shading are in `SnowCapField.hlsl`, shared with the falling clumps.
+
+### Falling caps, powder, takeoff puff (outro)
+- **`Effects/Snow/CapClumps`** (`CapFalloff`, mode Clumps, layer Caps): each released cell falls as a clump of exactly the cap pixels it held.
+  - Motion is closed-form: gravity, a sideways pop, spin.
+  - It crumbles away within `crumbleFrames`, and always before it reaches `pileTopPx`.
+  - `wind` is the breeze.
+- **`Effects/Snow/CapPowder`** (`CapFalloff`, mode Powder): `puffsPerClump` soft puffs shed by each crumbling clump. Drag pulls them into the breeze, and they fade before the pile. It uses the Clumps object's motion settings.
+- **`Effects/Snow/TakeoffPuff`** (`SnowPuff`, layer Front, in front of the crow's legs): a burst at the `crowTakeoff` marker's frame and feet position. Count, direction, cone, size, opacity and breeze are all on the component.
+- **Determinism:** release frames, which cells hold snow, and all motion are computed in the shaders from the frame, so scrubbing and partial renders match.
+
+### Snow pile
+- **Object:** `Effects/Snow/Ground/Pile` (`SnowPile`, shader `OverlayKit/SnowPile`, layer Pile, behind the base).
+  - It's a 3D heightfield mesh. Its parent `Ground` is tilted `tiltDegrees` (15) toward the camera, so the top of the snow shows.
+  - Future things that sit in the snow (presents, a tree) go under `Ground`.
+- **Shape:**
+  - drifts plus `mounds`, tapering at both ends;
+  - `heightPx` sets the height;
+  - `maxTopPx` / `subtitleTopPx` limit how high it reaches on screen, with peaks rounded off over `limitSoftnessPx`;
+  - under the subtitle the drifts are scaled by `subtitleHeightScale`.
+  - The subtitle always draws over the pile, so a little overlap only nestles it.
+- **Timing:**
+  - It grows unevenly from `growStartFrame` to the `pileFull` marker (690).
+  - It melts from `outroStart` to `meltEndFrame` (905): eased in (`meltEaseIn`), thin parts first, turning wet and glossy, with sparkle dying off.
+  - Then it fades out, gone by the `pileGone` marker (935).
+- **Shading:** `relief` (grazing light that shows the drifts' shape) and `exposure` (keeps tops from blowing out), on top of the shared SnowLook.
+- **Supersampling:** the Pile output layer has `supersample = 3`. It renders at 3× and is box-filtered down on export, which anti-aliases the mesh silhouette. That's most of the render time.
+- **Shapers:** components under `Ground` that implement `ISnowPileShaper` add mounds to the pile's shape (they grow and melt with it) and collars of snow on top (with frame windows). The pile finds them itself each frame. `SnowPile.SampleHeightPx(x, depth, frame)` gives the snow height anywhere, as a pure function. The candy canes use both; the phase 4 presents can too.
+
+### Candy canes
+- **Object:** `Effects/Snow/Ground/CandyCanes` (`CandyCaneCluster`, shader `OverlayKit/CandyCane`, layer Pile).
+  - They sit under `Ground` like the pile, so the drift hides their buried part, and they come out in the Pile render. Resolve doesn't change.
+  - **No model files:** the mesh is generated from the settings: a straight shaft, a hook bent `hookArcDeg` round, and a rounded tip.
+- **Per cane** (the `canes` list):
+  - `xPx` / `depth`: where it comes out of the fully grown snow;
+  - `leanDeg` (+ = top leans right), `pitchDeg` (+ = toward the camera), `hookYawDeg` (0 right, 90 toward the camera, 180 left);
+  - `shaftPx`, `hookRadiusPx`, `radiusPx`;
+  - `popOffset` / `sinkOffset` from the markers.
+- **Timing:**
+  - Markers `canesPop` (560) and `canesSink` (740 = `outroStart` + 13).
+  - Pop: an ease-out shot up out of the snow (`popRiseFrames`, `overshootPx`), a damped bounce (`bounceFrames`, `bounceDecay`) and a lean wobble. Exactly at rest `settleFrames` (70) after its pop.
+  - Sink: a small hop (`sinkAnticipationPx`), then it ducks under over `sinkFrames` (18). All under by about 780, before the caps fall (815) and the pile's real melt.
+- **Snow:** a mound under the cluster (`moundHeightPx`, `moundRadiusPx`; this is why the pile now runs a bit further right) and a collar round each cane while it's out (`collarHeightPx`, `collarRadiusPx`).
+- **Puffs:** `Puff<i>Pop` / `Puff<i>Sink` children are ordinary `SnowPuff`s whose `source` is the cluster. It supplies the frame the tip breaks (or leaves) the surface and the screen position. Size, count and lifetime are on each puff.
+- **Look:**
+  - `red`, `white`, `stripePitchPx` (one turn of the spiral), `bandWidth`, `pinWidth`, `pinOffset`, `twist`;
+  - `specular` / `glossPower` / `sheen` for the hard-candy shine;
+  - `contactPx` for the blue shading where it meets the snow;
+  - `exposure`.
+  - Light, sky and rim come from the shared SnowLook.
+- **Reset:** `./render.ps1 -Build -ResetCanes`, or **Tools → Overlay → Xmas → Rebuild Candy Canes (reset tuning)**.
+
+### Look, reset, checks
+- **Look:** `Assets/Xmas/Effects/Snow/SnowLook.asset` is shared by all the snow effects. `intensity` is the master flashiness knob (sparkle, translucency, contact shadow, lumpiness); light, sky, shadow tint and sparkle each have their own sliders.
+- **Reset:** `./render.ps1 -Build -ResetSnow`, or **Tools → Overlay → Xmas → Rebuild Snow Accumulation (reset tuning)**, puts every snow object and the look back to the code defaults (and re-balances the caps).
+- **Quick look:** `../davinci/tools/review_composite.py <frame> Pile,Caps` composites layers under the logo, on a dark and a bright background, into `../renders/_review/`.
+- **Checks:** `../davinci/tools/snow_check.py`, run after a render:
+  - `caps`: per-letter amounts and the growth curve;
+  - `clean`: frames 0, 947 and 948 are empty;
+  - `hold`: no jump between 726 and 727;
+  - `bounds`: falling snow never reaches the pile;
+  - `canes`: canes hidden outside their pop/sink window, settled by 680, clear of the letters and the crow.
+
 ## How it stays exact
 
 - **Alpha.** Effects render premultiplied into half-float targets. The exporter un-premultiplies to straight-alpha PNGs.
   Additive light (brighter than its coverage) can't be stored in straight alpha, so coverage is raised to the brightest channel, which reproduces the light exactly when composited over black.
 - **Gamma blending.** Resolve's default timeline and the browser both composite in gamma space. Unity blending in gamma means the Game view composite matches the final one.
 - **Determinism.** Seeds are fixed and the simulation steps once per frame, always from frame 0, including partial renders. Two renders give byte-identical PNGs.
+  The snow effects are pure functions of the frame. The one known exception: a partial render's first frame of the supersampled pile can differ from a full render by 1/255 in a pixel or two (GPU rounding).
+- **Readback.** Frames are read back synchronously through one reused texture, not with `AsyncGPUReadback`. Its buffers are only freed when the editor advances a frame, which a headless render never does, so it leaked a frame-sized buffer per layer per frame and ran out of memory once a layer was supersampled.
 - **Debug layer** (off by default; render it with `-Layers Debug`). It contains:
   - a 1 px border on the canvas edges;
   - crosshairs at (640,228) and at every marker that has a position;
