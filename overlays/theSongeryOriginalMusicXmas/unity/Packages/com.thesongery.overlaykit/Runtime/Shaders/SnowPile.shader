@@ -3,6 +3,9 @@
 //                r = height fraction (low areas/dips get the blue contact shadow).
 // Depth-tested (ZWrite On) so the front of the drift hides what's behind it, and future objects (presents, a tree)
 // sink into it. Output is premultiplied, like everything else in an overlay layer.
+// The melting snow stays opaque (only its thin fringe fades), so the buried part of a prop (the gifts) never ghosts
+// through the drift in front of it. No stencil tricks: the editor's renderer doesn't clear the stencil between
+// frames, which left holes where a gift had been.
 Shader "OverlayKit/SnowPile"
 {
     Properties { }
@@ -77,7 +80,6 @@ Shader "OverlayKit/SnowPile"
                 float3 h = normalize(L + float3(0, 0, 1));
                 float spec = pow(saturate(dot(n, h)), lerp(24.0, 90.0, _PileWet)) * _PileWet * 1.1;
                 col = lerp(col, col * float3(0.78, 0.85, 0.96), _PileWet * 0.8) + spec;
-                a *= lerp(1.0, 0.85, _PileWet);
                 return float4(col * a, a);
             }
             ENDCG

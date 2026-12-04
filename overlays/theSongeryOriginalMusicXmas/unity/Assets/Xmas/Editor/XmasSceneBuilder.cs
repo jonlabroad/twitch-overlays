@@ -42,6 +42,9 @@ namespace TheSongery.Xmas.Editor
         [MenuItem("Tools/Overlay/Xmas/Rebuild Candy Canes (reset tuning)", priority = 103)]
         public static void RebuildCanesMenu() => Build(false, resetCanes: true);
 
+        [MenuItem("Tools/Overlay/Xmas/Rebuild Gifts (reset tuning)", priority = 104)]
+        public static void RebuildGiftsMenu() => Build(false, resetGifts: true);
+
         [MenuItem("Tools/Overlay/Xmas/Balance Snow Caps", priority = 111)]
         public static void BalanceCapsMenu()
         {
@@ -53,14 +56,15 @@ namespace TheSongery.Xmas.Editor
         }
 
         /// <summary>Pass -resetExample to recreate the example snow, -resetSnow to reset the snow caps and look,
-        /// -resetCanes to reset the candy canes.</summary>
+        /// -resetCanes to reset the candy canes, -resetGifts to reset the gifts.</summary>
         public static void BuildCli() => OverlayCli.Run(() =>
         {
             OverlayProjectSetup.Run();
-            Build(OverlayCli.Flag("-resetExample"), OverlayCli.Flag("-resetSnow"), OverlayCli.Flag("-resetCanes"));
+            Build(OverlayCli.Flag("-resetExample"), OverlayCli.Flag("-resetSnow"), OverlayCli.Flag("-resetCanes"),
+                OverlayCli.Flag("-resetGifts"));
         });
 
-        public static void Build(bool resetExample, bool resetSnow = false, bool resetCanes = false)
+        public static void Build(bool resetExample, bool resetSnow = false, bool resetCanes = false, bool resetGifts = false)
         {
             if (!Application.isBatchMode && !EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
 
@@ -80,6 +84,7 @@ namespace TheSongery.Xmas.Editor
             BuildSnowPile(profile, resetSnow);
             BuildSnowFalloff(profile, resetSnow);
             BuildCandyCanes(profile, resetCanes);
+            BuildGifts(profile, resetGifts);
             BuildDebugPattern(profile);
 
             rig.Rebuild();
@@ -523,6 +528,125 @@ namespace TheSongery.Xmas.Editor
             pile.Apply(0);
             OverlaySceneBuilder.SetLayerRecursive(go, "FX_Pile");
             if (created) Debug.Log("[Xmas] Candy canes created.");
+        }
+
+        // ------------------------------------------------------------------ gifts
+
+        public const string GiftsDrop = "giftsDrop";
+        public const string GiftsExit = "giftsExit";
+
+        static readonly Color GiftRed = new Color(0.74f, 0.04f, 0.06f);
+        static readonly Color GiftGreen = new Color(0.04f, 0.40f, 0.15f);
+
+        static Gift MakeGift(string name, float x, float depth, float yaw, float pitch, float roll, float bury,
+            Vector3 size, bool green, float bow, int drop, int exit, float drift, float tumble, uint seed) => new Gift
+        {
+            name = name, xPx = x, depth = depth, yawDeg = yaw, pitchDeg = pitch, rollDeg = roll, buryPx = bury, sizePx = size,
+            paper = green ? GiftGreen : GiftRed, ribbon = green ? GiftRed : GiftGreen, bowScale = bow,
+            dropOffset = drop, exitOffset = exit, driftPx = drift, tumbleDeg = tumble, seed = seed,
+        };
+
+        /// <summary>
+        /// Three presents dropping into the pile under "ger" (under Ground, layer Pile): they land after the crow and
+        /// before the candy canes, and fall out of the bottom of the frame late in the outro as the snow melts, with a
+        /// puff of snow each time. Settings are kept unless reset.
+        /// </summary>
+        static void BuildGifts(OverlayProfile profile, bool reset)
+        {
+            var ground = GameObject.Find("Effects/Snow/Ground");
+            var pile = ground ? ground.transform.Find("Pile")?.GetComponent<SnowPile>() : null;
+            if (!pile) { Debug.LogWarning("[Xmas] No snow pile: gifts skipped."); return; }
+
+            EnsureMarker(profile, GiftsDrop, 620,
+                "The first present lands in the snow, once the pile has about finished growing (the others are staggered after this).");
+            int outro = profile.timing.GetFrameOr(OverlayTiming.OutroStart, 727);
+            EnsureMarker(profile, GiftsExit, outro + 150,
+                "The first present falls out of the bottom of the frame as the snow melts (staggered after this).");
+
+            if (reset)
+            {
+                var old = ground.transform.Find("Gifts");
+                if (old) Object.DestroyImmediate(old.gameObject);
+            }
+            bool created = !ground.transform.Find("Gifts");
+            var go = OverlaySceneBuilder.GetOrCreateChild(ground.transform, "Gifts");
+            go.GetOrAdd<MeshFilter>();
+            var mr = go.GetOrAdd<MeshRenderer>();
+            OverlaySceneBuilder.EnsureFolder(PropsFolder);
+            mr.sharedMaterial = EnsureShaderMaterial(PropsFolder + "/Gift.mat", "OverlayKit/Gift");
+            mr.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+            mr.receiveShadows = false;
+            var drop = go.GetOrAdd<GiftDrop>();
+            drop.profile = profile;
+            drop.look = EnsureSnowLook();
+            drop.pile = pile;
+            drop.dropMarker = GiftsDrop;
+            drop.exitMarker = GiftsExit;
+            if (created || drop.gifts.Count == 0)
+            {
+                // A close group under "ger" in full view: front faces on the drift's crest, just tucked into the snow.
+                // The green one (biggest, first down) in the middle and a touch back, a red one either side
+                // (footprints ~5 px apart).
+                drop.gifts = new System.Collections.Generic.List<Gift>
+                {
+                    MakeGift("Left", 818f, 0.45f, yaw: -22f, pitch: 9f, roll: -3f, bury: 5f, size: new Vector3(46f, 38f, 40f),
+                        green: false, bow: 0.85f, drop: 20, exit: 14, drift: -26f, tumble: 170f, seed: 3),
+                    MakeGift("Middle", 884f, 0.48f, yaw: 10f, pitch: 10f, roll: 2f, bury: 3f, size: new Vector3(58f, 50f, 46f),
+                        green: true, bow: 1f, drop: 0, exit: 6, drift: 22f, tumble: 140f, seed: 7),
+                    MakeGift("Right", 944f, 0.44f, yaw: 26f, pitch: 9f, roll: 3f, bury: 6f, size: new Vector3(44f, 36f, 38f),
+                        green: false, bow: 0.85f, drop: 40, exit: 0, drift: -16f, tumble: -160f, seed: 11),
+                };
+            }
+
+            // Land/free puffs: SnowPuff children fed by the gifts (puff 2i = lands, 2i+1 = breaks free).
+            var powderMat = EnsureShaderMaterial(SnowFolder + "/SnowPowder.mat", "OverlayKit/SnowPowder");
+            for (int i = 0; i < drop.gifts.Count * 2; i++)
+            {
+                bool free = (i & 1) == 1;
+                string n = "Puff" + (i / 2) + (free ? "Free" : "Land");
+                bool newPuff = !go.transform.Find(n);
+                var pgo = OverlaySceneBuilder.GetOrCreateChild(go.transform, n);
+                pgo.GetOrAdd<MeshFilter>();
+                var pmr = pgo.GetOrAdd<MeshRenderer>();
+                pmr.sharedMaterial = powderMat;
+                pmr.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+                pmr.receiveShadows = false;
+                var puff = pgo.GetOrAdd<SnowPuff>();
+                puff.profile = profile;
+                puff.look = EnsureSnowLook();
+                puff.source = drop;
+                puff.sourceIndex = i;
+                if (newPuff)
+                {
+                    float w = drop.gifts[i / 2].sizePx.x;
+                    puff.marker = "";
+                    puff.frameOffset = 0;
+                    puff.offsetPx = Vector2.zero;
+                    puff.sourceSizePx = new Vector2(w * (free ? 0.8f : 1.3f), 6f);
+                    puff.puffs = free ? 14 : 36;
+                    puff.chunks = free ? 4 : 10;
+                    puff.emitFrames = free ? 4 : 3;
+                    puff.speed = free ? new Vector2(0.2f, 0.8f) : new Vector2(0.9f, 2.8f);
+                    puff.directionDegrees = 90f;
+                    puff.coneDegrees = free ? 120f : 160f;
+                    puff.lifeFrames = free ? new Vector2(16f, 30f) : new Vector2(20f, 42f);
+                    puff.sizePx = free ? new Vector2(4f, 14f) : new Vector2(6f, 24f);
+                    puff.opacity = free ? 0.55f : 0.75f;
+                    puff.wind = 0.3f;
+                    puff.seed = (uint)(211 + i * 23);
+                }
+                puff.Push();
+            }
+            for (int c = go.transform.childCount - 1; c >= 0; c--)
+            {
+                var ch = go.transform.GetChild(c).GetComponent<SnowPuff>();
+                if (ch && ch.sourceIndex >= drop.gifts.Count * 2) Object.DestroyImmediate(ch.gameObject);
+            }
+
+            drop.Apply(0);
+            pile.Apply(0);
+            OverlaySceneBuilder.SetLayerRecursive(go, "FX_Pile");
+            if (created) Debug.Log("[Xmas] Gifts created.");
         }
 
         // ------------------------------------------------------------------ debug

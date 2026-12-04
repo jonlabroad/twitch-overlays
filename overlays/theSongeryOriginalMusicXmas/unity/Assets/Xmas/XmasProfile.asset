@@ -103,6 +103,19 @@ MonoBehaviour:
       pixel: {x: 0, y: 0}
       note: The candy canes start sinking back into the snow (staggered after this;
         gone before the pile melts).
+    - name: giftsDrop
+      set: 1
+      frame: 620
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: The first present lands in the snow, once the pile has about finished growing (the others are staggered after this).
+    - name: giftsExit
+      set: 1
+      frame: 877
+      hasPosition: 0
+      pixel: {x: 0, y: 0}
+      note: The first present falls out of the bottom of the frame as the snow melts
+        (staggered after this).
     letters:
     - label: T
       write:

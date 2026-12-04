@@ -12,6 +12,7 @@
   ./render.ps1 -Bake -NoRender          # re-bake the snow letter maps from the base frames, nothing else
   ./render.ps1 -Build -ResetSnow        # reset the snow caps + SnowLook tuning to the code defaults
   ./render.ps1 -Build -ResetCanes       # reset the candy canes (layout, timing, look, puffs) to the code defaults
+  ./render.ps1 -Build -ResetGifts       # reset the gifts (layout, timing, look, puffs) to the code defaults
 #>
 param(
     [int]$Start = -1,
@@ -23,6 +24,7 @@ param(
     [switch]$ResetExample,
     [switch]$ResetSnow,
     [switch]$ResetCanes,
+    [switch]$ResetGifts,
     [switch]$Bake,
     [switch]$NoRender,
     [string]$Scene = "Assets/Xmas/Scenes/Xmas.unity",
@@ -63,6 +65,7 @@ if ($Build) {
     if ($ResetExample) { $buildArgs += "-resetExample" }
     if ($ResetSnow) { $buildArgs += "-resetSnow" }
     if ($ResetCanes) { $buildArgs += "-resetCanes" }
+    if ($ResetGifts) { $buildArgs += "-resetGifts" }
     Invoke-Unity $buildArgs "build.log"
 }
 

@@ -2,6 +2,7 @@
 
     .venv/Scripts/python.exe -I tools/snow_check.py caps            # per-letter amounts + growth curve
     .venv/Scripts/python.exe -I tools/snow_check.py clean           # snow-free frames (0, lastShown, 948)
+    (also: hold, bounds, canes, gap [px], gifts)
 
 caps: each cap pixel is assigned to the letter whose stroke it rests on (first solid ink below it in its column,
 from the baked LetterMaps). Snow per letter = cap area / that letter's surface length (px of snow per px of
@@ -120,10 +121,118 @@ def bounds():
     print(f"max cap pixels overlapping the pile in any outro frame: {worst}", "OK" if worst == 0 else "FAIL")
 
 
+CANES_X0 = 1020  # canes are right of this; the gifts (also red) are left of it
+
+
 def cane_mask(img):
     """Red candy-cane stripes in a Pile frame (the snow is white/blue, so red-dominant pixels are cane)."""
     r, g, b, a = (img[..., i] for i in range(4))
-    return (a > 128) & (r - np.maximum(g, b) > 60)
+    m = (a > 128) & (r - np.maximum(g, b) > 60)
+    m[:, :CANES_X0] = False
+    return m
+
+
+def gift_mask(img):
+    """Gift pixels in a Pile frame: saturated red or green paper/ribbon, left of the canes."""
+    r, g, b, a = (img[..., i] for i in range(4))
+    m = (a > 128) & ((r - np.maximum(g, b) > 40) | (g - np.maximum(r, b) > 25))
+    m[:, CANES_X0:] = False
+    return m
+
+
+def components(mask, min_px=1):
+    """4-connected components of a bool mask (no scipy here), as masks, largest first."""
+    seen = np.zeros_like(mask)
+    out = []
+    for y0, x0 in zip(*np.nonzero(mask)):
+        if seen[y0, x0]:
+            continue
+        comp = np.zeros_like(mask)
+        stack = [(y0, x0)]
+        seen[y0, x0] = True
+        while stack:
+            y, x = stack.pop()
+            comp[y, x] = True
+            for ny, nx in ((y + 1, x), (y - 1, x), (y, x + 1), (y, x - 1)):
+                if 0 <= ny < mask.shape[0] and 0 <= nx < mask.shape[1] and mask[ny, nx] and not seen[ny, nx]:
+                    seen[ny, nx] = True
+                    stack.append((ny, nx))
+        if comp.sum() >= min_px:
+            out.append(comp)
+    return sorted(out, key=lambda c: -int(c.sum()))
+
+
+def gifts():
+    """Gifts (on the Pile layer): fall in from above the frame during the intro, settled well before the hold, no
+    snow on top of them, clear of the letters and the crow, and gone before the pile is."""
+    ok = True
+    counts = {f: int(gift_mask(m).sum()) for f in range(0, 949) if (m := layer("Pile", f)) is not None}
+    shown = [f for f, n in counts.items() if n > 0]
+    if not shown:
+        print("no gift pixels in any frame: FAIL")
+        return
+    print(f"gifts visible frames {shown[0]}..{shown[-1]} ({len(shown)} frames)")
+    ok &= shown[0] >= 540 and shown[-1] < 935  # after the canes pop (560)  # gone before the pile has faded (pileGone 935)
+
+    a, b = layer("Pile", 710), layer("Pile", 726)  # the last gift settles at 660 + 45
+    ma, mb = gift_mask(a), gift_mask(b)
+    diff = int((ma ^ mb).sum())
+    col = np.abs(a[..., :3] - b[..., :3]).max(-1)[ma & mb]
+    print(f"settled 710 vs 726: mask diff {diff} px, max colour diff on gifts {int(col.max()) if col.size else 0}")
+    twinkle = int((np.abs(a[..., :3] - b[..., :3]).max(-1)[ma & mb] > 20).sum())
+    print(f"  (gift px changing colour: {twinkle}; the snow's sparkle twinkles along their bottom edges)")
+    ok &= diff <= 3 and twinkle <= 8
+
+    # No snow on them: inside each gift's silhouette (each gift on its own, filled per column; the bottom 6 px are
+    # left out, where the snow they sit in laps over the edge) nothing is snow-white.
+    white = 0
+    for comp in components(mb, min_px=200):
+        for x in np.nonzero(comp.any(0))[0]:
+            ys = np.nonzero(comp[:, x])[0]
+            seg = b[ys.min():max(ys.min(), ys.max() - 5), x]
+            white += int(((seg[:, 3] > 128) & (seg[:, :3].min(-1) > 200)).sum())
+    print(f"snow-white px inside the gifts' silhouettes at the hold: {white}")
+    ok &= white <= 3
+
+    # No see-through gap between the gifts and the snow under them (an editor-render stencil bug once left the snow
+    # missing wherever a gift had plopped): from once they're all at rest until they near the bare ground in the
+    # outro, in every column where a gift reaches down as far as it does a few px either side (not a column that
+    # only clips a box's top corner and then sees the sky between two boxes), no transparent px right below it.
+    worst_run, worst_at = 0, None
+    for f in range(706, 861):
+        p = layer("Pile", f)
+        if p is None:
+            continue
+        al, gm = p[..., 3], gift_mask(p)
+        rows = np.arange(H)[:, None]
+        bottoms = np.where(gm.any(0), (gm * rows).max(0), -1)
+        for x in np.nonzero(gm.sum(0) >= 20)[0]:
+            if bottoms[x] < bottoms[max(0, x - 6):x + 7].max() - 4:
+                continue
+            run = 0
+            for v in al[bottoms[x] + 1:, x]:
+                if v >= 100:
+                    break
+                run += 1
+            if run > worst_run:
+                worst_run, worst_at = run, (f, int(x))
+    print(f"longest see-through run right under a gift (706..860): {worst_run} px at frame, x = {worst_at}")
+    ok &= worst_run <= 5  # a corner over a dip in the melting snow can show a sliver; the stencil bug was 10-27 px
+
+    info = png(BAKED / "LetterMaps_Letter.png")
+    letters = info[..., 0] >= 32
+    crow = np.zeros((H, W), bool)
+    crow[:300, 760:950] = True
+    d = mb.copy()
+    for dy, dx in ((0, 4), (0, -4), (4, 0), (-4, 0), (3, 3), (-3, 3), (3, -3), (-3, -3)):
+        d |= np.roll(mb, (dy, dx), (0, 1))
+    near_l, near_c = int((d & letters).sum()), int((d & crow).sum())
+    ys, xs = np.nonzero(mb)
+    print(f"gift bounds at the hold: x {xs.min()}..{xs.max()}, y {ys.min()}..{ys.max()}")
+    gap = min_dist(mb, letters)
+    print(f"gift px within 4 px of the letters: {near_l} (closest {gap:.1f} px), of the crow box: {near_c}")
+    ok &= near_l == 0 and near_c == 0
+    print("OK" if ok else "FAIL")
 
 
 def canes():
@@ -169,5 +278,61 @@ def canes():
     print("OK" if ok else "FAIL")
 
 
+BASE = XMAS.parent / "baseRavenAnimation" / "images" / "TheSongeryOriginalMusic{:03d}.png"
+
+
+def min_dist(src, dst):
+    """Smallest distance (px) from any True pixel of src to any True pixel of dst (inf if either is empty)."""
+    sy, sx = np.nonzero(src)
+    dy, dx = np.nonzero(dst)
+    if not len(sy) or not len(dy):
+        return float("inf")
+    best = float("inf")
+    for i in range(0, len(sy), 512):
+        d = (sy[i:i + 512, None] - dy[None, :]) ** 2 + (sx[i:i + 512, None] - dx[None, :]) ** 2
+        best = min(best, float(np.sqrt(d.min())))
+    return best
+
+
+def gap():
+    """Snow keeps clear of the subtitle's last letter (the G) and stops short on the right, with snow under the canes.
+
+    The subtitle ink comes from the base hold frame (rows 330..400, x 260..725; the "y" tail further right is excluded).
+    Elsewhere under the subtitle the pile is meant to nestle, so only the G end (ink x >= 640) is held to the gap."""
+    need = float(sys.argv[2]) if len(sys.argv) > 2 else 10.0
+    base = png(str(BASE).format(726))[..., 3] > 100
+    ink = np.zeros((H, W), bool)
+    ink[330:400, 260:726] = base[330:400, 260:726]
+    g_ink = ink.copy()
+    g_ink[:, :640] = False
+    ok = True
+    worst_g, worst_f = float("inf"), None
+    for f in range(300, 727, 6):
+        p = layer("Pile", f)
+        if p is None:
+            continue
+        snow = p[..., 3] > 20
+        snow[:, :560] = False  # only near the G matters here
+        snow[:300] = False
+        d = min_dist(g_ink, snow)
+        if d < worst_g:
+            worst_g, worst_f = d, f
+    print(f"closest snow to the G (frames 300..726): {worst_g:.1f} px at frame {worst_f} (need >= {need:g})")
+    ok &= worst_g >= need
+
+    p = layer("Pile", 726)
+    snow = p[..., 3] > 20
+    cols = np.nonzero(snow.any(0))[0]
+    right = int(cols.max()) if len(cols) else -1
+    print(f"pile right edge at the hold (alpha > 20/255): x {right}")
+    under = [int(snow[:, x].sum()) for x in (1085, 1100, 1115, 1130)]
+    print(f"snow px in the cane base columns x 1085/1100/1115/1130: {under}")
+    ok &= right <= 1190 and min(under) > 20
+    whole = min_dist(ink, p[..., 3] > 20)
+    print(f"(info) closest snow to any subtitle ink at the hold: {whole:.1f} px (nestles under the rest of the subtitle)")
+    print("OK" if ok else "FAIL")
+
+
 if __name__ == "__main__":
-    {"caps": caps, "clean": clean, "hold": hold, "bounds": bounds, "canes": canes}[sys.argv[1] if len(sys.argv) > 1 else "caps"]()
+    {"caps": caps, "clean": clean, "hold": hold, "bounds": bounds, "canes": canes, "gap": gap, "gifts": gifts}[
+        sys.argv[1] if len(sys.argv) > 1 else "caps"]()

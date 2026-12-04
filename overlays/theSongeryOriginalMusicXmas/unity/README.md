@@ -136,13 +136,20 @@ It has no simulation: the caps are a function of the frame and the letter maps, 
   - `maxTopPx` / `subtitleTopPx` limit how high it reaches on screen, with peaks rounded off over `limitSoftnessPx`;
   - under the subtitle the drifts are scaled by `subtitleHeightScale`.
   - The subtitle always draws over the pile, so a little overlap only nestles it.
+  - **At the subtitle's last letter (the G)**, the pile keeps a clear gap below and beside it instead of nestling:
+    - `subtitleEndGapPx` (10) below `subtitleBottomPx` (387), over the last `subtitleEndGapWidthPx` (90) of the subtitle, which ends at `subtitleXEndPx` (718);
+    - past the gap, the limit climbs back to `maxTopPx` over `subtitleRampRightPx` (140).
+  - **Mounds added by props** (e.g. the candy canes') fade out over `moundEdgeFadePx` (60) and stop `moundOverhangPx` (20) past the pile's ends. That keeps them from carrying the pile out past `xEndPx`; the right edge is at about x 1180.
 - **Timing:**
   - It grows unevenly from `growStartFrame` to the `pileFull` marker (690).
   - It melts from `outroStart` to `meltEndFrame` (905): eased in (`meltEaseIn`), thin parts first, turning wet and glossy, with sparkle dying off.
   - Then it fades out, gone by the `pileGone` marker (935).
 - **Shading:** `relief` (grazing light that shows the drifts' shape) and `exposure` (keeps tops from blowing out), on top of the shared SnowLook.
 - **Supersampling:** the Pile output layer has `supersample = 3`. It renders at 3× and is box-filtered down on export, which anti-aliases the mesh silhouette. That's most of the render time.
-- **Shapers:** components under `Ground` that implement `ISnowPileShaper` add mounds to the pile's shape (they grow and melt with it) and collars of snow on top (with frame windows). The pile finds them itself each frame. `SnowPile.SampleHeightPx(x, depth, frame)` gives the snow height anywhere, as a pure function. The candy canes use both; the phase 4 presents can too.
+- **Shapers:** components under `Ground` that implement `ISnowPileShaper` add mounds to the pile's shape (they grow and melt with it) and collars of snow on top (with frame windows). The pile finds them itself each frame. `SnowPile.SampleHeightPx(x, depth, frame)` gives the snow height anywhere, as a pure function. The candy canes use both.
+- **Deformers:** components under `Ground` that implement `ISnowPileDeformer` push the snow about per frame (the gifts' dents, lips and ripples). They run after growth, melt and collars, before the contact shading, so dents get the blue shadow. `SampleHeightPx` doesn't see them.
+- **Height texture:** `SnowPile.HeightTexture` is this frame's snow height (deformers included), one texel per vertex. The gift shader uses it for its contact shadow.
+- **Opaque while melting:** the wet snow goes darker and glossier but stays opaque (only the thin fringe fades), so a prop's buried part never ghosts through the drift in front of it. Don't use the stencil for this: the Unity editor's renderer (DX12) doesn't clear it between frames, which left holes in the snow wherever a gift had been.
 
 ### Candy canes
 - **Object:** `Effects/Snow/Ground/CandyCanes` (`CandyCaneCluster`, shader `OverlayKit/CandyCane`, layer Pile).
@@ -157,7 +164,7 @@ It has no simulation: the caps are a function of the frame and the letter maps, 
   - Markers `canesPop` (560) and `canesSink` (740 = `outroStart` + 13).
   - Pop: an ease-out shot up out of the snow (`popRiseFrames`, `overshootPx`), a damped bounce (`bounceFrames`, `bounceDecay`) and a lean wobble. Exactly at rest `settleFrames` (70) after its pop.
   - Sink: a small hop (`sinkAnticipationPx`), then it ducks under over `sinkFrames` (18). All under by about 780, before the caps fall (815) and the pile's real melt.
-- **Snow:** a mound under the cluster (`moundHeightPx`, `moundRadiusPx`; this is why the pile now runs a bit further right) and a collar round each cane while it's out (`collarHeightPx`, `collarRadiusPx`).
+- **Snow:** a mound under the cluster (`moundHeightPx`, `moundRadiusPx`; it's cut off at the pile's edge, see the pile's `moundOverhangPx`) and a collar round each cane while it's out (`collarHeightPx`, `collarRadiusPx`).
 - **Puffs:** `Puff<i>Pop` / `Puff<i>Sink` children are ordinary `SnowPuff`s whose `source` is the cluster. It supplies the frame the tip breaks (or leaves) the surface and the screen position. Size, count and lifetime are on each puff.
 - **Look:**
   - `red`, `white`, `stripePitchPx` (one turn of the spiral), `bandWidth`, `pinWidth`, `pinOffset`, `twist`;
@@ -166,6 +173,32 @@ It has no simulation: the caps are a function of the frame and the letter maps, 
   - `exposure`.
   - Light, sky and rim come from the shared SnowLook.
 - **Reset:** `./render.ps1 -Build -ResetCanes`, or **Tools → Overlay → Xmas → Rebuild Candy Canes (reset tuning)**.
+
+### Gifts
+- **Object:** `Effects/Snow/Ground/Gifts` (`GiftDrop`, shader `OverlayKit/Gift`, layer Pile).
+  - They sit under `Ground` like the canes and come out in the Pile render. Resolve doesn't change.
+  - **No model files:** `GiftMesh` builds each one from the settings: a bevelled box, and a bow of `bowLoops` loops, two V-notched tails and a knot, swept from a flat ribbon. The ribbon bands round the box are painted by the shader.
+- **Per gift** (the `gifts` list; a close group under "ger" in full view: the green one with a red ribbon in the middle, a red one either side):
+  - `xPx` / `depth`: where it rests. Its front face should sit just in front of the drift's crest (depth about 0.45): further back the crest hides its bottom, further forward it sits on the steep front slope. Their footprints are about 5 px apart; moving one can make the boxes intersect;
+  - `yawDeg`, `pitchDeg` (+ = top toward the camera), `rollDeg`;
+  - `buryPx`: how far its bottom is tucked under the snow at its front face;
+  - `sizePx` (width, height, depth), `paper`, `ribbon`, `bowScale`;
+  - `dropOffset` / `exitOffset` from the markers;
+  - `driftPx` (sideways over the fall, + = from the right), `tumbleDeg`, `seed` (the rock axis).
+- **Timing:**
+  - Markers `giftsDrop` (620: the first impact, once the pile has about finished growing under them; offsets 0 middle, 20 left, 40 right) and `giftsExit` (877 = `outroStart` + 150; offsets 0 right, 6 middle, 14 left).
+  - Fall: it comes in at the top of the frame already falling (`entrySpeedPx`) and speeds up under gravity (`gravityPx`) all the way down, tumbling, unwinding to `landTiltDeg` at impact.
+  - Plop: it punches `plopPx` past its resting depth and springs back (`plopFrames`, `plopDecay`), and rocks the leftover tilt out (`rockPeriod`, `rockDecay`). Exactly at rest `settleFrames` (45) after impact, so the last one is still by 705.
+  - It rests with its bottom `buryPx` under the fully grown snow along its front face (the part you see), and doesn't move again until the outro. It leans with the snow side to side by `followSlope`, and hardly at all front to back (`followSlopeDepth` 0.1), so it stays upright: mostly sides, with a little of the top and the bow (`pitchDeg`).
+  - Outro: it rides the melting snow down, sitting on the ground once the snow's gone. At its exit frame it tips forward (`exitTipDeg`) and falls off the bottom of the frame (`exitGravityPx`). All gone by about 906.
+- **Snow:** a dent under the box (`carveInsetPx` in from its sides, so the step is hidden inside the box), a lip round it (`lipHeightPx`, `lipWidthPx`) and a ripple out from the impact (`rippleHeightPx`, `rippleWavelengthPx`, `rippleSpeedPx`, `rippleDecay`).
+- **Puffs:** `Puff<i>Land` / `Puff<i>Free` children are `SnowPuff`s whose `source` is the `GiftDrop`; their chunks are the thrown clumps.
+- **Look:**
+  - foil paper: `specular`, `glossPower`, `sheen`, `reflection` (a fake environment: snow below, night at the horizon, sky above), `crinkle` / `crinkleScalePx`;
+  - satin ribbon: `satin`, `satinPower`;
+  - `contactPx` (blue shading just above the snow), `exposure`.
+  - Mesh: `bevelPx`, `ribbonWidth`, `loopLength`, `loopFat`, `loopRiseDeg`, `loopDroopPx`, `loopCurlPx`, `tailLength`, `tailSpreadDeg`, `notchPx`.
+- **Reset:** `./render.ps1 -Build -ResetGifts`, or **Tools → Overlay → Xmas → Rebuild Gifts (reset tuning)**.
 
 ### Look, reset, checks
 - **Look:** `Assets/Xmas/Effects/Snow/SnowLook.asset` is shared by all the snow effects. `intensity` is the master flashiness knob (sparkle, translucency, contact shadow, lumpiness); light, sky, shadow tint and sparkle each have their own sliders.
@@ -176,7 +209,9 @@ It has no simulation: the caps are a function of the frame and the letter maps, 
   - `clean`: frames 0, 947 and 948 are empty;
   - `hold`: no jump between 726 and 727;
   - `bounds`: falling snow never reaches the pile;
-  - `canes`: canes hidden outside their pop/sink window, settled by 680, clear of the letters and the crow.
+  - `canes`: canes hidden outside their pop/sink window, settled by 680, clear of the letters and the crow;
+  - `gifts`: gifts only on screen from their fall (after the canes pop) to before the pile's gone, settled by 710, no see-through gap between them and the snow, no snow on them, at least 4 px from the letters and clear of the crow;
+  - `gap [px]`: snow stays at least 10 px (or the given px) from the G on every intro frame, the pile's right edge is at or left of x 1190, and there's snow under the canes.
 
 ## How it stays exact
 

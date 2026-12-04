@@ -33,6 +33,30 @@ namespace TheSongery.OverlayKit
     }
 
     /// <summary>
+    /// The pile's vertex grid for one frame, handed to <see cref="ISnowPileDeformer"/>s to edit in place.
+    /// Heights are px along the ground's up axis; vertex (ix, iz) is at heights[iz * Nx + ix].
+    /// </summary>
+    public class SnowPileField
+    {
+        public int Nx, Nz;
+        public float X0Px, X1Px;   // screen x of the first/last column, px
+        public float DepthPx;      // depth of the last row, px (row iz is at DepthPx * iz / (Nz - 1))
+        public float[] heights;
+        public float XAt(int ix) => Mathf.Lerp(X0Px, X1Px, ix / (float)(Nx - 1));
+        public float ZAt(int iz) => DepthPx * iz / (Nz - 1);
+    }
+
+    /// <summary>
+    /// Something under the pile's Ground root that pushes the snow around per frame (a present's dent, the lip round
+    /// it, a ripple). Called after growth, melt and collars, before the shading hints, so dents get the contact
+    /// shadow. Must be a pure function of the frame. Not seen by <see cref="SnowPile.SampleHeightPx"/>.
+    /// </summary>
+    public interface ISnowPileDeformer
+    {
+        void Deform(int frame, SnowPileField field);
+    }
+
+    /// <summary>
     /// Snow pile along the bottom of the canvas: a 3D heightfield mesh under a tilted ground root, so the top of the
     /// snow shows and things put into it later (presents, a tree) are hidden by the drift in front of them.
     /// A pure function of the frame: heights come from a fixed final shape, grown unevenly over the intro and melted
@@ -61,6 +85,11 @@ namespace TheSongery.OverlayKit
         public float xEndPx = 1170f;
         [Tooltip("The pile thins out over this many px at both ends.")]
         public float endTaperPx = 160f;
+        [Tooltip("Shaper mounds (e.g. the one under the candy canes) may reach this far past the pile's ends, px. " +
+                 "Keeps a prop's mound from carrying snow out past the edge.")]
+        public float moundOverhangPx = 20f;
+        [Tooltip("Shaper mounds fade out over this many px before that limit.")]
+        public float moundEdgeFadePx = 60f;
 
         [Header("Shape")]
         [Tooltip("Snow height at the tallest drifts, px.")]
@@ -93,9 +122,19 @@ namespace TheSongery.OverlayKit
                  "so some overlap is fine; 384 = just nestles its bottom edge.")]
         public float subtitleTopPx = 384f;
         public float subtitleXStartPx = 260f;
-        public float subtitleXEndPx = 725f;
-        [Tooltip("Blend between the two limits over this many px.")]
+        [Tooltip("Right edge of the subtitle's last letter (the G), screen x px.")]
+        public float subtitleXEndPx = 718f;
+        [Tooltip("Blend between the two limits at the subtitle's left end, px.")]
         public float subtitleBlendPx = 80f;
+        [Tooltip("Bottom of the subtitle's letters, screen y px.")]
+        public float subtitleBottomPx = 387f;
+        [Tooltip("Clear gap kept below and beside the subtitle's last letter, px (no nestling there).")]
+        public float subtitleEndGapPx = 10f;
+        [Tooltip("How far in from the subtitle's right end the gap applies, px. Further left the pile nestles " +
+                 "(subtitleTopPx); it blends between the two over half this distance.")]
+        public float subtitleEndGapWidthPx = 90f;
+        [Tooltip("Past the gap beside the subtitle's end, the limit climbs back to maxTopPx over this many px.")]
+        public float subtitleRampRightPx = 140f;
         [Tooltip("Drifts are scaled by this under the subtitle (keeps their shape instead of being flattened by the limit).")]
         [Range(0.2f, 1f)] public float subtitleHeightScale = 0.65f;
 
@@ -135,6 +174,10 @@ namespace TheSongery.OverlayKit
         readonly List<PileMound> m_Mounds = new List<PileMound>();
         readonly List<PileCollar> m_Collars = new List<PileCollar>();
         readonly List<ISnowPileShaper> m_Shapers = new List<ISnowPileShaper>();
+        readonly List<ISnowPileDeformer> m_Deformers = new List<ISnowPileDeformer>();
+        readonly SnowPileField m_Field = new SnowPileField();
+        Texture2D m_HeightTex;
+        float[] m_HeightPx;
         MaterialPropertyBlock m_Mpb;
 
         static readonly int k_Frame = Shader.PropertyToID("_PileFrame");
@@ -170,6 +213,7 @@ namespace TheSongery.OverlayKit
         void OnDestroy()
         {
             if (m_Mesh) { if (Application.isPlaying) Destroy(m_Mesh); else DestroyImmediate(m_Mesh); }
+            if (m_HeightTex) { if (Application.isPlaying) Destroy(m_HeightTex); else DestroyImmediate(m_HeightTex); }
         }
 
         void OnValidate()
@@ -237,6 +281,7 @@ namespace TheSongery.OverlayKit
                 float d = (x - m.xPx) / Mathf.Max(1f, m.radiusPx);
                 extra += m.heightPx * Mathf.Exp(-d * d);
             }
+            extra *= MoundEdgeFade(x);
             return (heightPx * taper * drift * Mathf.Lerp(1f, subtitleHeightScale, SubtitleWeight(x)) + extra) * profileZ * detail;
         }
 
@@ -244,19 +289,43 @@ namespace TheSongery.OverlayKit
         {
             m_Shapers.Clear();
             m_Mounds.Clear();
+            m_Deformers.Clear();
             var root = transform.parent ? transform.parent : transform;
             foreach (var b in root.GetComponentsInChildren<MonoBehaviour>())
-                if (b is ISnowPileShaper sh && b.isActiveAndEnabled) { m_Shapers.Add(sh); sh.GetMounds(m_Mounds); }
+            {
+                if (!b.isActiveAndEnabled) continue;
+                if (b is ISnowPileShaper sh) { m_Shapers.Add(sh); sh.GetMounds(m_Mounds); }
+                if (b is ISnowPileDeformer de) m_Deformers.Add(de);
+            }
+        }
+
+        /// <summary>1 inside the pile's span (mound overhang included), fading to 0 at its limits.</summary>
+        float MoundEdgeFade(float x)
+        {
+            float f = Mathf.Max(1f, moundEdgeFadePx);
+            float a = (x - (xStartPx - moundOverhangPx)) / f, b = (xEndPx + moundOverhangPx - x) / f;
+            return Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(Mathf.Min(a, b)));
         }
 
         /// <summary>Highest allowed screen y (px, top-left) at x.</summary>
-        float LimitPx(float x) => Mathf.Lerp(maxTopPx, subtitleTopPx, SubtitleWeight(x));
+        float LimitPx(float x) => Mathf.Lerp(maxTopPx, SubtitleTopAt(x), SubtitleWeight(x));
 
-        /// <summary>0 away from the subtitle, 1 under it, blended over subtitleBlendPx.</summary>
+        /// <summary>The limit under the subtitle: nestled (subtitleTopPx), with a clear gap under and beside its end.</summary>
+        float SubtitleTopAt(float x)
+        {
+            float w = Mathf.Max(1f, subtitleEndGapWidthPx);
+            float g = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01((x - (subtitleXEndPx - w)) / (0.5f * w)));
+            return Mathf.Lerp(subtitleTopPx, Mathf.Max(subtitleTopPx, subtitleBottomPx + subtitleEndGapPx), g);
+        }
+
+        /// <summary>0 away from the subtitle, 1 under it. Blended over subtitleBlendPx on the left (centred on the
+        /// edge); on the right it stays 1 through the end gap, then eases off over subtitleRampRightPx.</summary>
         float SubtitleWeight(float x)
         {
-            float inside = Mathf.Min(x - subtitleXStartPx, subtitleXEndPx - x); // > 0 inside the subtitle span
-            return Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(0.5f + inside / Mathf.Max(1f, subtitleBlendPx)));
+            float left = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(0.5f + (x - subtitleXStartPx) / Mathf.Max(1f, subtitleBlendPx)));
+            float right = 1f - Mathf.SmoothStep(0f, 1f,
+                Mathf.Clamp01((x - subtitleXEndPx - subtitleEndGapPx) / Mathf.Max(1f, subtitleRampRightPx)));
+            return Mathf.Min(left, right);
         }
 
         int ShapeHash()
@@ -267,6 +336,8 @@ namespace TheSongery.OverlayKit
                 foreach (var v in new[] { tiltDegrees, (float)mounds, moundAmount, limitSoftnessPx, groundYPx, depthPx, xStartPx, xEndPx, endTaperPx, heightPx, crestDepth,
                              driftScalePx, driftAmount, detailScalePx, detailAmount, maxTopPx, subtitleTopPx,
                              subtitleXStartPx, subtitleXEndPx, subtitleBlendPx, subtitleHeightScale, Ppu, CanvasH, (float)seed,
+                             subtitleBottomPx, subtitleEndGapPx, subtitleEndGapWidthPx, subtitleRampRightPx,
+                             moundOverhangPx, moundEdgeFadePx,
                              (float)columns, (float)rows, (float)growStartFrame, (float)FullFrame })
                     h = h * 31 + v.GetHashCode();
                 GatherShapers();
@@ -290,13 +361,14 @@ namespace TheSongery.OverlayKit
             transform.localRotation = Quaternion.identity;
             transform.localScale = Vector3.one;
 
-            // Mesh extent: the pile's own span, widened so shaper mounds past the ends aren't cut off.
+            // Mesh extent: the pile's own span, widened (up to the mound overhang) so shaper mounds near the ends
+            // aren't cut off.
             m_X0 = xStartPx; m_X1 = xEndPx;
             float maxMound = 0f;
             foreach (var mo in m_Mounds)
             {
-                m_X0 = Mathf.Min(m_X0, mo.xPx - 2.5f * mo.radiusPx);
-                m_X1 = Mathf.Max(m_X1, mo.xPx + 2.5f * mo.radiusPx);
+                m_X0 = Mathf.Min(m_X0, Mathf.Max(mo.xPx - 2.5f * mo.radiusPx, xStartPx - moundOverhangPx));
+                m_X1 = Mathf.Max(m_X1, Mathf.Min(mo.xPx + 2.5f * mo.radiusPx, xEndPx + moundOverhangPx));
                 maxMound = Mathf.Max(maxMound, mo.heightPx);
             }
             m_Cols = Mathf.Max(columns, Mathf.RoundToInt(columns * (m_X1 - m_X0) / Mathf.Max(1f, xEndPx - xStartPx)));
@@ -445,6 +517,29 @@ namespace TheSongery.OverlayKit
         /// <summary>Depth of the pile into the scene, px (a depth fraction zf is zf * DepthPx in).</summary>
         public float DepthPx => depthPx;
 
+        /// <summary>
+        /// This frame's snow height (px, deformers and collars included) as a float texture, one texel per vertex:
+        /// texel (ix, iz) = column ix, row iz. Updated in Apply. Map a Ground-space point with
+        /// <see cref="HeightTextureST"/>: u = (xPx - x) * y, v = zPx * z, then texel = (u * cols + 0.5) / (cols + 1) etc.
+        /// Lets props clip whatever is under the snow surface per pixel.
+        /// </summary>
+        public Texture HeightTexture { get { EnsureBuilt(); EnsureHeightTex(); return m_HeightTex; } }
+        /// <summary>(x0 px, 1 / (x1 - x0) px, 1 / depth px, 0) for <see cref="HeightTexture"/>.</summary>
+        public Vector4 HeightTextureST => new Vector4(m_X0, 1f / Mathf.Max(1f, m_X1 - m_X0), 1f / Mathf.Max(1f, depthPx), 0f);
+
+        void EnsureHeightTex()
+        {
+            int nx = m_Cols + 1, nz = rows + 1;
+            if (m_HeightTex && m_HeightTex.width == nx && m_HeightTex.height == nz) return;
+            if (m_HeightTex) DestroyImmediate(m_HeightTex);
+            m_HeightTex = new Texture2D(nx, nz, TextureFormat.RFloat, false, true)
+            {
+                name = "SnowPileHeight", hideFlags = HideFlags.HideAndDontSave,
+                filterMode = FilterMode.Bilinear, wrapMode = TextureWrapMode.Clamp,
+            };
+            m_HeightPx = new float[nx * nz];
+        }
+
         // ---------------------------------------------------------------- frame
 
         public void Apply(int frame)
@@ -479,6 +574,24 @@ namespace TheSongery.OverlayKit
                     h += Mathf.Min(CollarsAt(v.x * ppu, v.z * ppu, frame) * (1f - melt), h);
                 v.y = h;
                 m_Verts[i] = v;
+            }
+
+            // Deformers (presents pushing into the snow...), in px.
+            if (m_Deformers.Count > 0)
+            {
+                var fld = m_Field;
+                fld.Nx = cols + 1; fld.Nz = rows + 1; fld.X0Px = m_X0; fld.X1Px = m_X1; fld.DepthPx = depthPx;
+                if (fld.heights == null || fld.heights.Length != m_Verts.Length) fld.heights = new float[m_Verts.Length];
+                for (int i = 0; i < m_Verts.Length; i++) fld.heights[i] = m_Verts[i].y * ppu;
+                foreach (var d in m_Deformers.ToArray()) d.Deform(frame, fld);
+                for (int i = 0; i < m_Verts.Length; i++) m_Verts[i].y = Mathf.Max(0f, fld.heights[i]) / ppu;
+            }
+            if (m_HeightTex || m_Deformers.Count > 0)
+            {
+                EnsureHeightTex();
+                for (int i = 0; i < m_Verts.Length; i++) m_HeightPx[i] = m_Verts[i].y * ppu;
+                m_HeightTex.SetPixelData(m_HeightPx, 0);
+                m_HeightTex.Apply(false);
             }
 
             // Shading hints: contact shadow in low snow and in dents (lower than the snow around it).
