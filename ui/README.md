@@ -72,7 +72,7 @@ The Raven overlay picks its theme from the date (local time, inclusive):
 | Valentine's | `valentines` | Feb 12 – 19 |
 | Halloween | `halloween` | Sept 11 – Nov 1 |
 | St Paddy's | `stpaddys` | Mar 2 – 18 |
-| Xmas | `xmas` | Nov 28 – Jan 1 |
+| Xmas | `xmas` | Nov 28 – Jan 10 |
 | Normal | `normal` | any other day |
 
 The dates live in `src/components/TheSongeryOriginalMusicRaven/TheSongeryOriginalMusicRavenContainer.tsx`. If two ranges overlap, the theme listed first in the table wins.

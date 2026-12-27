@@ -34,7 +34,7 @@ const isStPaddysPeriod = (month: number, day: number) =>
 const isXmasPeriod = (month: number, day: number) =>
     (month === 10 && day >= 28) ||              // Nov 28-30
     month === 11 ||                             // All of December
-    (month === 0 && day === 1);                 // Jan 1
+    (month === 0 && day <= 10);                 // Jan 1-10
 
 /** The theme for a date. When periods overlap, the first match wins. */
 const themeForDate = (now: Date): Theme => {
